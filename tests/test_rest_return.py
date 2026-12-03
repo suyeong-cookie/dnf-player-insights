@@ -80,3 +80,13 @@ def test_load_updates(tmp_path):
     p = tmp_path / "u.yaml"
     p.write_text("- date: 2026-03-25\n  name: 시즌 11\n  source: https://example.com/1\n", encoding="utf-8")
     assert load_updates(p) == [{"date": "2026-03-25", "name": "시즌 11", "source": "https://example.com/1"}]
+
+
+def test_weekly_starts_after_gap_can_be_observed():
+    # 기간 시작 뒤 gap_days 가 지나야 '공백 뒤 복귀'가 생길 수 있다. 그 전 주는 0 이 아니라 측정 불가라 뺀다.
+    rows = steady(1, AS_OF - timedelta(days=300), 25)
+    out = rest_return(ev(rows), AS_OF, pids=[1], **KW)
+    first = date.fromisoformat(out["weekly_returns"][0]["week_start"])
+    earliest = AS_OF - timedelta(days=365) + timedelta(days=1 + 30)
+    assert first >= earliest and first - earliest < timedelta(days=7)
+    assert first.weekday() == 0

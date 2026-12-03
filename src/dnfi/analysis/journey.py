@@ -140,13 +140,16 @@ def rest_return(events: pd.DataFrame, as_of, *, gap_days: int, sensitivity, min_
     active30 = sum(w(p) for p in eligible if days[p] and days[p][-1] > recent)
     monday = lambda d: d - timedelta(days=d.weekday())
     weeks: dict[date, float] = {}
-    wk = monday(start + timedelta(days=1))
+    # 가장 이른 복귀일은 start+1+gap_days. 그 전 주는 0 이 아니라 측정 불가라 넣지 않는다.
+    first = start + timedelta(days=1 + gap_days)
+    wk = monday(first) if first.weekday() == 0 else monday(first) + timedelta(days=7)
     while wk <= as_of:
         weeks[wk] = 0.0
         wk += timedelta(days=7)
     for p in eligible:
         for d in main[p]:
-            weeks[monday(d)] = weeks.get(monday(d), 0.0) + w(p)
+            if monday(d) in weeks:
+                weeks[monday(d)] += w(p)
 
     share = lambda x: round(x / W, 4) if W else None
     return {
