@@ -11,6 +11,8 @@ FORBIDDEN_KEYS = frozenset({
 })
 
 _HEX32 = re.compile(r"[0-9a-f]{32}")
+# 코드가 만드는 날짜·시각 값. 날짜 모양 이름을 쓴 캐릭터가 있어(12-03 실측 151명) 이 형식은 이름과 비교하지 않는다.
+_DATE = re.compile(r"\d{4}-\d{2}-\d{2}(?:[ T]\d{2}:\d{2}(?::\d{2})?)?")
 
 
 class PrivacyError(Exception):
@@ -23,7 +25,7 @@ def assert_public_safe(obj: Any, *, known_names: Collection[str] = (), known_ids
 
     문장 속 단어는 검사하지 않는다. 247만 명 중에는 '레이드'·'뮤즈' 같은 흔한 말을 이름으로 쓴 캐릭터가 있어
     단어 검사는 오탐만 낸다(12-03 첫 실행). 이름은 원본에만 있고 LLM 에도 넣지 않으므로, 새는 길은 코드가
-    이름을 칸 값으로 통째 복사하는 경우뿐이다. 직업·세트·등급 같은 게임 내용 어휘는 allowed 로 뺀다.
+    이름을 칸 값으로 통째 복사하는 경우뿐이다. 직업·세트·등급 같은 게임 내용 어휘는 allowed 로 빼고, 코드가 만드는 날짜·시각 값도 비교하지 않는다.
     """
     names = known_names if isinstance(known_names, (set, frozenset)) else set(known_names)
     ok = allowed if isinstance(allowed, (set, frozenset)) else set(allowed)
@@ -41,7 +43,7 @@ def assert_public_safe(obj: Any, *, known_names: Collection[str] = (), known_ids
         elif isinstance(o, (list, tuple)):
             stack.extend((f"{where}[{i}]", v) for i, v in enumerate(o))
         elif isinstance(o, str):
-            if names and o in names and o not in ok:
+            if names and o in names and o not in ok and not _DATE.fullmatch(o):
                 raise PrivacyError(f"캐릭터명이 들어 있음 ({where})")
             if ids and any(h in ids for h in _HEX32.findall(o)):
                 raise PrivacyError(f"캐릭터 고유 코드가 들어 있음 ({where})")

@@ -94,3 +94,12 @@ def test_schema_keys_not_checked_against_names():
 def test_id_used_as_key_rejected():
     with pytest.raises(PrivacyError):
         assert_public_safe({"by_char": {CID: 1}}, known_ids={CID})
+
+
+def test_date_value_equal_to_some_character_name_allowed():
+    # 12-03 두 번째 전체 실행: 날짜 모양 이름을 쓴 캐릭터가 151명이라 주 시작 날짜가 걸렸다
+    names = {"2026-06-08", "2026-12-03 15:08", "레이드왕"}
+    assert_public_safe({"weekly": [{"week_start": "2026-06-08"}], "finished_at": "2026-12-03 15:08"},
+                       known_names=names)
+    with pytest.raises(PrivacyError):
+        assert_public_safe({"x": "레이드왕"}, known_names=names)
