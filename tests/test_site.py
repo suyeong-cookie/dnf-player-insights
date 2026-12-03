@@ -186,3 +186,25 @@ def test_missing_chart_shows_notice(tmp_path):
     html = page(out, "journey.html")
     part = html.split("명성 구간별 콘텐츠 참여율", 1)[1].split("상위권 휴식과 복귀", 1)[0]
     assert "오늘은 이 차트의 집계가 없습니다" in part
+
+
+def _marks(spec):
+    return [l["mark"]["type"] if isinstance(l["mark"], dict) else l["mark"] for l in spec.get("layer", [])]
+
+
+def test_participation_has_no_end_labels():
+    spec = journey_charts(today_data()["journey"])["participation"]
+    assert "text" not in _marks(spec)
+
+
+def test_weekly_updates_clipped_and_short_labels():
+    weeks = [{"week_start": f"2026-0{m}-0{d}", "returns_per_1000": 1.0} for m, d in ((3, 2), (4, 6), (6, 1))]
+    ups = [{"date": "2025-12-03", "name": "시즌 10 Act 5. 범위 밖 업데이트", "source": "u"},
+           {"date": "2026-03-25", "name": "시즌 11. 천해천 : 새로운 도약", "source": "u"},
+           {"date": "2026-04-22", "name": "시즌 11 Act 1. 아포칼립스", "source": "u"}]
+    spec = journey_charts({"rest_return": {"weekly_returns": weeks, "updates": ups}})["weekly"]
+    text = json.dumps(spec, ensure_ascii=False)
+    assert "범위 밖 업데이트" not in text
+    rows = [r for d in spec["datasets"].values() for r in d if "표시" in r]
+    assert [r["표시"] for r in rows] == ["시즌 11", "시즌 11 Act 1"]
+    assert len({r["줄"] for r in rows}) == 2

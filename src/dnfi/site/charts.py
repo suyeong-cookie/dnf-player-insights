@@ -5,6 +5,8 @@
 """
 from __future__ import annotations
 
+from datetime import date, timedelta
+
 import altair as alt
 import pandas as pd
 
@@ -157,12 +159,10 @@ def _participation_chart(journey: dict) -> dict | None:
                color=alt.Color("단계:N", title=None, scale=alt.Scale(domain=order, range=SERIES[:4])),
                tooltip=["구간", "단계", alt.Tooltip("참여율(%):Q", format=".1f"), "표본"])
     base = alt.Chart(df).encode(**enc)
-    last = df[df["순서"] == df["순서"].max()]
-    labels_layer = alt.Chart(last).mark_text(align="left", dx=8, fontSize=11, color=INK2).encode(
-        x=alt.X("구간:O", sort=labels), y="참여율(%):Q", text="단계:N")
+    # 네 선이 상위 구간에서 100% 근처로 모여 끝 이름표가 겹친다. 범례와 표로만 구분한다.
     ch = alt.layer(base.mark_line(strokeWidth=2),
-                   base.mark_circle(size=64, opacity=1, stroke=SURFACE, strokeWidth=2),
-                   labels_layer).properties(width="container", height=300, padding={"right": 90})
+                   base.mark_circle(size=64, opacity=1, stroke=SURFACE, strokeWidth=2)
+                   ).properties(width="container", height=300)
     return _spec(ch, title="명성 구간별 최근 90일 콘텐츠 참여율",
                  note="직업 × 명성 10구간마다 뽑은 캐릭터의 타임라인. 단계는 차례로 포개지지 않는다(레기온 없이 레이드만 할 수 있음).",
                  columns=["구간", "단계", "참여율(%)", "표본"],
@@ -179,13 +179,18 @@ def _weekly_chart(journey: dict) -> dict | None:
         y=alt.Y("복귀(1천 명당):Q", title="주별 복귀(표본 1천 명당)"),
         tooltip=[alt.Tooltip("주 시작:T", format="%Y-%m-%d"), alt.Tooltip("복귀(1천 명당):Q", format=".2f")])
     layers = [line]
-    ups = pd.DataFrame(rr.get("updates") or [])
-    if not ups.empty:
-        ups = ups.rename(columns={"date": "업데이트 날짜", "name": "업데이트"})
+    first = date.fromisoformat(df["주 시작"].min())
+    last = date.fromisoformat(df["주 시작"].max()) + timedelta(days=6)
+    ups = [u for u in rr.get("updates") or [] if first <= date.fromisoformat(u["date"]) <= last]
+    if ups:
+        # 짧은 이름(첫 마침표 앞)을 두 줄로 번갈아 놓아 겹치지 않게 하고, 전체 이름은 툴팁으로 본다.
+        ups = pd.DataFrame([{"업데이트 날짜": u["date"], "업데이트": u["name"], "표시": u["name"].split(".")[0].strip(),
+                             "줄": 2 + (i % 2) * 14} for i, u in enumerate(sorted(ups, key=lambda u: u["date"]))])
         layers.append(alt.Chart(ups).mark_rule(color=INK2, strokeWidth=1).encode(
             x="업데이트 날짜:T", tooltip=["업데이트", "업데이트 날짜"]))
-        layers.append(alt.Chart(ups).mark_text(align="left", dx=4, dy=-4, fontSize=11, color=INK2, baseline="top",
-                                               y=0).encode(x="업데이트 날짜:T", text="업데이트:N"))
+        layers.append(alt.Chart(ups).mark_text(align="left", dx=4, fontSize=11, color=INK2, baseline="top").encode(
+            x="업데이트 날짜:T", y=alt.Y("줄:Q", scale=None, axis=None), text="표시:N",
+            tooltip=["업데이트", "업데이트 날짜"]))
     ch = alt.layer(*layers).properties(width="container", height=260)
     return _spec(ch, title="주별 복귀 수와 큰 업데이트",
                  note="상위권 표본에서 30일 넘게 기록이 없다가 다시 기록이 생긴 횟수(인원 가중). 세로선은 공식 공지의 대규모 업데이트 날짜.",
