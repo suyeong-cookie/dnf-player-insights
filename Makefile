@@ -7,3 +7,7 @@ venv:
 
 test:
 	.venv/bin/pytest -q
+
+.PHONY: all
+all:
+	$(PY) -m dnfi run

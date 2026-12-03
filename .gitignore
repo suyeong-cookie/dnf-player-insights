@@ -10,3 +10,4 @@ __pycache__/
 .pytest_cache/
 # 로컬 미리보기 빌드
 site/_build/
+.stage/

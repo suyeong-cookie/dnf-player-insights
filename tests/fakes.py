@@ -32,6 +32,8 @@ class FakeFameAPI:
         params = params or {}
         if path == "/df/jobs":
             return self.jobs
+        if path.endswith("/equip/equipment"):
+            return load_fixture("equipment.json")
         assert path == "/df/servers/all/characters-fame", path
         pop = self.population
         if "jobId" in params:
