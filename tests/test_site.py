@@ -176,3 +176,13 @@ def test_zero_calls_tile_hidden(tmp_path):
 def test_rate_shown_without_decimal(tmp_path):
     html = page(built(tmp_path), "method.html")
     assert "초당 20건" in html and "20.0건" not in html
+
+
+def test_missing_chart_shows_notice(tmp_path):
+    public = make_public(tmp_path)
+    (public / DAY / "journey.json").unlink()
+    out = tmp_path / "out"
+    build_site(public, out, content_dir=tmp_path / "content")
+    html = page(out, "journey.html")
+    part = html.split("명성 구간별 콘텐츠 참여율", 1)[1].split("상위권 휴식과 복귀", 1)[0]
+    assert "오늘은 이 차트의 집계가 없습니다" in part
