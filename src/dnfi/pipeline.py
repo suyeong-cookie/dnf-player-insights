@@ -11,7 +11,8 @@ from typing import Callable, Sequence
 
 import pandas as pd
 
-from dnfi.analysis.balance import build_balance
+from dnfi.analysis.balance import NO_SET, build_balance
+from dnfi.collect.equipment import HIGH_RARITY
 from dnfi.client import NeopleClient
 from dnfi.collect.equipment import fetch_equipment
 from dnfi.collect.fame import census_all
@@ -34,6 +35,7 @@ class Context:
     meta: dict
     known_ids: set[str] = field(default_factory=set)
     known_names: set[str] = field(default_factory=set)
+    allowed: set[str] = field(default_factory=set)  # 게임 내용 어휘(직업·세트·등급 이름): 캐릭터명과 같아도 공개 가능
 
     @property
     def public_dir(self) -> Path:
@@ -53,9 +55,25 @@ class Context:
             self.known_ids = set(c["character_id"])
             self.known_names = set(c["character_name"])
 
+    def load_allowed(self) -> None:
+        if self.allowed:
+            return
+        words = {NO_SET, "dealer", "buffer", "top", "mid", "other", *HIGH_RARITY}
+        if (self.raw_dir / "units.json").exists():
+            for u in _units_from_raw(self.raw_dir):
+                words |= {u.job_name, u.grow_name}
+        if (self.raw_dir / "equipment.parquet").exists():
+            e = pd.read_parquet(self.raw_dir / "equipment.parquet", columns=["set_name", "rarity_counts"])
+            words |= {x for x in e["set_name"].dropna()}
+            for rc in e["rarity_counts"]:
+                words |= set(json.loads(rc))
+        self.allowed = words
+
     def publish(self, name: str, obj) -> None:
         self.load_identities()
-        write_public_json(self.stage_dir / name, obj, known_names=self.known_names, known_ids=self.known_ids)
+        self.load_allowed()
+        write_public_json(self.stage_dir / name, obj, known_names=self.known_names, known_ids=self.known_ids,
+                          allowed=self.allowed)
 
 
 STAGES: dict[str, Callable[[Context], None]] = {}
@@ -150,7 +168,8 @@ def run(as_of: date, stages: Sequence[str] | None, settings: Settings, *, root: 
         dest.mkdir(parents=True, exist_ok=True)
         for f in ctx.stage_dir.iterdir():
             f.replace(dest / f.name)
-        _rebuild_index(dest.parent, {"known_names": ctx.known_names, "known_ids": ctx.known_ids})
+        _rebuild_index(dest.parent, {"known_names": ctx.known_names, "known_ids": ctx.known_ids,
+                                     "allowed": ctx.allowed})
         return meta
     finally:
         shutil.rmtree(ctx.stage_dir, ignore_errors=True)

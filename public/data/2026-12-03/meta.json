@@ -1,0 +1,54 @@
+{
+  "census": {
+    "units": 71,
+    "rows": 2479280,
+    "calls": 13319,
+    "stuck_values": [
+      6,
+      315,
+      18585,
+      18609,
+      18609,
+      18609,
+      18609,
+      18609,
+      18663,
+      19230,
+      19284,
+      19287,
+      42089,
+      44699,
+      44699,
+      44745,
+      44749,
+      48405,
+      48405
+    ],
+    "equipment_sampled": 7510,
+    "equipment_skipped": 0,
+    "new_buffer_units": 0
+  },
+  "date": "2026-12-03",
+  "started_at": "2026-12-03 15:08",
+  "finished_at": "2026-12-03 15:08",
+  "calls_by_stage": {},
+  "seconds_by_stage": {
+    "analyze": 5.8
+  },
+  "settings": {
+    "rate_per_sec": 20.0,
+    "workers": 8,
+    "equip_per_segment": 50,
+    "participation_per_band": 30,
+    "rest_per_unit": 60,
+    "rest_min_active_days": 20,
+    "gap_days": 30,
+    "gap_sensitivity": [
+      14,
+      60
+    ],
+    "min_n": 20,
+    "llm_model": "claude-haiku-5-5",
+    "seed": 20261203
+  }
+}

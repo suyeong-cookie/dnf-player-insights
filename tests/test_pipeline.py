@@ -80,3 +80,12 @@ def test_rerun_analyze_keeps_collect_meta(tmp_path):
     assert "collect" in m["seconds_by_stage"] and m["calls_by_stage"]["census"] > 0
     idx = json.loads((tmp_path / "public" / "data" / "index.json").read_text(encoding="utf-8"))
     assert [e["date"] for e in idx] == ["2026-12-03"]
+
+
+def test_character_named_like_a_job_does_not_block(tmp_path):
+    # 12-03 첫 실행: 전직 이름과 같은 캐릭터명 때문에 공개가 막혔다
+    api = fake_api()
+    api.population[0]["name"] = "웨펀마스터"
+    api.population[1]["name"] = "영원히 이어지는 황금향 세트"
+    run(D, ["collect", "analyze"], settings(), root=tmp_path, client=api)
+    assert (tmp_path / "public" / "data" / "2026-12-03" / "balance.json").exists()

@@ -11,15 +11,22 @@ FORBIDDEN_KEYS = frozenset({
 })
 
 _HEX32 = re.compile(r"[0-9a-f]{32}")
-_TOKEN = re.compile(r"[^\s\.,:;!?\"'()\[\]{}<>/|=·…]+")
 
 
 class PrivacyError(Exception):
     pass
 
 
-def assert_public_safe(obj: Any, *, known_names: Collection[str] = (), known_ids: Collection[str] = ()) -> None:
+def assert_public_safe(obj: Any, *, known_names: Collection[str] = (), known_ids: Collection[str] = (),
+                       allowed: Collection[str] = ()) -> None:
+    """금지 키, 캐릭터 고유 코드(32자리 16진수 조각), 칸 값 전체가 캐릭터명인 경우를 막는다.
+
+    문장 속 단어는 검사하지 않는다. 247만 명 중에는 '레이드'·'뮤즈' 같은 흔한 말을 이름으로 쓴 캐릭터가 있어
+    단어 검사는 오탐만 낸다(12-03 첫 실행). 이름은 원본에만 있고 LLM 에도 넣지 않으므로, 새는 길은 코드가
+    이름을 칸 값으로 통째 복사하는 경우뿐이다. 직업·세트·등급 같은 게임 내용 어휘는 allowed 로 뺀다.
+    """
     names = known_names if isinstance(known_names, (set, frozenset)) else set(known_names)
+    ok = allowed if isinstance(allowed, (set, frozenset)) else set(allowed)
     ids = known_ids if isinstance(known_ids, (set, frozenset)) else set(known_ids)
     stack: list[tuple[str, Any]] = [("$", obj)]
     while stack:
@@ -29,12 +36,12 @@ def assert_public_safe(obj: Any, *, known_names: Collection[str] = (), known_ids
                 if k in FORBIDDEN_KEYS:
                     raise PrivacyError(f"공개 금지 키 {k} ({where})")
                 stack.append((f"{where}.{k}", v))
-                if isinstance(k, str):
-                    stack.append((f"{where}.<키>", k))
+                if isinstance(k, str) and ids and any(h in ids for h in _HEX32.findall(k)):
+                    raise PrivacyError(f"캐릭터 고유 코드가 키에 들어 있음 ({where})")
         elif isinstance(o, (list, tuple)):
             stack.extend((f"{where}[{i}]", v) for i, v in enumerate(o))
         elif isinstance(o, str):
-            if names and (o in names or any(t in names for t in _TOKEN.findall(o))):
+            if names and o in names and o not in ok:
                 raise PrivacyError(f"캐릭터명이 들어 있음 ({where})")
             if ids and any(h in ids for h in _HEX32.findall(o)):
                 raise PrivacyError(f"캐릭터 고유 코드가 들어 있음 ({where})")

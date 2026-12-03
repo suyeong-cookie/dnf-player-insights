@@ -52,7 +52,7 @@ class FakeFameAPI:
         hits = sorted((p for p in pop if lo <= p["fame"] <= hi), key=lambda p: -p["fame"])
         limit = int(params.get("limit", 10))
         rows = [{"serverId": p["serverId"], "characterId": p["characterId"],
-                 "characterName": "이름" + p["characterId"][:4], "level": 115,
+                 "characterName": p.get("name", "이름" + p["characterId"][:4]), "level": 115,
                  "jobId": p["jobId"], "jobName": "직업", "jobGrowId": p["jobGrowId"],
                  "jobGrowName": "전직", "fame": p["fame"]} for p in hits[:limit]]
         return {"fame": {"min": lo, "max": hi}, "rows": rows}
