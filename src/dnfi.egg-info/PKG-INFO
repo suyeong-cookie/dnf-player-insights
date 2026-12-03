@@ -1,0 +1,14 @@
+Metadata-Version: 2.4
+Name: dnfi
+Version: 0.1.0
+Summary: 던파 유저 분석 자동 리포트 (네오플 오픈 API 이용 개인 프로젝트)
+Requires-Python: >=3.11
+Requires-Dist: httpx>=0.27
+Requires-Dist: pandas>=2.2
+Requires-Dist: pyarrow>=15
+Requires-Dist: pyyaml>=6
+Requires-Dist: jinja2>=3.1
+Requires-Dist: altair>=5.3
+Requires-Dist: anthropic>=0.40
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
