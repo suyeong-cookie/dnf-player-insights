@@ -35,7 +35,7 @@
   },
   "date": "2026-12-03",
   "started_at": "2026-12-03 15:08",
-  "finished_at": "2026-12-03 16:21",
+  "finished_at": "2026-12-03 16:26",
   "calls_by_stage": {},
   "seconds_by_stage": {
     "analyze": 14.1,

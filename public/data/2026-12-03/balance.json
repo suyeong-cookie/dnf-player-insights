@@ -3328,5 +3328,19 @@
         "diff": 0.6045
       }
     ]
+  },
+  "segment_medians": {
+    "top": {
+      "units": 76,
+      "reinforce_mean": 9.1275,
+      "amp_share": 0.8358,
+      "high_rarity_share": 1.0
+    },
+    "mid": {
+      "units": 75,
+      "reinforce_mean": 2.3858,
+      "amp_share": 0.2317,
+      "high_rarity_share": 0.6983
+    }
   }
 }
