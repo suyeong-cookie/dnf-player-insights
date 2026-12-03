@@ -1,6 +1,7 @@
 # 비밀값
 .env
 .env.*
+!.env.example
 # 원본 데이터(약관 제5조 5항: 공개 금지)
 data/raw/
 # 파이썬

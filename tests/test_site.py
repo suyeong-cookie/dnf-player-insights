@@ -152,6 +152,19 @@ def test_site_with_hypotheses_shows_them(tmp_path):
     assert "데이터로 세운 개선 가설" in html and "가설 하나" in html
 
 
+def test_hypotheses_numbers_filled_from_base_date(tmp_path):
+    (tmp_path / "content").mkdir()
+    (tmp_path / "content" / "hypotheses.yaml").write_text(
+        "base_date: '2026-12-03'\nitems:\n  - tab: journey\n    title: 가설 둘\n"
+        "    text: '활성 캐릭터 {total:,}명 기준'\n    metrics: {total: balance.population.total}\n",
+        encoding="utf-8")
+    out = built(tmp_path)
+    html = page(out, "journey.html")
+    assert "가설 둘" in html and "기준" in html and "{total" not in html
+    meta_total = json.loads((out / "data" / DAY / "balance.json").read_text(encoding="utf-8"))["population"]["total"]
+    assert f"{meta_total:,}명" in html
+
+
 def test_concentration_finding_skips_buffer_dealer_modes():
     got = [x for x in pick_findings(today_data(), None) if x.startswith("딜러")]
     assert got and "크리에이터" in got[0] and "크루세이더" not in got[0]

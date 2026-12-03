@@ -18,7 +18,14 @@ def main(argv: list[str] | None = None) -> int:
     r.add_argument("--date", type=date.fromisoformat, default=None)
     r.add_argument("--stages", default=",".join([*STAGES, *POST_STAGES]))
     r.add_argument("--purge-raw", action="store_true")
+    rd = sub.add_parser("readme", help="README 핵심 발견 칸을 기준 날짜 집계로 다시 쓰기")
+    rd.add_argument("--base-date", required=True)
     a = ap.parse_args(argv)
+    if a.cmd == "readme":
+        from pathlib import Path
+        from dnfi.readme import update_readme
+        update_readme(Path("README.md"), Path("public") / "data", a.base_date)
+        return 0
     if a.cmd == "run":
         meta = run(a.date or now_kst().date(), [s for s in a.stages.split(",") if s], load_settings(),
                    purge_raw=a.purge_raw)

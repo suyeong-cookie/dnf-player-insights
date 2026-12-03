@@ -35,6 +35,7 @@
   <article class="card">
     <h3>{{ h.title }}</h3>
     <p>{{ h.text }}</p>
+    {% if h.base_date %}<p class="note">글 속 숫자는 {{ h.base_date }} 집계 기준입니다.</p>{% endif %}
   </article>
   {% endfor %}
 </section>

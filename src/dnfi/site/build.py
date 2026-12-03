@@ -12,6 +12,7 @@ import yaml
 from jinja2 import Environment, PackageLoader, select_autoescape
 from markupsafe import Markup
 
+from dnfi.readme import render_text
 from dnfi.report.payload import ROLE_KO, display_names
 from dnfi.site.charts import DARK_MAP, balance_charts, journey_charts
 from dnfi.site.findings import pick_findings
@@ -78,14 +79,18 @@ def _spec_json(spec: dict) -> Markup:
     return Markup(json.dumps(spec, ensure_ascii=False).replace("</", "<\\/"))
 
 
-def _hypotheses(content_dir: Path) -> dict[str, list[dict]]:
+def _hypotheses(content_dir: Path, public_dir: Path) -> dict[str, list[dict]]:
+    """가설 글은 고정 글이고, 글 속 {이름} 은 기준 날짜 집계에서 값을 끼워 넣는다(경로를 못 찾으면 KeyError)."""
     f = content_dir / "hypotheses.yaml"
     if not f.exists():
         return {}
     data = yaml.safe_load(f.read_text(encoding="utf-8")) or {}
+    base = str(data.get("base_date", ""))
+    day = {name: _load(public_dir, base, f"{name}.json") for name in ("balance", "journey")}
     out: dict[str, list[dict]] = {}
     for it in data.get("items", []):
-        out.setdefault(it["tab"], []).append({"title": it["title"], "text": it["text"]})
+        text = render_text(it["text"], it.get("metrics") or {}, day)
+        out.setdefault(it["tab"], []).append({"title": it["title"], "text": text, "base_date": base})
     return out
 
 
@@ -131,7 +136,7 @@ def build_site(public_dir: Path, out_dir: Path, *, content_dir: Path = Path("con
         "report_head": md_to_html(_first_section(latest_report["markdown"])) if latest_report and not latest_report["skipped"] else None,
         "reports": reports, "charts": {k: {"spec": _spec_json(v), "meta": v["usermeta"]} for k, v in charts.items()},
         "dark_map": Markup(json.dumps(DARK_MAP)), "rest": today["journey"].get("rest_return"),
-        "hypotheses": _hypotheses(Path(content_dir)), "role_ko": ROLE_KO,
+        "hypotheses": _hypotheses(Path(content_dir), public_dir), "role_ko": ROLE_KO,
         "calls_total": sum((meta.get("calls_by_stage") or {}).values()),
         "census": meta.get("census") or {}, "has_prev": prev is not None, "prev_day": prev_day,
     }

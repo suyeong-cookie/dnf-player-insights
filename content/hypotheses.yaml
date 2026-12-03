@@ -1,0 +1,70 @@
+# 데이터로 세운 개선 가설(고정 글). 글 속 {이름} 은 base_date 집계에서 metrics 경로로 값을 끼워 넣는다.
+# 숫자를 손으로 적지 않는다. 경로를 못 찾으면 페이지 만들기가 실패한다(조용히 빈칸이 되지 않게).
+base_date: "2026-12-03"
+items:
+  - tab: journey
+    title: 엔드 콘텐츠 참여는 장비보다 늦게, 중간 구간에서 크게 오른다
+    text: >-
+      직업 안 명성 백분위 30~40% 구간(100%가 최상위)에서 최근 90일 에픽 이상 획득 기록이 있는 캐릭터는 {epic3:.0%}인데, 레이드 클리어 기록은
+      {raid3:.0%}에 그친다. 레이드 클리어는 60~70% 구간에 가서야 {raid6:.0%}까지 오른다. 장비는 이미 모으지만
+      레이드에는 아직 들어가지 않는 중간 구간이 있다는 뜻이다. 이 구간 캐릭터에게 레이드 입문 안내나 파티 매칭
+      지원을 붙인 뒤, 구간별 레이드 참여율이 실제로 오르는지 날짜별 집계로 본다.
+    metrics:
+      epic3: journey.participation.bands[band10=3].d90.high_item
+      raid3: journey.participation.bands[band10=3].d90.raid
+      raid6: journey.participation.bands[band10=6].d90.raid
+  - tab: journey
+    title: 상위권 복귀는 큰 업데이트 주에 몰리고, 복귀 직후에는 장비부터 따라잡는다
+    text: >-
+      상위권 표본의 주별 복귀는 {u1}({u1_date}) 주와 {u2}({u2_date}) 주에 각각 1천 명당 {w1:.1f}, {w2:.1f}까지 튄다.
+      복귀 뒤 7일 동안 에픽 이상 획득은 평균 {ret_hi:.1f}회로 계속 활동한 캐릭터({act_hi:.1f}회)보다 많고,
+      레이드·레기온 클리어는 {ret_rl:.1f}회로 계속 활동한 캐릭터({act_rl:.1f}회)보다 적다. 큰 업데이트 공지에 복귀
+      캐릭터용 장비 따라잡기 지원을 함께 걸고, 복귀 뒤 30일 레이드·레기온 클리어 평균이 계속 활동한 캐릭터와
+      얼마나 가까워지는지 본다.
+    metrics:
+      u1: journey.rest_return.updates[date=2026-03-25].name
+      u1_date: journey.rest_return.updates[date=2026-03-25].date
+      u2: journey.rest_return.updates[date=2026-06-02].name
+      u2_date: journey.rest_return.updates[date=2026-06-02].date
+      w1: journey.rest_return.weekly_returns[week_start=2026-03-23].returns_per_1000
+      w2: journey.rest_return.weekly_returns[week_start=2026-06-01].returns_per_1000
+      ret_hi: journey.rest_return.after_return[window=7,group=복귀].high_item_mean
+      act_hi: journey.rest_return.after_return[window=7,group=계속 활동].high_item_mean
+      ret_rl: journey.rest_return.after_return[window=7,group=복귀].raid_legion_mean
+      act_rl: journey.rest_return.after_return[window=7,group=계속 활동].raid_legion_mean
+  - tab: balance
+    title: 상위권 쏠림이 큰 전직과 작은 전직의 차이는 "장비를 맞추는 속도"에서 생길 수 있다
+    text: >-
+      딜러 쏠림 지수는 높은 쪽 {hi_name} {hi:.2f}, 낮은 쪽 {lo_name} {lo:.2f}까지 벌어져 있다(버퍼 전직의 딜러
+      모드는 뺐다). 이 차이는 직업 성능보다, 그 전직을 고른 캐릭터가 고명성 장비를 얼마나 일찍 맞추는지에서 생길 수
+      있다. 쏠림 지수가 낮은 전직에 장비 맞추기 안내(추천 세트·강화 순서)를 노출한 뒤, 그 전직의 중위권 강화·증폭
+      평균과 상위권 비중이 실제로 움직이는지 날짜별 집계로 확인한다.
+    metrics:
+      hi_name: balance.jobs[grow_name=비질란테,role=dealer].grow_name
+      hi: balance.jobs[grow_name=비질란테,role=dealer].top_share_index
+      lo_name: balance.jobs[job_name=크리에이터,role=dealer].job_name
+      lo: balance.jobs[job_name=크리에이터,role=dealer].top_share_index
+  - tab: balance
+    title: 중위권에서 상위권으로 가는 길목은 장비 등급보다 강화·증폭이다
+    text: >-
+      직업마다 값을 내고 그 중앙값을 보면, 에픽 이상 부위 비율은 상위권 {top_rare:.0%}, 중위권 {mid_rare:.0%}로
+      중위권도 이미 높다. 반면 증폭 부위 비율은 상위권 {top_amp:.0%}, 중위권 {mid_amp:.0%}이고, 강화·증폭 평균
+      수치도 상위권 {top_rf:.1f}, 중위권 {mid_rf:.1f}로 차이가 훨씬 크다. 재료 지원 이벤트가 중위권의 성장 속도를
+      가장 직접 바꿀 가능성이 크다. 이벤트 기간 전후로 중위권 증폭 부위 비율과 강화·증폭 평균의 변화를 직업별로
+      비교해 효과를 본다.
+    metrics:
+      top_rare: balance.segment_medians.top.high_rarity_share
+      mid_rare: balance.segment_medians.mid.high_rarity_share
+      top_amp: balance.segment_medians.top.amp_share
+      mid_amp: balance.segment_medians.mid.amp_share
+      top_rf: balance.segment_medians.top.reinforce_mean
+      mid_rf: balance.segment_medians.mid.reinforce_mean
+  - tab: balance
+    title: 버퍼는 상위권에서도 한 전직으로 몰리지 않는다
+    text: >-
+      버퍼 안 비중이 가장 큰 프리스트(여) 크루세이더도 쏠림 지수가 {cru:.2f}로 1에 가깝고, 가장 높은 뮤즈도
+      {muse:.2f}이다. 버퍼 쪽 조정의 효과는 상위권 쏠림보다 버퍼 안 비중 변화로 먼저 드러날 가능성이 크므로,
+      버퍼 관련 패치 전후에는 비중 추이를 먼저 본다.
+    metrics:
+      cru: balance.jobs[job_name=프리스트(여),grow_name=크루세이더,role=buffer].top_share_index
+      muse: balance.jobs[grow_name=뮤즈,role=buffer].top_share_index
