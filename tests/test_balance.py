@@ -69,3 +69,14 @@ def test_balance_is_public_safe():
     e = pd.concat([equip(A, "top", 20, 14.0), equip(A, "mid", 20, 10.0)], ignore_index=True)
     out = build_balance(c, e, UNITS, date(2026, 12, 3), min_n=20)
     assert_public_safe(out, known_ids=set(c.character_id), known_names=set(c.character_name))
+
+
+def test_segment_medians_across_units():
+    # 직업마다 상위·중위 값의 중앙값. 표본 부족 칸은 뺀다(가설 글이 손 계산 없이 인용할 수 있게).
+    e = pd.concat([equip(A, "top", 20, 14.0), equip(B, "top", 20, 10.0),
+                   equip(A, "mid", 20, 6.0), equip(B, "mid", 5, 1.0)], ignore_index=True)
+    out = build_balance(census(), e, UNITS, date(2026, 12, 3), min_n=20)
+    sm = out["segment_medians"]
+    assert sm["top"]["reinforce_mean"] == 12.0 and sm["top"]["units"] == 2
+    assert sm["mid"]["reinforce_mean"] == 6.0 and sm["mid"]["units"] == 1
+    assert sm["top"]["high_rarity_share"] == 1.0 and sm["mid"]["amp_share"] == 0.5

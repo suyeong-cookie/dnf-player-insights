@@ -78,7 +78,13 @@ def build_balance(census: pd.DataFrame, equip: pd.DataFrame, units: list[JobUnit
                          "top": top[m], "mid": mid[m], "diff": _r(top[m] - mid[m])})
         gaps[m] = sorted(rows, key=lambda r: (-abs(r["diff"]), r["unit_key"]))[:5]
 
+    medians = {}
+    for seg in ("top", "mid"):
+        ok = [r for r in segments if r["segment"] == seg and not r["insufficient"]]
+        medians[seg] = {"units": len(ok)} | {m: (_r(float(pd.Series([r[m] for r in ok]).median())) if ok else None)
+                                             for m in METRICS}
+
     return {"date": as_of.isoformat(),
             "population": {"total": int(len(df)), "dealer": int(role_total.get("dealer", 0)),
                            "buffer": int(role_total.get("buffer", 0))},
-            "jobs": jobs, "segments": segments, "gaps": gaps}
+            "jobs": jobs, "segments": segments, "gaps": gaps, "segment_medians": medians}
