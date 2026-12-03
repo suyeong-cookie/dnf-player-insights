@@ -64,3 +64,12 @@ def test_workflow_pages_artifact_path():
 def test_site_built_in_daily_run():
     run_steps = [s for s in steps(load()) if "python -m dnfi run" in s.get("run", "")]
     assert "--stages collect,analyze,report,site" in run_steps[0]["run"]
+
+
+def test_daily_rate_and_workers_within_cap():
+    # 12-03 실측: 초당 50·동시 16 으로 전체 수집 약 41분(응답 대기가 병목). 상한(50)을 넘지 않는다.
+    from dnfi.config import RATE_CAP
+    run_steps = [s for s in steps(load()) if "python -m dnfi run" in s.get("run", "")]
+    env = run_steps[0]["env"]
+    assert float(env["DNFI_RATE"]) <= RATE_CAP and env["DNFI_RATE"] == "50"
+    assert env["DNFI_WORKERS"] == "16"

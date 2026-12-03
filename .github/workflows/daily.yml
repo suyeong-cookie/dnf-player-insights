@@ -29,6 +29,8 @@ jobs:
         env:
           NEOPLE_API_KEY: ${{ secrets.NEOPLE_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          DNFI_RATE: "50"      # 상한. 12-03 실측: 초당 50·동시 16 으로 전체 약 41분
+          DNFI_WORKERS: "16"
         run: python -m dnfi run --stages collect,analyze,report,site --purge-raw
       - name: 원본 지우기
         if: always()
