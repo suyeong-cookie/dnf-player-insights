@@ -150,3 +150,24 @@ def test_site_with_hypotheses_shows_them(tmp_path):
     out = built(tmp_path)
     html = page(out, "balance.html")
     assert "데이터로 세운 개선 가설" in html and "가설 하나" in html
+
+
+def test_concentration_finding_skips_buffer_dealer_modes():
+    got = [x for x in pick_findings(today_data(), None) if x.startswith("딜러")]
+    assert got and "크리에이터" in got[0] and "크루세이더" not in got[0]
+    assert ")(" not in got[0]
+
+
+def test_concentration_chart_skips_buffer_dealer_modes():
+    rows = balance_charts(today_data()["balance"], history=[])["concentration"]["usermeta"]["table"]["rows"]
+    assert not any(r[0] == "크루세이더(딜러)" for r in rows)
+
+
+def test_zero_calls_tile_hidden(tmp_path):
+    public = make_public(tmp_path)
+    f = public / DAY / "meta.json"
+    meta = json.loads(f.read_text(encoding="utf-8"))
+    f.write_text(json.dumps({**meta, "calls_by_stage": {}}, ensure_ascii=False), encoding="utf-8")
+    out = tmp_path / "out"
+    build_site(public, out, content_dir=tmp_path / "content")
+    assert "오늘 API 호출" not in page(out, "index.html")

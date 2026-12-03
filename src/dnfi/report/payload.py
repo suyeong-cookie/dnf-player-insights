@@ -43,6 +43,12 @@ def display_names(jobs: list[dict]) -> dict[tuple, str]:
     return {(j["unit_key"], j["role"]): name(j) for j in jobs}
 
 
+def buffer_dealer_modes(jobs: list[dict]) -> set[tuple]:
+    """버퍼 전직을 딜러로 쓰는 경우(같은 전직이 버퍼로도 있음). 인원이 아주 적어 쏠림 지수가 0 근처로 몰린다."""
+    buff = {j["unit_key"] for j in jobs if j["role"] == "buffer"}
+    return {(j["unit_key"], "dealer") for j in jobs if j["role"] == "dealer" and j["unit_key"] in buff}
+
+
 def _band_label(b: int) -> str:
     return f"백분위 {b * 10}~{(b + 1) * 10}%"
 

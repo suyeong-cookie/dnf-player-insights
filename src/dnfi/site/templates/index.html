@@ -7,7 +7,9 @@
     <div class="tile"><p class="label">활성 캐릭터</p><p class="value">{{ "{:,}".format(population.total) }}</p><p class="hint">최근 90일 접속, 110레벨 이상</p></div>
     <div class="tile"><p class="label">딜러</p><p class="value">{{ "{:,}".format(population.dealer) }}</p></div>
     <div class="tile"><p class="label">버퍼</p><p class="value">{{ "{:,}".format(population.buffer) }}</p></div>
+    {% if calls_total %}
     <div class="tile"><p class="label">오늘 API 호출</p><p class="value">{{ "{:,}".format(calls_total) }}</p><p class="hint">공식 한도보다 훨씬 낮은 속도로</p></div>
+    {% endif %}
   </div>
 </section>
 

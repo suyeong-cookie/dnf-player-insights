@@ -8,7 +8,7 @@ from __future__ import annotations
 import altair as alt
 import pandas as pd
 
-from dnfi.report.payload import ROLE_KO, _band_label, display_names
+from dnfi.report.payload import ROLE_KO, _band_label, buffer_dealer_modes, display_names
 
 SERIES = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac"]  # 범주 1~5번 자리(순서 고정)
 BLUE, RED = "#257de0", "#ec4647"                                    # 한 색·양쪽 갈림
@@ -41,9 +41,11 @@ def _spec(chart, *, title: str, note: str, columns: list[str], rows: list[list])
 def _jobs_frame(balance: dict) -> pd.DataFrame:
     jobs = balance.get("jobs", [])
     names = display_names(jobs)
+    skip = buffer_dealer_modes(jobs)
     return pd.DataFrame([{"전직": names[(j["unit_key"], j["role"])], "역할": ROLE_KO.get(j["role"], j["role"]),
                           "캐릭터 수": j["active_count"], "비중(%)": round(j["share"] * 100, 2),
-                          "쏠림 지수": j["top_share_index"]} for j in jobs])
+                          "쏠림 지수": j["top_share_index"],
+                          "버퍼의 딜러 모드": (j["unit_key"], j["role"]) in skip} for j in jobs])
 
 
 def _share_chart(df: pd.DataFrame, role_ko: str, n: int) -> dict | None:
@@ -62,7 +64,7 @@ def _share_chart(df: pd.DataFrame, role_ko: str, n: int) -> dict | None:
 
 
 def _concentration_chart(df: pd.DataFrame) -> dict:
-    d = df.dropna(subset=["쏠림 지수"]).sort_values("쏠림 지수", ascending=False)
+    d = df[~df["버퍼의 딜러 모드"]].dropna(subset=["쏠림 지수"]).sort_values("쏠림 지수", ascending=False)
     d = pd.concat([d.head(10), d.tail(10)]).drop_duplicates(subset=["전직", "역할"])
     d = d.assign(기준=1.0, 방향=d["쏠림 지수"].map(lambda v: "1보다 큼(상위권에 많이)" if v >= 1 else "1보다 작음"))
     base = alt.Chart(d)
@@ -76,7 +78,7 @@ def _concentration_chart(df: pd.DataFrame) -> dict:
     rule = alt.Chart(pd.DataFrame({"x": [1.0]})).mark_rule(color=AXIS, strokeWidth=1).encode(x="x:Q")
     ch = alt.layer(bars, rule).properties(width="container", height=alt.Step(20))
     return _spec(ch, title="상위권 쏠림 지수가 가장 높은·낮은 전직",
-                 note="딜러·버퍼 각각 전체 명성 상위 10% 안에서의 비중 ÷ 전체 비중. 명성은 장비 점수라 직업 성능을 뜻하지 않는다.",
+                 note="딜러·버퍼 각각 전체 명성 상위 10% 안에서의 비중 ÷ 전체 비중. 버퍼 전직을 딜러로 쓰는 경우는 인원이 적어 뺐다. 명성은 장비 점수라 직업 성능을 뜻하지 않는다.",
                  columns=["전직", "역할", "쏠림 지수"], rows=d[["전직", "역할", "쏠림 지수"]].values.tolist())
 
 

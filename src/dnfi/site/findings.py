@@ -1,7 +1,7 @@
 """핵심 발견: 그날 집계에서 정해진 규칙으로 고른 문장. 7일 전 대비 변화가 있으면 그것부터."""
 from __future__ import annotations
 
-from dnfi.report.payload import ROLE_KO, _band_label, build_payload, display_names
+from dnfi.report.payload import ROLE_KO, _band_label, buffer_dealer_modes, build_payload, display_names
 from dnfi.report.verify import _banned_hits
 
 
@@ -39,17 +39,22 @@ def _raid_step(journey: dict) -> str | None:
 
 
 def _concentration(balance: dict, role: str) -> str | None:
-    jobs = [j for j in balance.get("jobs", []) if j["role"] == role and j.get("top_share_index") is not None]
+    skip = buffer_dealer_modes(balance.get("jobs", []))
+    jobs = [j for j in balance.get("jobs", []) if j["role"] == role and j.get("top_share_index") is not None
+            and (j["unit_key"], j["role"]) not in skip]
     if not jobs:
         return None
     names = display_names(balance["jobs"])
     hi = max(jobs, key=lambda j: j["top_share_index"])
     lo = min(jobs, key=lambda j: j["top_share_index"])
-    head = f"{ROLE_KO[role]} 전직 중 전체 상위권에 자기 비중보다 가장 많이 올라 있는 전직은 " \
-           f"{names[(hi['unit_key'], role)]}(쏠림 지수 {hi['top_share_index']:.2f})"
+    head = (f"{ROLE_KO[role]} 전직 중 전체 상위권에 자기 비중보다 가장 많이 올라 있는 곳은 "
+            f"{names[(hi['unit_key'], role)]}, 쏠림 지수 {hi['top_share_index']:.2f}입니다.")
     if hi is lo:
-        return head + "입니다."
-    return head + f", 가장 적게 올라 있는 전직은 {names[(lo['unit_key'], role)]}({lo['top_share_index']:.2f})입니다."
+        return head
+    tail = f" 가장 적게 올라 있는 곳은 {names[(lo['unit_key'], role)]}, {lo['top_share_index']:.2f}입니다."
+    if skip and role == "dealer":
+        tail += " 버퍼 전직을 딜러로 쓰는 경우는 인원이 적어 뺐습니다."
+    return head + tail
 
 
 def pick_findings(today: dict, prev: dict | None, k: int = 5) -> list[str]:
