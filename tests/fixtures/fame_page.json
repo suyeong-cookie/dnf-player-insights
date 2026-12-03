@@ -1,0 +1,63 @@
+{
+  "fame": {
+    "min": 98000,
+    "max": 100000
+  },
+  "rows": [
+    {
+      "serverId": "anton",
+      "characterId": "cid_001",
+      "characterName": "가명001",
+      "level": 115,
+      "jobId": "41f1cdc2ff58bb5fdc287be0db2a8df3",
+      "jobName": "귀검사(남)",
+      "jobGrowId": "37495b941da3b1661bc900e68ef3b2c6",
+      "jobGrowName": "眞 웨펀마스터",
+      "fame": 99999
+    },
+    {
+      "serverId": "cain",
+      "characterId": "cid_002",
+      "characterName": "가명002",
+      "level": 115,
+      "jobId": "41f1cdc2ff58bb5fdc287be0db2a8df3",
+      "jobName": "귀검사(남)",
+      "jobGrowId": "37495b941da3b1661bc900e68ef3b2c6",
+      "jobGrowName": "眞 웨펀마스터",
+      "fame": 99999
+    },
+    {
+      "serverId": "siroco",
+      "characterId": "cid_003",
+      "characterName": "가명003",
+      "level": 115,
+      "jobId": "41f1cdc2ff58bb5fdc287be0db2a8df3",
+      "jobName": "귀검사(남)",
+      "jobGrowId": "37495b941da3b1661bc900e68ef3b2c6",
+      "jobGrowName": "眞 웨펀마스터",
+      "fame": 99997
+    },
+    {
+      "serverId": "cain",
+      "characterId": "cid_004",
+      "characterName": "가명004",
+      "level": 115,
+      "jobId": "41f1cdc2ff58bb5fdc287be0db2a8df3",
+      "jobName": "귀검사(남)",
+      "jobGrowId": "37495b941da3b1661bc900e68ef3b2c6",
+      "jobGrowName": "眞 웨펀마스터",
+      "fame": 99996
+    },
+    {
+      "serverId": "bakal",
+      "characterId": "cid_005",
+      "characterName": "가명005",
+      "level": 115,
+      "jobId": "41f1cdc2ff58bb5fdc287be0db2a8df3",
+      "jobName": "귀검사(남)",
+      "jobGrowId": "37495b941da3b1661bc900e68ef3b2c6",
+      "jobGrowName": "眞 웨펀마스터",
+      "fame": 99987
+    }
+  ]
+}

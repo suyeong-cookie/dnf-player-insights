@@ -1,0 +1,22 @@
+{
+  "serverId": "cain",
+  "characterId": "cid_001",
+  "characterName": "가명001",
+  "level": 115,
+  "jobId": "41f1cdc2ff58bb5fdc287be0db2a8df3",
+  "jobGrowId": "37495b941da3b1661bc900e68ef3b2c6",
+  "jobName": "귀검사(남)",
+  "jobGrowName": "眞 웨펀마스터",
+  "fame": 99822,
+  "adventureName": "모험단001",
+  "guildId": "gid_001",
+  "guildName": "길드001",
+  "timeline": {
+    "date": {
+      "start": "2026-09-05 14:44",
+      "end": "2026-12-03 14:44"
+    },
+    "next": null,
+    "rows": []
+  }
+}

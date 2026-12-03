@@ -1,0 +1,7 @@
+{
+  "error": {
+    "status": 400,
+    "code": "DNF006",
+    "message": "TIMELINE_SEARCH_TIME_ERROR"
+  }
+}

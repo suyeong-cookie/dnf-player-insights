@@ -1,0 +1,401 @@
+{
+  "serverId": "bakal",
+  "characterId": "cid_001",
+  "characterName": "가명001",
+  "level": 115,
+  "jobId": "41f1cdc2ff58bb5fdc287be0db2a8df3",
+  "jobGrowId": "37495b941da3b1661bc900e68ef3b2c6",
+  "jobName": "귀검사(남)",
+  "jobGrowName": "眞 웨펀마스터",
+  "fame": 136685,
+  "adventureName": "모험단001",
+  "guildId": "gid_001",
+  "guildName": "길드001",
+  "timeline": {
+    "date": {
+      "start": "2026-09-05 14:44",
+      "end": "2026-12-03 14:44"
+    },
+    "next": null,
+    "rows": [
+      {
+        "code": 550,
+        "name": "서약 획득(던전 드랍)",
+        "date": "2026-12-03 01:55",
+        "data": {
+          "itemId": "667733fbd81888807f5c69226a375171",
+          "itemName": "무리 : 선명한 광휘 결정",
+          "itemRarity": "레전더리",
+          "channelName": "천해천",
+          "channelNo": 35,
+          "dungeonName": "최후의 조율자",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 550,
+        "name": "서약 획득(던전 드랍)",
+        "date": "2026-12-03 01:53",
+        "data": {
+          "itemId": "5fe3c29985f15b1fdafd4c4d6a247839",
+          "itemName": "그림자 : 태초의 광휘 결정",
+          "itemRarity": "태초",
+          "channelName": "천해천",
+          "channelNo": 35,
+          "dungeonName": "최후의 조율자",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 552,
+        "name": "서약 획득(항아리&상자)",
+        "date": "2026-12-02 23:59",
+        "data": {
+          "itemId": "6edbae57d1a6f5aa7838126874324906",
+          "itemName": "용투 : 선명한 광휘 결정",
+          "itemRarity": "레전더리",
+          "channelName": "백해",
+          "channelNo": 6,
+          "mistGear": false
+        }
+      },
+      {
+        "code": 505,
+        "name": "아이템 획득(던전 드랍)",
+        "date": "2026-12-02 00:41",
+        "data": {
+          "itemId": "6cb8c6f4e78084084e459c42b92a2940",
+          "itemName": "찬란한 황금향의 플레이트 부츠",
+          "itemRarity": "에픽",
+          "channelName": "천해천",
+          "channelNo": 53,
+          "dungeonName": "최후의 조율자",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 550,
+        "name": "서약 획득(던전 드랍)",
+        "date": "2026-11-30 23:16",
+        "data": {
+          "itemId": "d69975940844b63c704b27b66731614d",
+          "itemName": "여우 : 선명한 광휘 결정",
+          "itemRarity": "레전더리",
+          "channelName": "천해천",
+          "channelNo": 64,
+          "dungeonName": "최후의 조율자",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 505,
+        "name": "아이템 획득(던전 드랍)",
+        "date": "2026-11-30 23:16",
+        "data": {
+          "itemId": "ba97c9bcf07aeeb902878bcb52425152",
+          "itemName": "수습 여우의 은빛 신발",
+          "itemRarity": "레전더리",
+          "channelName": "천해천",
+          "channelNo": 64,
+          "dungeonName": "최후의 조율자",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 507,
+        "name": "아이템 획득(레이드 카드 보상)",
+        "date": "2026-11-29 20:39",
+        "data": {
+          "itemId": "9525a9d89ef95554daecef8108868fd8",
+          "itemName": "무리의 유망주 투구",
+          "itemRarity": "레전더리"
+        }
+      },
+      {
+        "code": 201,
+        "name": "레이드",
+        "date": "2026-11-29 20:39",
+        "data": {
+          "raidName": "만들어진 신 나벨",
+          "raidPartyName": "라독커",
+          "single": true,
+          "modeName": "무의지의 장벽"
+        }
+      },
+      {
+        "code": 201,
+        "name": "레이드",
+        "date": "2026-11-29 20:38",
+        "data": {
+          "raidName": "디레지에 레이드",
+          "raidPartyName": "라독커",
+          "single": true,
+          "modeName": "디레지에 : 서막"
+        }
+      },
+      {
+        "code": 505,
+        "name": "아이템 획득(던전 드랍)",
+        "date": "2026-11-29 20:34",
+        "data": {
+          "itemId": "7c3070b07ef4d13a4c2775c4c196dd83",
+          "itemName": "자연의 폭주 보조장비",
+          "itemRarity": "에픽",
+          "channelName": "천해천",
+          "channelNo": 59,
+          "dungeonName": "최후의 조율자",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 504,
+        "name": "아이템 획득(항아리&상자)",
+        "date": "2026-11-29 01:37",
+        "data": {
+          "itemId": "1f7f967345b533ce9b4f7f38c04c0b08",
+          "itemName": "레드 래빗",
+          "itemRarity": "태초",
+          "channelName": "깨어난 숲",
+          "channelNo": 40,
+          "mistGear": false
+        }
+      },
+      {
+        "code": 504,
+        "name": "아이템 획득(항아리&상자)",
+        "date": "2026-11-29 01:37",
+        "data": {
+          "itemId": "cdb47e18592c7f6716413a71f8bf5a70",
+          "itemName": "터져나오는 악몽",
+          "itemRarity": "태초",
+          "channelName": "깨어난 숲",
+          "channelNo": 40,
+          "mistGear": false
+        }
+      },
+      {
+        "code": 504,
+        "name": "아이템 획득(항아리&상자)",
+        "date": "2026-11-29 01:36",
+        "data": {
+          "itemId": "66176cbac65acfe9dcf49dea8622a45a",
+          "itemName": "시간을 거스르는 기억",
+          "itemRarity": "태초",
+          "channelName": "깨어난 숲",
+          "channelNo": 40,
+          "mistGear": false
+        }
+      },
+      {
+        "code": 504,
+        "name": "아이템 획득(항아리&상자)",
+        "date": "2026-11-29 01:36",
+        "data": {
+          "itemId": "8420a1aa819f2ee3d28e57b3b2c763a6",
+          "itemName": "수호 : 혼",
+          "itemRarity": "태초",
+          "channelName": "깨어난 숲",
+          "channelNo": 40,
+          "mistGear": false
+        }
+      },
+      {
+        "code": 504,
+        "name": "아이템 획득(항아리&상자)",
+        "date": "2026-11-29 01:36",
+        "data": {
+          "itemId": "940475e59fba15aa9e6540adcff78177",
+          "itemName": "냉기에 갇힌 원망",
+          "itemRarity": "태초",
+          "channelName": "깨어난 숲",
+          "channelNo": 40,
+          "mistGear": false
+        }
+      },
+      {
+        "code": 504,
+        "name": "아이템 획득(항아리&상자)",
+        "date": "2026-11-29 01:36",
+        "data": {
+          "itemId": "0f98a8d74d0771f359cc890ca877da8c",
+          "itemName": "향기로운 환희",
+          "itemRarity": "태초",
+          "channelName": "깨어난 숲",
+          "channelNo": 40,
+          "mistGear": false
+        }
+      },
+      {
+        "code": 504,
+        "name": "아이템 획득(항아리&상자)",
+        "date": "2026-11-29 01:36",
+        "data": {
+          "itemId": "8c7a6525c6a5f61d63f18a7f2aa74720",
+          "itemName": "펠 로스 제국의 영광",
+          "itemRarity": "태초",
+          "channelName": "깨어난 숲",
+          "channelNo": 40,
+          "mistGear": false
+        }
+      },
+      {
+        "code": 504,
+        "name": "아이템 획득(항아리&상자)",
+        "date": "2026-11-29 01:36",
+        "data": {
+          "itemId": "56292c3d584c123b342da8171215c438",
+          "itemName": "이단을 지명하는 검지",
+          "itemRarity": "태초",
+          "channelName": "깨어난 숲",
+          "channelNo": 40,
+          "mistGear": false
+        }
+      },
+      {
+        "code": 504,
+        "name": "아이템 획득(항아리&상자)",
+        "date": "2026-11-29 01:36",
+        "data": {
+          "itemId": "cdb47e18592c7f6716413a71f8bf5a70",
+          "itemName": "터져나오는 악몽",
+          "itemRarity": "태초",
+          "channelName": "깨어난 숲",
+          "channelNo": 40,
+          "mistGear": false
+        }
+      },
+      {
+        "code": 504,
+        "name": "아이템 획득(항아리&상자)",
+        "date": "2026-11-29 01:35",
+        "data": {
+          "itemId": "cdb47e18592c7f6716413a71f8bf5a70",
+          "itemName": "터져나오는 악몽",
+          "itemRarity": "태초",
+          "channelName": "깨어난 숲",
+          "channelNo": 40,
+          "mistGear": false
+        }
+      },
+      {
+        "code": 551,
+        "name": "서약 획득(레이드 카드 보상)",
+        "date": "2026-11-28 23:34",
+        "data": {
+          "itemId": "667733fbd81888807f5c69226a375171",
+          "itemName": "무리 : 선명한 광휘 결정",
+          "itemRarity": "레전더리"
+        }
+      },
+      {
+        "code": 201,
+        "name": "레이드",
+        "date": "2026-11-28 23:34",
+        "data": {
+          "raidName": "무너진 성자 미카엘라",
+          "raidPartyName": "레임s 신청x",
+          "modeName": "미카엘라 : 종언서(하드)",
+          "hard": true
+        }
+      },
+      {
+        "code": 505,
+        "name": "아이템 획득(던전 드랍)",
+        "date": "2026-11-28 22:02",
+        "data": {
+          "itemId": "d978ce202804d10c1970bab4b46accd8",
+          "itemName": "제1형 - 공식, 필중의 운검",
+          "itemRarity": "레전더리",
+          "channelName": "마계",
+          "channelNo": 9,
+          "dungeonName": "최후의 조율자",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 550,
+        "name": "서약 획득(던전 드랍)",
+        "date": "2026-11-28 22:02",
+        "data": {
+          "itemId": "667733fbd81888807f5c69226a375171",
+          "itemName": "무리 : 선명한 광휘 결정",
+          "itemRarity": "레전더리",
+          "channelName": "마계",
+          "channelNo": 9,
+          "dungeonName": "최후의 조율자",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 505,
+        "name": "아이템 획득(던전 드랍)",
+        "date": "2026-11-28 22:02",
+        "data": {
+          "itemId": "2be538b914d1b161d99bd54ef37a2308",
+          "itemName": "찬란한 황금향의 플레이트 코일",
+          "itemRarity": "에픽",
+          "channelName": "마계",
+          "channelNo": 9,
+          "dungeonName": "최후의 조율자",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 513,
+        "name": "아이템 획득(던전 카드 보상)",
+        "date": "2026-11-27 22:21",
+        "data": {
+          "itemId": "e49db849c86b9817936e28c9523a1813",
+          "itemName": "확고한 행운을 부르는 바지",
+          "itemRarity": "에픽",
+          "dungeonName": "솔라디움",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 209,
+        "name": "레기온 클리어",
+        "date": "2026-11-27 21:34",
+        "data": {
+          "regionName": "아포칼립스"
+        }
+      },
+      {
+        "code": 557,
+        "name": "서약 획득(던전 카드 보상)",
+        "date": "2026-11-27 21:34",
+        "data": {
+          "itemId": "edad105fb2d48e5af6f176f1add46d5c",
+          "itemName": "기억의 안개 결정",
+          "itemRarity": "레전더리",
+          "dungeonName": "동력 기동실",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 557,
+        "name": "서약 획득(던전 카드 보상)",
+        "date": "2026-11-27 21:34",
+        "data": {
+          "itemId": "e2facc8c3ece877818fc484a79485327",
+          "itemName": "발키리 : 선명한 광휘 결정",
+          "itemRarity": "레전더리",
+          "dungeonName": "동력 기동실",
+          "mistGear": false
+        }
+      },
+      {
+        "code": 513,
+        "name": "아이템 획득(던전 카드 보상)",
+        "date": "2026-11-27 21:34",
+        "data": {
+          "itemId": "557fe67fcc891472f4081a55dfec075a",
+          "itemName": "용왕의 재해를 막는 비늘",
+          "itemRarity": "에픽",
+          "dungeonName": "동력 기동실",
+          "mistGear": false
+        }
+      }
+    ]
+  }
+}
