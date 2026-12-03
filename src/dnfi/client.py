@@ -1,6 +1,7 @@
 """네오플 오픈 API 클라이언트. 키는 apikey 헤더로만 보내고, 어떤 오류 문자열에도 넣지 않는다."""
 from __future__ import annotations
 
+import re
 import threading
 import time
 from collections import Counter
@@ -13,14 +14,21 @@ T = TypeVar("T")
 R = TypeVar("R")
 
 RETRY_STATUS = {429, 500, 502, 503, 504}
+RETRY_CODES = {"API007"}  # 400 SOCKET_CLOSE: 네오플 쪽 일시 소켓 오류(12-03 전체 실행에서 실측)
+_ID = re.compile(r"[0-9a-f]{32}")
+
+
+def _redact(path: str) -> str:
+    """오류 문장은 Actions 로그(공개 저장소)에 남으므로 캐릭터 고유 코드를 가린다."""
+    return _ID.sub("<id>", path)
 
 
 class NeopleError(Exception):
     def __init__(self, status: int, code: str | None, path: str, message: str = ""):
         self.status = status
         self.code = code
-        self.path = path
-        super().__init__(f"네오플 API 오류 {status} {code or ''} {path} {message}".strip())
+        self.path = _redact(path)
+        super().__init__(f"네오플 API 오류 {status} {code or ''} {self.path} {message}".strip())
 
 
 class NeopleClient:
@@ -74,7 +82,7 @@ class NeopleClient:
                 return resp.json()
             code, message = _error_code(resp)
             err = NeopleError(resp.status_code, code, path, message)
-            if resp.status_code in RETRY_STATUS:
+            if resp.status_code in RETRY_STATUS or code in RETRY_CODES:
                 last = err
                 continue
             raise err

@@ -113,3 +113,27 @@ def test_pmap_keeps_order_and_raises():
 
     with pytest.raises(ValueError):
         pmap(boom, range(10), workers=3)
+
+
+def test_socket_close_400_is_retried():
+    replies = iter([httpx.Response(400, json={"error": {"status": 400, "code": "API007", "message": "SOCKET_CLOSE"}}),
+                    httpx.Response(200, json={"ok": True})])
+    c, sleeps = make_client(lambda request: next(replies))
+    assert c.get("/x") == {"ok": True}
+    assert sleeps == [1]
+
+
+def test_other_400_not_retried():
+    c, sleeps = make_client(lambda r: httpx.Response(400, json={"error": {"code": "DNF006", "message": "TIME"}}))
+    with pytest.raises(NeopleError):
+        c.get("/x")
+    assert sleeps == []
+
+
+def test_error_text_hides_character_id():
+    cid = "0123456789abcdef0123456789abcdef"
+    c, _ = make_client(lambda r: httpx.Response(400, json={"error": {"code": "DNF006", "message": "TIME"}}))
+    with pytest.raises(NeopleError) as ei:
+        c.get(f"/df/servers/bakal/characters/{cid}/timeline")
+    assert cid not in str(ei.value) and cid not in ei.value.path
+    assert "/df/servers/bakal/characters/" in str(ei.value)
