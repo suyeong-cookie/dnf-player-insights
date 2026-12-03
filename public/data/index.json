@@ -3,7 +3,9 @@
     "date": "2026-12-03",
     "files": [
       "balance.json",
-      "meta.json"
+      "journey.json",
+      "meta.json",
+      "report.json"
     ]
   }
 ]

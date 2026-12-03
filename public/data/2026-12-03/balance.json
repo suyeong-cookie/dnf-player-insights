@@ -1,9 +1,9 @@
 {
   "date": "2026-12-03",
   "population": {
-    "total": 2479280,
-    "dealer": 2014531,
-    "buffer": 464749
+    "total": 2479579,
+    "dealer": 2014797,
+    "buffer": 464782
   },
   "jobs": [
     {
@@ -11,60 +11,60 @@
       "job_name": "프리스트(여)",
       "grow_name": "이단심판관",
       "role": "dealer",
-      "active_count": 24198,
+      "active_count": 24200,
       "share": 0.012,
-      "fame_p10": 26085,
+      "fame_p10": 26074,
       "fame_p50": 87122,
       "fame_p90": 123545,
-      "top_share_index": 0.8698
+      "top_share_index": 0.8704
     },
     {
       "unit_key": "0c1b401bb09241570d364420b3ba3fd7:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "프리스트(여)",
       "grow_name": "미스트리스",
       "role": "dealer",
-      "active_count": 20220,
+      "active_count": 20222,
       "share": 0.01,
-      "fame_p10": 19601,
-      "fame_p50": 82150,
-      "fame_p90": 123393,
-      "top_share_index": 0.8634
+      "fame_p10": 19600,
+      "fame_p50": 82154,
+      "fame_p90": 123400,
+      "top_share_index": 0.8641
     },
     {
       "unit_key": "0c1b401bb09241570d364420b3ba3fd7:a59ba19824dc3292b6075e29b3862ad3",
       "job_name": "프리스트(여)",
       "grow_name": "인파이터",
       "role": "dealer",
-      "active_count": 81695,
-      "share": 0.0406,
-      "fame_p10": 61517,
-      "fame_p50": 98093,
-      "fame_p90": 123293,
-      "top_share_index": 0.8154
+      "active_count": 81697,
+      "share": 0.0405,
+      "fame_p10": 61520,
+      "fame_p50": 98102,
+      "fame_p90": 123295,
+      "top_share_index": 0.8159
     },
     {
       "unit_key": "0c1b401bb09241570d364420b3ba3fd7:a9a4ef4552d46e39cf6c874a51126410",
       "job_name": "프리스트(여)",
       "grow_name": "무녀",
       "role": "dealer",
-      "active_count": 18533,
+      "active_count": 18534,
       "share": 0.0092,
-      "fame_p10": 18764,
-      "fame_p50": 80441,
-      "fame_p90": 123138,
-      "top_share_index": 0.8303
+      "fame_p10": 18765,
+      "fame_p50": 80438,
+      "fame_p90": 123127,
+      "top_share_index": 0.829
     },
     {
       "unit_key": "0c1b401bb09241570d364420b3ba3fd7:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "프리스트(여)",
       "grow_name": "크루세이더",
       "role": "buffer",
-      "active_count": 140455,
+      "active_count": 140465,
       "share": 0.3022,
-      "fame_p10": 47064,
+      "fame_p10": 47061,
       "fame_p50": 98812,
-      "fame_p90": 125046,
-      "top_share_index": 0.9748
+      "fame_p90": 125045,
+      "top_share_index": 0.9746
     },
     {
       "unit_key": "0c1b401bb09241570d364420b3ba3fd7:df3870efe8e8754011cd12fa03cd275f",
@@ -83,83 +83,83 @@
       "job_name": "나이트",
       "grow_name": "카오스",
       "role": "dealer",
-      "active_count": 23680,
+      "active_count": 23682,
       "share": 0.0118,
       "fame_p10": 21045,
-      "fame_p50": 90740,
-      "fame_p90": 124225,
-      "top_share_index": 1.0696
+      "fame_p50": 90745,
+      "fame_p90": 124222,
+      "top_share_index": 1.068
     },
     {
       "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "나이트",
       "grow_name": "드래곤나이트",
       "role": "dealer",
-      "active_count": 19096,
+      "active_count": 19097,
       "share": 0.0095,
-      "fame_p10": 17258,
-      "fame_p50": 80802,
-      "fame_p90": 123469,
-      "top_share_index": 0.8771
+      "fame_p10": 17260,
+      "fame_p50": 80807,
+      "fame_p90": 123457,
+      "top_share_index": 0.8768
     },
     {
       "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:a9a4ef4552d46e39cf6c874a51126410",
       "job_name": "나이트",
       "grow_name": "팔라딘",
       "role": "dealer",
-      "active_count": 41579,
+      "active_count": 41581,
       "share": 0.0206,
       "fame_p10": 20399,
-      "fame_p50": 87872,
-      "fame_p90": 123325,
-      "top_share_index": 0.8318
+      "fame_p50": 87873,
+      "fame_p90": 123327,
+      "top_share_index": 0.8314
     },
     {
       "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "나이트",
       "grow_name": "엘븐나이트",
       "role": "dealer",
-      "active_count": 12472,
+      "active_count": 12476,
       "share": 0.0062,
-      "fame_p10": 14004,
-      "fame_p50": 77410,
-      "fame_p90": 124133,
-      "top_share_index": 1.019
+      "fame_p10": 14006,
+      "fame_p50": 77429,
+      "fame_p90": 124132,
+      "top_share_index": 1.0184
     },
     {
       "unit_key": "1645c45aabb008c98406b3a16447040d:1ea78ae210f681a799feb4403a5c1e85",
       "job_name": "귀검사(여)",
       "grow_name": "다크템플러",
       "role": "dealer",
-      "active_count": 67320,
+      "active_count": 67327,
       "share": 0.0334,
-      "fame_p10": 47739,
-      "fame_p50": 98662,
-      "fame_p90": 123856,
-      "top_share_index": 0.9418
+      "fame_p10": 47728,
+      "fame_p50": 98664,
+      "fame_p90": 123853,
+      "top_share_index": 0.9411
     },
     {
       "unit_key": "1645c45aabb008c98406b3a16447040d:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "귀검사(여)",
       "grow_name": "베가본드",
       "role": "dealer",
-      "active_count": 41745,
+      "active_count": 41748,
       "share": 0.0207,
       "fame_p10": 28921,
-      "fame_p50": 95254,
-      "fame_p90": 124716,
-      "top_share_index": 1.2453
+      "fame_p50": 95257,
+      "fame_p90": 124719,
+      "top_share_index": 1.2464
     },
     {
       "unit_key": "1645c45aabb008c98406b3a16447040d:a59ba19824dc3292b6075e29b3862ad3",
       "job_name": "귀검사(여)",
       "grow_name": "블레이드",
       "role": "dealer",
-      "active_count": 59870,
+      "active_count": 59874,
       "share": 0.0297,
-      "fame_p10": 29234,
-      "fame_p50": 99212,
-      "fame_p90": 125108,
+      "fame_p10": 29227,
+      "fame_p50": 99204,
+      "fame_p90": 125107,
       "top_share_index": 1.5
     },
     {
@@ -167,72 +167,72 @@
       "job_name": "귀검사(여)",
       "grow_name": "데몬슬레이어",
       "role": "dealer",
-      "active_count": 29704,
+      "active_count": 29706,
       "share": 0.0147,
-      "fame_p10": 22056,
-      "fame_p50": 91180,
-      "fame_p90": 124505,
-      "top_share_index": 1.1637
+      "fame_p10": 22059,
+      "fame_p50": 91186,
+      "fame_p90": 124502,
+      "top_share_index": 1.163
     },
     {
       "unit_key": "1645c45aabb008c98406b3a16447040d:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "귀검사(여)",
       "grow_name": "소드마스터",
       "role": "dealer",
-      "active_count": 33223,
+      "active_count": 33225,
       "share": 0.0165,
-      "fame_p10": 21673,
+      "fame_p10": 21665,
       "fame_p50": 89409,
-      "fame_p90": 124403,
-      "top_share_index": 1.1196
+      "fame_p90": 124408,
+      "top_share_index": 1.1205
     },
     {
       "unit_key": "17e417b31686389eebff6d754c3401ea:4fdee159d5aa8874a1459861ced676ec",
       "job_name": "다크나이트",
       "grow_name": "자각1",
       "role": "dealer",
-      "active_count": 14522,
+      "active_count": 14525,
       "share": 0.0072,
-      "fame_p10": 14277,
-      "fame_p50": 77579,
-      "fame_p90": 123883,
-      "top_share_index": 0.9654
+      "fame_p10": 14253,
+      "fame_p50": 77571,
+      "fame_p90": 123895,
+      "top_share_index": 0.9677
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:1ea78ae210f681a799feb4403a5c1e85",
       "job_name": "마법사(여)",
       "grow_name": "소환사",
       "role": "dealer",
-      "active_count": 35118,
+      "active_count": 35124,
       "share": 0.0174,
-      "fame_p10": 22340,
+      "fame_p10": 22337,
       "fame_p50": 88954,
       "fame_p90": 123306,
-      "top_share_index": 0.8468
+      "top_share_index": 0.8479
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "마법사(여)",
       "grow_name": "마도학자",
       "role": "dealer",
-      "active_count": 25946,
+      "active_count": 25952,
       "share": 0.0129,
-      "fame_p10": 19894,
-      "fame_p50": 88128,
-      "fame_p90": 124503,
-      "top_share_index": 1.1465
+      "fame_p10": 19891,
+      "fame_p50": 88150,
+      "fame_p90": 124499,
+      "top_share_index": 1.1452
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:a59ba19824dc3292b6075e29b3862ad3",
       "job_name": "마법사(여)",
       "grow_name": "인챈트리스",
       "role": "buffer",
-      "active_count": 73172,
-      "share": 0.1574,
-      "fame_p10": 42220,
-      "fame_p50": 97352,
+      "active_count": 73180,
+      "share": 0.1575,
+      "fame_p10": 42207,
+      "fame_p50": 97369,
       "fame_p90": 125146,
-      "top_share_index": 1.03
+      "top_share_index": 1.0297
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:a59ba19824dc3292b6075e29b3862ad3",
@@ -251,12 +251,12 @@
       "job_name": "마법사(여)",
       "grow_name": "배틀메이지",
       "role": "dealer",
-      "active_count": 36007,
+      "active_count": 36013,
       "share": 0.0179,
-      "fame_p10": 32377,
-      "fame_p50": 93916,
+      "fame_p10": 32378,
+      "fame_p50": 93913,
       "fame_p90": 124764,
-      "top_share_index": 1.248
+      "top_share_index": 1.2483
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:df3870efe8e8754011cd12fa03cd275f",
@@ -265,34 +265,34 @@
       "role": "dealer",
       "active_count": 29063,
       "share": 0.0144,
-      "fame_p10": 21529,
-      "fame_p50": 89750,
-      "fame_p90": 124731,
-      "top_share_index": 1.2142
+      "fame_p10": 21523,
+      "fame_p50": 89778,
+      "fame_p90": 124741,
+      "top_share_index": 1.2156
     },
     {
       "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:1ea78ae210f681a799feb4403a5c1e85",
       "job_name": "마창사",
       "grow_name": "듀얼리스트",
       "role": "dealer",
-      "active_count": 11012,
+      "active_count": 11013,
       "share": 0.0055,
-      "fame_p10": 17183,
-      "fame_p50": 78086,
-      "fame_p90": 121748,
-      "top_share_index": 0.701
+      "fame_p10": 17168,
+      "fame_p50": 78079,
+      "fame_p90": 121752,
+      "top_share_index": 0.7017
     },
     {
       "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "마창사",
       "grow_name": "다크 랜서",
       "role": "dealer",
-      "active_count": 17678,
+      "active_count": 17680,
       "share": 0.0088,
       "fame_p10": 19695,
-      "fame_p50": 82768,
+      "fame_p50": 82762,
       "fame_p90": 122657,
-      "top_share_index": 0.737
+      "top_share_index": 0.7368
     },
     {
       "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:a9a4ef4552d46e39cf6c874a51126410",
@@ -301,94 +301,94 @@
       "role": "dealer",
       "active_count": 22652,
       "share": 0.0112,
-      "fame_p10": 25919,
-      "fame_p50": 89396,
-      "fame_p90": 123485,
-      "top_share_index": 0.8656
+      "fame_p10": 25917,
+      "fame_p50": 89398,
+      "fame_p90": 123484,
+      "top_share_index": 0.8663
     },
     {
       "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "마창사",
       "grow_name": "뱅가드",
       "role": "dealer",
-      "active_count": 17913,
+      "active_count": 17914,
       "share": 0.0089,
       "fame_p10": 20381,
-      "fame_p50": 84442,
-      "fame_p90": 123105,
-      "top_share_index": 0.8077
+      "fame_p50": 84444,
+      "fame_p90": 123098,
+      "top_share_index": 0.8075
     },
     {
       "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:1ea78ae210f681a799feb4403a5c1e85",
       "job_name": "귀검사(남)",
       "grow_name": "소울브링어",
       "role": "dealer",
-      "active_count": 35435,
+      "active_count": 35440,
       "share": 0.0176,
-      "fame_p10": 21125,
-      "fame_p50": 89475,
-      "fame_p90": 124383,
-      "top_share_index": 1.1096
+      "fame_p10": 21120,
+      "fame_p50": 89476,
+      "fame_p90": 124387,
+      "top_share_index": 1.1114
     },
     {
       "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "귀검사(남)",
       "grow_name": "아수라",
       "role": "dealer",
-      "active_count": 83259,
-      "share": 0.0413,
-      "fame_p10": 28162,
-      "fame_p50": 91553,
-      "fame_p90": 122800,
-      "top_share_index": 0.7414
+      "active_count": 83353,
+      "share": 0.0414,
+      "fame_p10": 27888,
+      "fame_p50": 91480,
+      "fame_p90": 122795,
+      "top_share_index": 0.7405
     },
     {
       "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:a59ba19824dc3292b6075e29b3862ad3",
       "job_name": "귀검사(남)",
       "grow_name": "검귀",
       "role": "dealer",
-      "active_count": 34985,
+      "active_count": 34994,
       "share": 0.0174,
-      "fame_p10": 16461,
-      "fame_p50": 82692,
-      "fame_p90": 123028,
-      "top_share_index": 0.804
+      "fame_p10": 16458,
+      "fame_p50": 82672,
+      "fame_p90": 123027,
+      "top_share_index": 0.8039
     },
     {
       "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:a9a4ef4552d46e39cf6c874a51126410",
       "job_name": "귀검사(남)",
       "grow_name": "버서커",
       "role": "dealer",
-      "active_count": 49079,
+      "active_count": 49082,
       "share": 0.0244,
-      "fame_p10": 27659,
-      "fame_p50": 93637,
-      "fame_p90": 124230,
-      "top_share_index": 1.0566
+      "fame_p10": 27634,
+      "fame_p50": 93635,
+      "fame_p90": 124235,
+      "top_share_index": 1.0577
     },
     {
       "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "귀검사(남)",
       "grow_name": "웨펀마스터",
       "role": "dealer",
-      "active_count": 56486,
+      "active_count": 56491,
       "share": 0.028,
-      "fame_p10": 33378,
-      "fame_p50": 98942,
-      "fame_p90": 125133,
-      "top_share_index": 1.4266
+      "fame_p10": 33370,
+      "fame_p50": 98946,
+      "fame_p90": 125137,
+      "top_share_index": 1.4272
     },
     {
       "unit_key": "8d4d2001cdb357e41633c234eb7501b5:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "제국기사",
       "grow_name": "브레이커",
       "role": "dealer",
-      "active_count": 92409,
+      "active_count": 92417,
       "share": 0.0459,
       "fame_p10": 55046,
-      "fame_p50": 94493,
-      "fame_p90": 122465,
-      "top_share_index": 0.7093
+      "fame_p50": 94495,
+      "fame_p90": 122471,
+      "top_share_index": 0.71
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:1ea78ae210f681a799feb4403a5c1e85",
@@ -398,33 +398,33 @@
       "active_count": 26183,
       "share": 0.013,
       "fame_p10": 20398,
-      "fame_p50": 84547,
-      "fame_p90": 122597,
-      "top_share_index": 0.7371
+      "fame_p50": 84560,
+      "fame_p90": 122596,
+      "top_share_index": 0.7365
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "거너(여)",
       "grow_name": "스핏파이어",
       "role": "dealer",
-      "active_count": 23536,
+      "active_count": 23539,
       "share": 0.0117,
-      "fame_p10": 19068,
-      "fame_p50": 82710,
-      "fame_p90": 123890,
-      "top_share_index": 0.9674
+      "fame_p10": 19069,
+      "fame_p50": 82700,
+      "fame_p90": 123886,
+      "top_share_index": 0.9662
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:a59ba19824dc3292b6075e29b3862ad3",
       "job_name": "거너(여)",
       "grow_name": "패러메딕",
       "role": "buffer",
-      "active_count": 100419,
+      "active_count": 100422,
       "share": 0.2161,
       "fame_p10": 47905,
-      "fame_p50": 96400,
-      "fame_p90": 124670,
-      "top_share_index": 0.802
+      "fame_p50": 96398,
+      "fame_p90": 124668,
+      "top_share_index": 0.8016
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:a59ba19824dc3292b6075e29b3862ad3",
@@ -446,9 +446,9 @@
       "active_count": 24964,
       "share": 0.0124,
       "fame_p10": 18724,
-      "fame_p50": 80752,
+      "fame_p50": 80757,
       "fame_p90": 122050,
-      "top_share_index": 0.6881
+      "top_share_index": 0.688
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:df3870efe8e8754011cd12fa03cd275f",
@@ -458,21 +458,21 @@
       "active_count": 29851,
       "share": 0.0148,
       "fame_p10": 25090,
-      "fame_p50": 93495,
-      "fame_p90": 124668,
-      "top_share_index": 1.2059
+      "fame_p50": 93503,
+      "fame_p90": 124664,
+      "top_share_index": 1.2049
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:1ea78ae210f681a799feb4403a5c1e85",
       "job_name": "총검사",
       "grow_name": "요원",
       "role": "dealer",
-      "active_count": 20451,
+      "active_count": 20452,
       "share": 0.0102,
-      "fame_p10": 19430,
-      "fame_p50": 85572,
+      "fame_p10": 19431,
+      "fame_p50": 85567,
       "fame_p90": 124237,
-      "top_share_index": 1.0493
+      "top_share_index": 1.0494
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -483,20 +483,20 @@
       "share": 0.0049,
       "fame_p10": 14297,
       "fame_p50": 76835,
-      "fame_p90": 119862,
-      "top_share_index": 0.5553
+      "fame_p90": 119836,
+      "top_share_index": 0.5531
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:a9a4ef4552d46e39cf6c874a51126410",
       "job_name": "총검사",
       "grow_name": "트러블 슈터",
       "role": "dealer",
-      "active_count": 17188,
+      "active_count": 17189,
       "share": 0.0085,
       "fame_p10": 19358,
-      "fame_p50": 82994,
-      "fame_p90": 123108,
-      "top_share_index": 0.8133
+      "fame_p50": 83010,
+      "fame_p90": 123105,
+      "top_share_index": 0.8125
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:df3870efe8e8754011cd12fa03cd275f",
@@ -507,248 +507,248 @@
       "share": 0.0075,
       "fame_p10": 16614,
       "fame_p50": 80005,
-      "fame_p90": 121853,
-      "top_share_index": 0.7036
+      "fame_p90": 121844,
+      "top_share_index": 0.7027
     },
     {
       "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:1ea78ae210f681a799feb4403a5c1e85",
       "job_name": "마법사(남)",
       "grow_name": "빙결사",
       "role": "dealer",
-      "active_count": 16018,
+      "active_count": 16020,
       "share": 0.008,
-      "fame_p10": 18258,
-      "fame_p50": 80106,
-      "fame_p90": 121732,
-      "top_share_index": 0.7054
+      "fame_p10": 18272,
+      "fame_p50": 80110,
+      "fame_p90": 121722,
+      "top_share_index": 0.7045
     },
     {
       "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "마법사(남)",
       "grow_name": "스위프트 마스터",
       "role": "dealer",
-      "active_count": 26501,
+      "active_count": 26504,
       "share": 0.0132,
       "fame_p10": 19069,
-      "fame_p50": 82351,
-      "fame_p90": 121062,
-      "top_share_index": 0.612
+      "fame_p50": 82352,
+      "fame_p90": 121066,
+      "top_share_index": 0.6133
     },
     {
       "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:a59ba19824dc3292b6075e29b3862ad3",
       "job_name": "마법사(남)",
       "grow_name": "디멘션워커",
       "role": "dealer",
-      "active_count": 10538,
+      "active_count": 10541,
       "share": 0.0052,
-      "fame_p10": 14108,
-      "fame_p50": 76034,
+      "fame_p10": 14088,
+      "fame_p50": 76030,
       "fame_p90": 120204,
-      "top_share_index": 0.631
+      "top_share_index": 0.6326
     },
     {
       "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:a9a4ef4552d46e39cf6c874a51126410",
       "job_name": "마법사(남)",
       "grow_name": "블러드 메이지",
       "role": "dealer",
-      "active_count": 15455,
+      "active_count": 15456,
       "share": 0.0077,
       "fame_p10": 19239,
-      "fame_p50": 81255,
-      "fame_p90": 122948,
-      "top_share_index": 0.7867
+      "fame_p50": 81270,
+      "fame_p90": 122969,
+      "top_share_index": 0.7884
     },
     {
       "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "마법사(남)",
       "grow_name": "엘레멘탈 바머",
       "role": "dealer",
-      "active_count": 13200,
+      "active_count": 13201,
       "share": 0.0066,
       "fame_p10": 14449,
-      "fame_p50": 76529,
-      "fame_p90": 121988,
-      "top_share_index": 0.7249
+      "fame_p50": 76540,
+      "fame_p90": 121972,
+      "top_share_index": 0.7217
     },
     {
       "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:1ea78ae210f681a799feb4403a5c1e85",
       "job_name": "격투가(여)",
       "grow_name": "스트라이커",
       "role": "dealer",
-      "active_count": 34433,
+      "active_count": 34435,
       "share": 0.0171,
-      "fame_p10": 30458,
+      "fame_p10": 30460,
       "fame_p50": 96642,
-      "fame_p90": 124649,
-      "top_share_index": 1.2394
+      "fame_p90": 124647,
+      "top_share_index": 1.239
     },
     {
       "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "격투가(여)",
       "grow_name": "그래플러",
       "role": "dealer",
-      "active_count": 22921,
+      "active_count": 22924,
       "share": 0.0114,
-      "fame_p10": 19587,
-      "fame_p50": 83162,
-      "fame_p90": 123098,
-      "top_share_index": 0.8197
+      "fame_p10": 19590,
+      "fame_p50": 83174,
+      "fame_p90": 123099,
+      "top_share_index": 0.8203
     },
     {
       "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:a9a4ef4552d46e39cf6c874a51126410",
       "job_name": "격투가(여)",
       "grow_name": "스트리트파이터",
       "role": "dealer",
-      "active_count": 26643,
+      "active_count": 26646,
       "share": 0.0132,
-      "fame_p10": 20271,
-      "fame_p50": 91023,
-      "fame_p90": 124324,
-      "top_share_index": 1.1109
+      "fame_p10": 20250,
+      "fame_p50": 91034,
+      "fame_p90": 124330,
+      "top_share_index": 1.1124
     },
     {
       "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "격투가(여)",
       "grow_name": "넨마스터",
       "role": "dealer",
-      "active_count": 87175,
+      "active_count": 87181,
       "share": 0.0433,
-      "fame_p10": 39121,
-      "fame_p50": 96392,
+      "fame_p10": 39122,
+      "fame_p50": 96385,
       "fame_p90": 124619,
-      "top_share_index": 1.2188
+      "top_share_index": 1.2187
     },
     {
       "unit_key": "afdf3b989339de478e85b614d274d1ef:1ea78ae210f681a799feb4403a5c1e85",
       "job_name": "거너(남)",
       "grow_name": "런처",
       "role": "dealer",
-      "active_count": 33419,
+      "active_count": 33423,
       "share": 0.0166,
-      "fame_p10": 24078,
+      "fame_p10": 24081,
       "fame_p50": 91857,
-      "fame_p90": 123919,
-      "top_share_index": 0.9649
+      "fame_p90": 123915,
+      "top_share_index": 0.9646
     },
     {
       "unit_key": "afdf3b989339de478e85b614d274d1ef:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "거너(남)",
       "grow_name": "스핏파이어",
       "role": "dealer",
-      "active_count": 23030,
+      "active_count": 23033,
       "share": 0.0114,
       "fame_p10": 20117,
-      "fame_p50": 85810,
-      "fame_p90": 123148,
-      "top_share_index": 0.8119
+      "fame_p50": 85806,
+      "fame_p90": 123139,
+      "top_share_index": 0.8112
     },
     {
       "unit_key": "afdf3b989339de478e85b614d274d1ef:a59ba19824dc3292b6075e29b3862ad3",
       "job_name": "거너(남)",
       "grow_name": "어썰트",
       "role": "dealer",
-      "active_count": 19997,
+      "active_count": 19999,
       "share": 0.0099,
       "fame_p10": 13665,
-      "fame_p50": 75512,
-      "fame_p90": 119062,
-      "top_share_index": 0.547
+      "fame_p50": 75520,
+      "fame_p90": 119059,
+      "top_share_index": 0.5473
     },
     {
       "unit_key": "afdf3b989339de478e85b614d274d1ef:a9a4ef4552d46e39cf6c874a51126410",
       "job_name": "거너(남)",
       "grow_name": "메카닉",
       "role": "dealer",
-      "active_count": 19163,
+      "active_count": 19165,
       "share": 0.0095,
-      "fame_p10": 15856,
-      "fame_p50": 77589,
-      "fame_p90": 119161,
-      "top_share_index": 0.5735
+      "fame_p10": 15849,
+      "fame_p50": 77577,
+      "fame_p90": 119212,
+      "top_share_index": 0.5743
     },
     {
       "unit_key": "afdf3b989339de478e85b614d274d1ef:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "거너(남)",
       "grow_name": "레인저",
       "role": "dealer",
-      "active_count": 47733,
+      "active_count": 47741,
       "share": 0.0237,
-      "fame_p10": 37166,
-      "fame_p50": 99609,
+      "fame_p10": 37156,
+      "fame_p50": 99627,
       "fame_p90": 125305,
-      "top_share_index": 1.479
+      "top_share_index": 1.4792
     },
     {
       "unit_key": "b522a95d819a5559b775deb9a490e49a:4fdee159d5aa8874a1459861ced676ec",
       "job_name": "크리에이터",
       "grow_name": "자각1",
       "role": "dealer",
-      "active_count": 8992,
+      "active_count": 8994,
       "share": 0.0045,
-      "fame_p10": 7731,
+      "fame_p10": 7734,
       "fame_p50": 50913,
-      "fame_p90": 115620,
-      "top_share_index": 0.5315
+      "fame_p90": 115554,
+      "top_share_index": 0.5302
     },
     {
       "unit_key": "b9cb48777665de22c006fabaf9a560b3:1ea78ae210f681a799feb4403a5c1e85",
       "job_name": "아처",
       "grow_name": "트래블러",
       "role": "dealer",
-      "active_count": 58160,
+      "active_count": 58167,
       "share": 0.0289,
       "fame_p10": 28619,
-      "fame_p50": 97840,
+      "fame_p50": 97847,
       "fame_p90": 125121,
-      "top_share_index": 1.4856
+      "top_share_index": 1.4846
     },
     {
       "unit_key": "b9cb48777665de22c006fabaf9a560b3:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "아처",
       "grow_name": "비질란테",
       "role": "dealer",
-      "active_count": 34927,
+      "active_count": 34932,
       "share": 0.0173,
-      "fame_p10": 25792,
-      "fame_p50": 94897,
-      "fame_p90": 125169,
-      "top_share_index": 1.5196
+      "fame_p10": 25797,
+      "fame_p50": 94890,
+      "fame_p90": 125168,
+      "top_share_index": 1.519
     },
     {
       "unit_key": "b9cb48777665de22c006fabaf9a560b3:a59ba19824dc3292b6075e29b3862ad3",
       "job_name": "아처",
       "grow_name": "키메라",
       "role": "dealer",
-      "active_count": 66504,
+      "active_count": 66507,
       "share": 0.033,
-      "fame_p10": 36964,
-      "fame_p50": 94834,
-      "fame_p90": 124997,
-      "top_share_index": 1.3881
+      "fame_p10": 36963,
+      "fame_p50": 94840,
+      "fame_p90": 124996,
+      "top_share_index": 1.3877
     },
     {
       "unit_key": "b9cb48777665de22c006fabaf9a560b3:a9a4ef4552d46e39cf6c874a51126410",
       "job_name": "아처",
       "grow_name": "헌터",
       "role": "dealer",
-      "active_count": 39937,
+      "active_count": 39940,
       "share": 0.0198,
       "fame_p10": 27777,
-      "fame_p50": 94152,
-      "fame_p90": 124927,
-      "top_share_index": 1.4151
+      "fame_p50": 94150,
+      "fame_p90": 124923,
+      "top_share_index": 1.4122
     },
     {
       "unit_key": "b9cb48777665de22c006fabaf9a560b3:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "아처",
       "grow_name": "뮤즈",
       "role": "buffer",
-      "active_count": 88744,
+      "active_count": 88753,
       "share": 0.191,
-      "fame_p10": 44223,
-      "fame_p50": 100312,
-      "fame_p90": 125430,
-      "top_share_index": 1.2145
+      "fame_p10": 44250,
+      "fame_p50": 100307,
+      "fame_p90": 125431,
+      "top_share_index": 1.2151
     },
     {
       "unit_key": "b9cb48777665de22c006fabaf9a560b3:df3870efe8e8754011cd12fa03cd275f",
@@ -767,60 +767,60 @@
       "job_name": "격투가(남)",
       "grow_name": "스트라이커",
       "role": "dealer",
-      "active_count": 18790,
+      "active_count": 18793,
       "share": 0.0093,
       "fame_p10": 19635,
-      "fame_p50": 81766,
-      "fame_p90": 122321,
-      "top_share_index": 0.7248
+      "fame_p50": 81759,
+      "fame_p90": 122325,
+      "top_share_index": 0.7256
     },
     {
       "unit_key": "ca0f0e0e9e1d55b5f9955b03d9dd213c:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "격투가(남)",
       "grow_name": "그래플러",
       "role": "dealer",
-      "active_count": 13289,
+      "active_count": 13288,
       "share": 0.0066,
-      "fame_p10": 17692,
-      "fame_p50": 79492,
-      "fame_p90": 122188,
-      "top_share_index": 0.696
+      "fame_p10": 17729,
+      "fame_p50": 79488,
+      "fame_p90": 122193,
+      "top_share_index": 0.6959
     },
     {
       "unit_key": "ca0f0e0e9e1d55b5f9955b03d9dd213c:a9a4ef4552d46e39cf6c874a51126410",
       "job_name": "격투가(남)",
       "grow_name": "스트리트파이터",
       "role": "dealer",
-      "active_count": 10366,
+      "active_count": 10367,
       "share": 0.0051,
-      "fame_p10": 13312,
+      "fame_p10": 13310,
       "fame_p50": 74868,
-      "fame_p90": 120018,
-      "top_share_index": 0.6424
+      "fame_p90": 120017,
+      "top_share_index": 0.6432
     },
     {
       "unit_key": "ca0f0e0e9e1d55b5f9955b03d9dd213c:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "격투가(남)",
       "grow_name": "넨마스터",
       "role": "dealer",
-      "active_count": 26853,
+      "active_count": 26856,
       "share": 0.0133,
       "fame_p10": 18608,
-      "fame_p50": 81580,
-      "fame_p90": 122413,
-      "top_share_index": 0.741
+      "fame_p50": 81582,
+      "fame_p90": 122418,
+      "top_share_index": 0.7422
     },
     {
       "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:1ea78ae210f681a799feb4403a5c1e85",
       "job_name": "도적",
       "grow_name": "사령술사",
       "role": "dealer",
-      "active_count": 17781,
+      "active_count": 17782,
       "share": 0.0088,
       "fame_p10": 18163,
-      "fame_p50": 81059,
-      "fame_p90": 122638,
-      "top_share_index": 0.771
+      "fame_p50": 81064,
+      "fame_p90": 122642,
+      "top_share_index": 0.7719
     },
     {
       "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -830,93 +830,93 @@
       "active_count": 9337,
       "share": 0.0046,
       "fame_p10": 12606,
-      "fame_p50": 71854,
+      "fame_p50": 71869,
       "fame_p90": 121356,
-      "top_share_index": 0.7293
+      "top_share_index": 0.728
     },
     {
       "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:a9a4ef4552d46e39cf6c874a51126410",
       "job_name": "도적",
       "grow_name": "쿠노이치",
       "role": "dealer",
-      "active_count": 18016,
+      "active_count": 18015,
       "share": 0.0089,
-      "fame_p10": 14716,
-      "fame_p50": 76314,
-      "fame_p90": 120129,
-      "top_share_index": 0.5966
+      "fame_p10": 14715,
+      "fame_p50": 76330,
+      "fame_p90": 120144,
+      "top_share_index": 0.5976
     },
     {
       "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "도적",
       "grow_name": "로그",
       "role": "dealer",
-      "active_count": 18715,
+      "active_count": 18717,
       "share": 0.0093,
       "fame_p10": 19610,
-      "fame_p50": 85398,
+      "fame_p50": 85409,
       "fame_p90": 124217,
-      "top_share_index": 1.0488
+      "top_share_index": 1.049
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:1ea78ae210f681a799feb4403a5c1e85",
       "job_name": "프리스트(남)",
       "grow_name": "인파이터",
       "role": "dealer",
-      "active_count": 21732,
+      "active_count": 21734,
       "share": 0.0108,
-      "fame_p10": 20044,
-      "fame_p50": 84883,
-      "fame_p90": 124114,
-      "top_share_index": 1.0219
+      "fame_p10": 20045,
+      "fame_p50": 84878,
+      "fame_p90": 124120,
+      "top_share_index": 1.0225
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "job_name": "프리스트(남)",
       "grow_name": "어벤저",
       "role": "dealer",
-      "active_count": 12528,
+      "active_count": 12530,
       "share": 0.0062,
-      "fame_p10": 14048,
-      "fame_p50": 76426,
-      "fame_p90": 121443,
-      "top_share_index": 0.6657
+      "fame_p10": 14038,
+      "fame_p50": 76414,
+      "fame_p90": 121442,
+      "top_share_index": 0.6662
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:a9a4ef4552d46e39cf6c874a51126410",
       "job_name": "프리스트(남)",
       "grow_name": "퇴마사",
       "role": "dealer",
-      "active_count": 20370,
+      "active_count": 20372,
       "share": 0.0101,
-      "fame_p10": 19760,
-      "fame_p50": 81818,
+      "fame_p10": 19759,
+      "fame_p50": 81806,
       "fame_p90": 122754,
-      "top_share_index": 0.7741
+      "top_share_index": 0.7743
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "프리스트(남)",
       "grow_name": "크루세이더",
       "role": "buffer",
-      "active_count": 61959,
+      "active_count": 61962,
       "share": 0.1333,
-      "fame_p10": 39488,
-      "fame_p50": 98001,
-      "fame_p90": 125147,
-      "top_share_index": 1.0355
+      "fame_p10": 39491,
+      "fame_p50": 98013,
+      "fame_p90": 125148,
+      "top_share_index": 1.0361
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:df3870efe8e8754011cd12fa03cd275f",
       "job_name": "프리스트(남)",
       "grow_name": "크루세이더",
       "role": "dealer",
-      "active_count": 18414,
+      "active_count": 18415,
       "share": 0.0091,
-      "fame_p10": 40618,
-      "fame_p50": 84658,
+      "fame_p10": 40623,
+      "fame_p50": 84672,
       "fame_p90": 118609,
-      "top_share_index": 0.4751
+      "top_share_index": 0.4761
     }
   ],
   "segments": [
@@ -926,14 +926,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.5515,
-      "amp_share": 0.2915,
-      "high_rarity_share": 0.7098,
+      "reinforce_mean": 3.1617,
+      "amp_share": 0.3617,
+      "high_rarity_share": 0.735,
       "top_set": {
-        "name": "칠흑의 정화 세트",
+        "name": "마력의 영역 세트",
         "share": 0.22
       },
-      "set_diversity": 0.9135
+      "set_diversity": 0.9151
     },
     {
       "unit_key": "0c1b401bb09241570d364420b3ba3fd7:1ea78ae210f681a799feb4403a5c1e85",
@@ -941,14 +941,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.4733,
-      "amp_share": 0.7317,
+      "reinforce_mean": 8.4,
+      "amp_share": 0.7483,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "무리 사냥의 길잡이 세트",
-        "share": 0.2
+        "share": 0.18
       },
-      "set_diversity": 0.9281
+      "set_diversity": 0.9109
     },
     {
       "unit_key": "0c1b401bb09241570d364420b3ba3fd7:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -956,74 +956,74 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 1.8747,
-      "amp_share": 0.1333,
-      "high_rarity_share": 0.6064,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.14
-      },
-      "set_diversity": 0.9663
-    },
-    {
-      "unit_key": "0c1b401bb09241570d364420b3ba3fd7:4a1459a4fa3c7f59b6da2e43382ed0b9",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 9.41,
-      "amp_share": 0.8367,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.16
-      },
-      "set_diversity": 0.9477
-    },
-    {
-      "unit_key": "0c1b401bb09241570d364420b3ba3fd7:a59ba19824dc3292b6075e29b3862ad3",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.4533,
-      "amp_share": 0.2417,
-      "high_rarity_share": 0.9583,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.32
-      },
-      "set_diversity": 0.7636
-    },
-    {
-      "unit_key": "0c1b401bb09241570d364420b3ba3fd7:a59ba19824dc3292b6075e29b3862ad3",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 7.5967,
-      "amp_share": 0.785,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.3
-      },
-      "set_diversity": 0.8746
-    },
-    {
-      "unit_key": "0c1b401bb09241570d364420b3ba3fd7:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 1.9967,
-      "amp_share": 0.1517,
-      "high_rarity_share": 0.5067,
+      "reinforce_mean": 2.1867,
+      "amp_share": 0.1433,
+      "high_rarity_share": 0.6517,
       "top_set": {
         "name": "칠흑의 정화 세트",
         "share": 0.26
       },
-      "set_diversity": 0.8249
+      "set_diversity": 0.9025
+    },
+    {
+      "unit_key": "0c1b401bb09241570d364420b3ba3fd7:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 9.2383,
+      "amp_share": 0.8233,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.26
+      },
+      "set_diversity": 0.9156
+    },
+    {
+      "unit_key": "0c1b401bb09241570d364420b3ba3fd7:a59ba19824dc3292b6075e29b3862ad3",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.3421,
+      "amp_share": 0.1953,
+      "high_rarity_share": 0.9733,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.38
+      },
+      "set_diversity": 0.7118
+    },
+    {
+      "unit_key": "0c1b401bb09241570d364420b3ba3fd7:a59ba19824dc3292b6075e29b3862ad3",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.5233,
+      "amp_share": 0.8367,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.34
+      },
+      "set_diversity": 0.8597
+    },
+    {
+      "unit_key": "0c1b401bb09241570d364420b3ba3fd7:a9a4ef4552d46e39cf6c874a51126410",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.535,
+      "amp_share": 0.2267,
+      "high_rarity_share": 0.56,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.24
+      },
+      "set_diversity": 0.9101
     },
     {
       "unit_key": "0c1b401bb09241570d364420b3ba3fd7:a9a4ef4552d46e39cf6c874a51126410",
@@ -1031,14 +1031,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.7083,
-      "amp_share": 0.9,
+      "reinforce_mean": 9.3833,
+      "amp_share": 0.87,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.34
+        "share": 0.32
       },
-      "set_diversity": 0.8521
+      "set_diversity": 0.9025
     },
     {
       "unit_key": "0c1b401bb09241570d364420b3ba3fd7:df3870efe8e8754011cd12fa03cd275f",
@@ -1046,14 +1046,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 3.9123,
-      "amp_share": 0.6097,
-      "high_rarity_share": 0.9383,
+      "reinforce_mean": 3.69,
+      "amp_share": 0.4883,
+      "high_rarity_share": 0.955,
       "top_set": {
         "name": "영원히 이어지는 황금향 세트",
-        "share": 0.24
+        "share": 0.34
       },
-      "set_diversity": 0.8999
+      "set_diversity": 0.8054
     },
     {
       "unit_key": "0c1b401bb09241570d364420b3ba3fd7:df3870efe8e8754011cd12fa03cd275f",
@@ -1061,14 +1061,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 10.5133,
-      "amp_share": 0.9983,
+      "reinforce_mean": 10.59,
+      "amp_share": 0.9967,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "영원히 이어지는 황금향 세트",
-        "share": 0.7
+        "share": 0.68
       },
-      "set_diversity": 0.5411
+      "set_diversity": 0.6017
     },
     {
       "unit_key": "0c1b401bb09241570d364420b3ba3fd7:df3870efe8e8754011cd12fa03cd275f",
@@ -1106,14 +1106,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.3215,
-      "amp_share": 0.2385,
-      "high_rarity_share": 0.77,
+      "reinforce_mean": 1.5553,
+      "amp_share": 0.2554,
+      "high_rarity_share": 0.7142,
       "top_set": {
-        "name": "마력의 영역 세트",
-        "share": 0.28
+        "name": "소울 페어리 세트",
+        "share": 0.26
       },
-      "set_diversity": 0.8885
+      "set_diversity": 0.8504
     },
     {
       "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:1ea78ae210f681a799feb4403a5c1e85",
@@ -1121,14 +1121,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 7.9323,
-      "amp_share": 0.8,
+      "reinforce_mean": 8.3923,
+      "amp_share": 0.8369,
       "high_rarity_share": 0.9231,
       "top_set": {
         "name": "에테리얼 오브 아츠 세트",
-        "share": 0.18
+        "share": 0.16
       },
-      "set_diversity": 0.9354
+      "set_diversity": 0.9297
     },
     {
       "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -1136,269 +1136,269 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 1.64,
-      "amp_share": 0.1717,
-      "high_rarity_share": 0.5417,
+      "reinforce_mean": 1.5417,
+      "amp_share": 0.1533,
+      "high_rarity_share": 0.56,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.2
+      },
+      "set_diversity": 0.9326
+    },
+    {
+      "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.5467,
+      "amp_share": 0.8583,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.2
+      },
+      "set_diversity": 0.8962
+    },
+    {
+      "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:a9a4ef4552d46e39cf6c874a51126410",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.7477,
+      "amp_share": 0.2191,
+      "high_rarity_share": 0.7067,
       "top_set": {
         "name": "마력의 영역 세트",
         "share": 0.2
       },
-      "set_diversity": 0.9077
+      "set_diversity": 0.9047
     },
     {
-      "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:a9a4ef4552d46e39cf6c874a51126410",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.7783,
-      "amp_share": 0.8983,
+      "reinforce_mean": 7.9133,
+      "amp_share": 0.7917,
       "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.14
+      },
+      "set_diversity": 0.9436
+    },
+    {
+      "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.1815,
+      "amp_share": 0.1585,
+      "high_rarity_share": 0.3603,
+      "top_set": {
+        "name": "소울 페어리 세트",
+        "share": 0.26
+      },
+      "set_diversity": 0.9045
+    },
+    {
+      "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.8385,
+      "amp_share": 0.8108,
+      "high_rarity_share": 0.9231,
+      "top_set": {
+        "name": "영원히 이어지는 황금향 세트",
+        "share": 0.24
+      },
+      "set_diversity": 0.9016
+    },
+    {
+      "unit_key": "1645c45aabb008c98406b3a16447040d:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 3.0614,
+      "amp_share": 0.3033,
+      "high_rarity_share": 0.95,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.34
+      },
+      "set_diversity": 0.8702
+    },
+    {
+      "unit_key": "1645c45aabb008c98406b3a16447040d:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 9.045,
+      "amp_share": 0.83,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.54
+      },
+      "set_diversity": 0.7168
+    },
+    {
+      "unit_key": "1645c45aabb008c98406b3a16447040d:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 3.1681,
+      "amp_share": 0.2414,
+      "high_rarity_share": 0.906,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.3
+      },
+      "set_diversity": 0.8729
+    },
+    {
+      "unit_key": "1645c45aabb008c98406b3a16447040d:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 10.1677,
+      "amp_share": 0.8169,
+      "high_rarity_share": 0.9985,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.18
+      },
+      "set_diversity": 0.9394
+    },
+    {
+      "unit_key": "1645c45aabb008c98406b3a16447040d:a59ba19824dc3292b6075e29b3862ad3",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 4.1533,
+      "amp_share": 0.405,
+      "high_rarity_share": 0.9417,
       "top_set": {
         "name": "칠흑의 정화 세트",
         "share": 0.2
       },
-      "set_diversity": 0.9764
+      "set_diversity": 0.9379
     },
     {
-      "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.0752,
-      "amp_share": 0.1908,
-      "high_rarity_share": 0.79,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.24
-      },
-      "set_diversity": 0.9094
-    },
-    {
-      "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:a9a4ef4552d46e39cf6c874a51126410",
+      "unit_key": "1645c45aabb008c98406b3a16447040d:a59ba19824dc3292b6075e29b3862ad3",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.1117,
-      "amp_share": 0.765,
+      "reinforce_mean": 10.4567,
+      "amp_share": 0.96,
       "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "무리 사냥의 길잡이 세트",
-        "share": 0.18
-      },
-      "set_diversity": 0.9504
-    },
-    {
-      "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.0569,
-      "amp_share": 0.1692,
-      "high_rarity_share": 0.4201,
-      "top_set": {
-        "name": "소울 페어리 세트",
-        "share": 0.18
-      },
-      "set_diversity": 0.9265
-    },
-    {
-      "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 8.9508,
-      "amp_share": 0.7892,
-      "high_rarity_share": 0.9231,
       "top_set": {
         "name": "용투장의 난 세트",
         "share": 0.22
       },
-      "set_diversity": 0.8846
+      "set_diversity": 0.9066
     },
     {
-      "unit_key": "1645c45aabb008c98406b3a16447040d:1ea78ae210f681a799feb4403a5c1e85",
+      "unit_key": "1645c45aabb008c98406b3a16447040d:a9a4ef4552d46e39cf6c874a51126410",
       "role": "dealer",
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 3.1022,
-      "amp_share": 0.3078,
-      "high_rarity_share": 0.9567,
+      "reinforce_mean": 3.0895,
+      "amp_share": 0.3267,
+      "high_rarity_share": 0.7917,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.42
+        "share": 0.34
       },
-      "set_diversity": 0.8011
+      "set_diversity": 0.8226
     },
     {
-      "unit_key": "1645c45aabb008c98406b3a16447040d:1ea78ae210f681a799feb4403a5c1e85",
+      "unit_key": "1645c45aabb008c98406b3a16447040d:a9a4ef4552d46e39cf6c874a51126410",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.03,
-      "amp_share": 0.8217,
+      "reinforce_mean": 9.9083,
+      "amp_share": 0.885,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.52
+        "share": 0.36
       },
-      "set_diversity": 0.724
+      "set_diversity": 0.814
     },
     {
-      "unit_key": "1645c45aabb008c98406b3a16447040d:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "unit_key": "1645c45aabb008c98406b3a16447040d:df3870efe8e8754011cd12fa03cd275f",
       "role": "dealer",
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 3.6767,
-      "amp_share": 0.3768,
-      "high_rarity_share": 0.8851,
+      "reinforce_mean": 3.4583,
+      "amp_share": 0.3233,
+      "high_rarity_share": 0.8117,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.22
+        "share": 0.32
       },
-      "set_diversity": 0.9191
+      "set_diversity": 0.8465
     },
     {
-      "unit_key": "1645c45aabb008c98406b3a16447040d:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "unit_key": "1645c45aabb008c98406b3a16447040d:df3870efe8e8754011cd12fa03cd275f",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 10.5738,
-      "amp_share": 0.8308,
-      "high_rarity_share": 0.9969,
+      "reinforce_mean": 10.3267,
+      "amp_share": 0.885,
+      "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.18
+        "share": 0.4
       },
-      "set_diversity": 0.9184
+      "set_diversity": 0.8106
     },
     {
-      "unit_key": "1645c45aabb008c98406b3a16447040d:a59ba19824dc3292b6075e29b3862ad3",
+      "unit_key": "17e417b31686389eebff6d754c3401ea:4fdee159d5aa8874a1459861ced676ec",
       "role": "dealer",
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 3.81,
-      "amp_share": 0.4383,
-      "high_rarity_share": 0.935,
+      "reinforce_mean": 2.1642,
+      "amp_share": 0.163,
+      "high_rarity_share": 0.5162,
       "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.28
+        "name": "용투장의 난 세트",
+        "share": 0.34
       },
-      "set_diversity": 0.8218
+      "set_diversity": 0.8548
     },
     {
-      "unit_key": "1645c45aabb008c98406b3a16447040d:a59ba19824dc3292b6075e29b3862ad3",
+      "unit_key": "17e417b31686389eebff6d754c3401ea:4fdee159d5aa8874a1459861ced676ec",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.995,
-      "amp_share": 0.9583,
+      "reinforce_mean": 10.025,
+      "amp_share": 0.865,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "영원히 이어지는 황금향 세트",
-        "share": 0.16
+        "share": 0.28
       },
-      "set_diversity": 0.9306
-    },
-    {
-      "unit_key": "1645c45aabb008c98406b3a16447040d:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.5165,
-      "amp_share": 0.2505,
-      "high_rarity_share": 0.7967,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.32
-      },
-      "set_diversity": 0.8562
-    },
-    {
-      "unit_key": "1645c45aabb008c98406b3a16447040d:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 10.2983,
-      "amp_share": 0.8883,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.32
-      },
-      "set_diversity": 0.7919
-    },
-    {
-      "unit_key": "1645c45aabb008c98406b3a16447040d:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 3.6533,
-      "amp_share": 0.365,
-      "high_rarity_share": 0.76,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.32
-      },
-      "set_diversity": 0.8528
-    },
-    {
-      "unit_key": "1645c45aabb008c98406b3a16447040d:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 10.51,
-      "amp_share": 0.8817,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.46
-      },
-      "set_diversity": 0.7173
-    },
-    {
-      "unit_key": "17e417b31686389eebff6d754c3401ea:4fdee159d5aa8874a1459861ced676ec",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 1.8476,
-      "amp_share": 0.1597,
-      "high_rarity_share": 0.4545,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.34
-      },
-      "set_diversity": 0.8737
-    },
-    {
-      "unit_key": "17e417b31686389eebff6d754c3401ea:4fdee159d5aa8874a1459861ced676ec",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 10.0517,
-      "amp_share": 0.8933,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.34
-      },
-      "set_diversity": 0.8244
+      "set_diversity": 0.8321
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:1ea78ae210f681a799feb4403a5c1e85",
@@ -1406,14 +1406,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.755,
-      "amp_share": 0.3383,
-      "high_rarity_share": 0.8217,
+      "reinforce_mean": 2.8567,
+      "amp_share": 0.2733,
+      "high_rarity_share": 0.8048,
       "top_set": {
         "name": "소울 페어리 세트",
-        "share": 0.42
+        "share": 0.34
       },
-      "set_diversity": 0.7745
+      "set_diversity": 0.844
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:1ea78ae210f681a799feb4403a5c1e85",
@@ -1421,14 +1421,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.115,
-      "amp_share": 0.84,
+      "reinforce_mean": 9.4017,
+      "amp_share": 0.8317,
       "high_rarity_share": 1.0,
       "top_set": {
-        "name": "소울 페어리 세트",
-        "share": 0.26
+        "name": "에테리얼 오브 아츠 세트",
+        "share": 0.28
       },
-      "set_diversity": 0.8424
+      "set_diversity": 0.8243
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -1436,14 +1436,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.5483,
-      "amp_share": 0.2983,
-      "high_rarity_share": 0.73,
+      "reinforce_mean": 2.2617,
+      "amp_share": 0.26,
+      "high_rarity_share": 0.8067,
       "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.26
+        "name": "소울 페어리 세트",
+        "share": 0.22
       },
-      "set_diversity": 0.8951
+      "set_diversity": 0.8958
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -1451,14 +1451,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.8417,
-      "amp_share": 0.9517,
+      "reinforce_mean": 9.9,
+      "amp_share": 0.935,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.32
+        "share": 0.4
       },
-      "set_diversity": 0.8594
+      "set_diversity": 0.8496
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:a59ba19824dc3292b6075e29b3862ad3",
@@ -1466,14 +1466,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 3.4033,
-      "amp_share": 0.51,
-      "high_rarity_share": 0.8483,
+      "reinforce_mean": 4.4367,
+      "amp_share": 0.6,
+      "high_rarity_share": 0.8433,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.3
+        "share": 0.28
       },
-      "set_diversity": 0.8437
+      "set_diversity": 0.8422
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:a59ba19824dc3292b6075e29b3862ad3",
@@ -1482,13 +1482,13 @@
       "n": 50,
       "insufficient": false,
       "reinforce_mean": 10.7867,
-      "amp_share": 1.0,
+      "amp_share": 0.9983,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "영원히 이어지는 황금향 세트",
-        "share": 0.68
+        "share": 0.64
       },
-      "set_diversity": 0.5903
+      "set_diversity": 0.5929
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:a59ba19824dc3292b6075e29b3862ad3",
@@ -1526,14 +1526,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 3.2567,
-      "amp_share": 0.3067,
-      "high_rarity_share": 0.8167,
+      "reinforce_mean": 3.1817,
+      "amp_share": 0.3233,
+      "high_rarity_share": 0.8817,
       "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.18
+        "name": "칠흑의 정화 세트",
+        "share": 0.3
       },
-      "set_diversity": 0.9285
+      "set_diversity": 0.8797
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:a9a4ef4552d46e39cf6c874a51126410",
@@ -1541,14 +1541,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.9633,
-      "amp_share": 0.8883,
+      "reinforce_mean": 10.405,
+      "amp_share": 0.8917,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.3
+        "share": 0.22
       },
-      "set_diversity": 0.8501
+      "set_diversity": 0.9325
     },
     {
       "unit_key": "3909d0b188e9c95311399f776e331da5:df3870efe8e8754011cd12fa03cd275f",
@@ -1556,224 +1556,224 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.7433,
-      "amp_share": 0.2333,
-      "high_rarity_share": 0.79,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.22
-      },
-      "set_diversity": 0.9295
-    },
-    {
-      "unit_key": "3909d0b188e9c95311399f776e331da5:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 10.4517,
-      "amp_share": 0.8983,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.38
-      },
-      "set_diversity": 0.8207
-    },
-    {
-      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:1ea78ae210f681a799feb4403a5c1e85",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 1.6583,
-      "amp_share": 0.14,
-      "high_rarity_share": 0.5417,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.3
-      },
-      "set_diversity": 0.8519
-    },
-    {
-      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:1ea78ae210f681a799feb4403a5c1e85",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 8.7333,
-      "amp_share": 0.7983,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.22
-      },
-      "set_diversity": 0.9405
-    },
-    {
-      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:4a1459a4fa3c7f59b6da2e43382ed0b9",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.5417,
-      "amp_share": 0.2017,
-      "high_rarity_share": 0.6133,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.3
-      },
-      "set_diversity": 0.8297
-    },
-    {
-      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:4a1459a4fa3c7f59b6da2e43382ed0b9",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 8.8,
-      "amp_share": 0.8333,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.3
-      },
-      "set_diversity": 0.8888
-    },
-    {
-      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.9017,
-      "amp_share": 0.2867,
-      "high_rarity_share": 0.7967,
+      "reinforce_mean": 2.6383,
+      "amp_share": 0.2667,
+      "high_rarity_share": 0.8517,
       "top_set": {
         "name": "칠흑의 정화 세트",
         "share": 0.24
       },
-      "set_diversity": 0.9196
+      "set_diversity": 0.9081
     },
     {
-      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:a9a4ef4552d46e39cf6c874a51126410",
+      "unit_key": "3909d0b188e9c95311399f776e331da5:df3870efe8e8754011cd12fa03cd275f",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.145,
-      "amp_share": 0.77,
+      "reinforce_mean": 10.315,
+      "amp_share": 0.8833,
       "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.5
-      },
-      "set_diversity": 0.7561
-    },
-    {
-      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 1.7717,
-      "amp_share": 0.155,
-      "high_rarity_share": 0.6833,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.3
-      },
-      "set_diversity": 0.8989
-    },
-    {
-      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 8.585,
-      "amp_share": 0.78,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "한계를 넘어선 에너지 세트",
-        "share": 0.2
-      },
-      "set_diversity": 0.9365
-    },
-    {
-      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:1ea78ae210f681a799feb4403a5c1e85",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 3.02,
-      "amp_share": 0.3083,
-      "high_rarity_share": 0.8083,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.3
-      },
-      "set_diversity": 0.8791
-    },
-    {
-      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:1ea78ae210f681a799feb4403a5c1e85",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 9.9583,
-      "amp_share": 0.8783,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.52
-      },
-      "set_diversity": 0.7338
-    },
-    {
-      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:4a1459a4fa3c7f59b6da2e43382ed0b9",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.2338,
-      "amp_share": 0.3039,
-      "high_rarity_share": 0.82,
-      "top_set": {
-        "name": "마력의 영역 세트",
-        "share": 0.22
-      },
-      "set_diversity": 0.8938
-    },
-    {
-      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:4a1459a4fa3c7f59b6da2e43382ed0b9",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 7.9733,
-      "amp_share": 0.8433,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "한계를 넘어선 에너지 세트",
-        "share": 0.34
-      },
-      "set_diversity": 0.8554
-    },
-    {
-      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:a59ba19824dc3292b6075e29b3862ad3",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.8467,
-      "amp_share": 0.2533,
-      "high_rarity_share": 0.708,
       "top_set": {
         "name": "칠흑의 정화 세트",
         "share": 0.26
       },
-      "set_diversity": 0.8833
+      "set_diversity": 0.8698
+    },
+    {
+      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 1.9791,
+      "amp_share": 0.1759,
+      "high_rarity_share": 0.5717,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.24
+      },
+      "set_diversity": 0.8866
+    },
+    {
+      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 9.34,
+      "amp_share": 0.8133,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.18
+      },
+      "set_diversity": 0.9347
+    },
+    {
+      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 1.935,
+      "amp_share": 0.145,
+      "high_rarity_share": 0.6,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.38
+      },
+      "set_diversity": 0.7957
+    },
+    {
+      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.8633,
+      "amp_share": 0.8233,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.34
+      },
+      "set_diversity": 0.8748
+    },
+    {
+      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:a9a4ef4552d46e39cf6c874a51126410",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.6418,
+      "amp_share": 0.2923,
+      "high_rarity_share": 0.7667,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.34
+      },
+      "set_diversity": 0.8343
+    },
+    {
+      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:a9a4ef4552d46e39cf6c874a51126410",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.6583,
+      "amp_share": 0.7667,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.52
+      },
+      "set_diversity": 0.7219
+    },
+    {
+      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 1.6374,
+      "amp_share": 0.195,
+      "high_rarity_share": 0.6983,
+      "top_set": {
+        "name": "소울 페어리 세트",
+        "share": 0.18
+      },
+      "set_diversity": 0.9311
+    },
+    {
+      "unit_key": "3deb7be5f01953ac8b1ecaa1e25e0420:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.03,
+      "amp_share": 0.78,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "한계를 넘어선 에너지 세트",
+        "share": 0.22
+      },
+      "set_diversity": 0.9283
+    },
+    {
+      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.7033,
+      "amp_share": 0.3167,
+      "high_rarity_share": 0.7733,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.3
+      },
+      "set_diversity": 0.8745
+    },
+    {
+      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 10.0433,
+      "amp_share": 0.8967,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.24
+      },
+      "set_diversity": 0.8902
+    },
+    {
+      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 3.2933,
+      "amp_share": 0.3383,
+      "high_rarity_share": 0.875,
+      "top_set": {
+        "name": "한계를 넘어선 에너지 세트",
+        "share": 0.16
+      },
+      "set_diversity": 0.9074
+    },
+    {
+      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.8467,
+      "amp_share": 0.8417,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "한계를 넘어선 에너지 세트",
+        "share": 0.32
+      },
+      "set_diversity": 0.8705
+    },
+    {
+      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:a59ba19824dc3292b6075e29b3862ad3",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.9267,
+      "amp_share": 0.3,
+      "high_rarity_share": 0.6467,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.24
+      },
+      "set_diversity": 0.9145
     },
     {
       "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:a59ba19824dc3292b6075e29b3862ad3",
@@ -1781,14 +1781,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.94,
-      "amp_share": 0.8767,
+      "reinforce_mean": 9.61,
+      "amp_share": 0.835,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.34
+        "share": 0.26
       },
-      "set_diversity": 0.843
+      "set_diversity": 0.8844
     },
     {
       "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:a9a4ef4552d46e39cf6c874a51126410",
@@ -1796,104 +1796,104 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 3.645,
-      "amp_share": 0.4483,
-      "high_rarity_share": 0.9017,
+      "reinforce_mean": 3.1898,
+      "amp_share": 0.3488,
+      "high_rarity_share": 0.8168,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.2
+      },
+      "set_diversity": 0.9349
+    },
+    {
+      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:a9a4ef4552d46e39cf6c874a51126410",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 9.7983,
+      "amp_share": 0.865,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.22
+      },
+      "set_diversity": 0.911
+    },
+    {
+      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 4.0871,
+      "amp_share": 0.4502,
+      "high_rarity_share": 0.9217,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.3
+      },
+      "set_diversity": 0.8258
+    },
+    {
+      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 10.5367,
+      "amp_share": 0.9033,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.2
+      },
+      "set_diversity": 0.9396
+    },
+    {
+      "unit_key": "8d4d2001cdb357e41633c234eb7501b5:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 1.3791,
+      "amp_share": 0.0885,
+      "high_rarity_share": 0.93,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.32
+      },
+      "set_diversity": 0.8195
+    },
+    {
+      "unit_key": "8d4d2001cdb357e41633c234eb7501b5:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 7.51,
+      "amp_share": 0.7167,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.3
+      },
+      "set_diversity": 0.8634
+    },
+    {
+      "unit_key": "944b9aab492c15a8474f96947ceeb9e4:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 1.98,
+      "amp_share": 0.1633,
+      "high_rarity_share": 0.645,
       "top_set": {
         "name": "용투장의 난 세트",
         "share": 0.18
       },
-      "set_diversity": 0.929
-    },
-    {
-      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 9.5083,
-      "amp_share": 0.9217,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.38
-      },
-      "set_diversity": 0.8352
-    },
-    {
-      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 4.1338,
-      "amp_share": 0.4233,
-      "high_rarity_share": 0.925,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.38
-      },
-      "set_diversity": 0.826
-    },
-    {
-      "unit_key": "41f1cdc2ff58bb5fdc287be0db2a8df3:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 10.5317,
-      "amp_share": 0.8867,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "영원히 이어지는 황금향 세트",
-        "share": 0.24
-      },
-      "set_diversity": 0.8816
-    },
-    {
-      "unit_key": "8d4d2001cdb357e41633c234eb7501b5:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 1.915,
-      "amp_share": 0.1633,
-      "high_rarity_share": 0.9583,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.52
-      },
-      "set_diversity": 0.7087
-    },
-    {
-      "unit_key": "8d4d2001cdb357e41633c234eb7501b5:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 7.5783,
-      "amp_share": 0.7867,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.28
-      },
-      "set_diversity": 0.8656
-    },
-    {
-      "unit_key": "944b9aab492c15a8474f96947ceeb9e4:1ea78ae210f681a799feb4403a5c1e85",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.2508,
-      "amp_share": 0.1948,
-      "high_rarity_share": 0.69,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.3
-      },
-      "set_diversity": 0.8415
+      "set_diversity": 0.9157
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:1ea78ae210f681a799feb4403a5c1e85",
@@ -1901,14 +1901,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.5983,
-      "amp_share": 0.7667,
+      "reinforce_mean": 8.1117,
+      "amp_share": 0.7783,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
         "share": 0.24
       },
-      "set_diversity": 0.9414
+      "set_diversity": 0.9148
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -1916,14 +1916,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.5167,
-      "amp_share": 0.2817,
-      "high_rarity_share": 0.6567,
+      "reinforce_mean": 2.0383,
+      "amp_share": 0.235,
+      "high_rarity_share": 0.6617,
       "top_set": {
-        "name": "마력의 영역 세트",
-        "share": 0.14
+        "name": "칠흑의 정화 세트",
+        "share": 0.18
       },
-      "set_diversity": 0.9656
+      "set_diversity": 0.9399
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -1931,29 +1931,29 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.1083,
-      "amp_share": 0.8567,
+      "reinforce_mean": 9.6183,
+      "amp_share": 0.9017,
       "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.22
-      },
-      "set_diversity": 0.898
-    },
-    {
-      "unit_key": "944b9aab492c15a8474f96947ceeb9e4:a59ba19824dc3292b6075e29b3862ad3",
-      "role": "buffer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.92,
-      "amp_share": 0.4467,
-      "high_rarity_share": 0.9133,
       "top_set": {
         "name": "영원히 이어지는 황금향 세트",
-        "share": 0.24
+        "share": 0.2
       },
-      "set_diversity": 0.879
+      "set_diversity": 0.919
+    },
+    {
+      "unit_key": "944b9aab492c15a8474f96947ceeb9e4:a59ba19824dc3292b6075e29b3862ad3",
+      "role": "buffer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 4.0389,
+      "amp_share": 0.5003,
+      "high_rarity_share": 0.9147,
+      "top_set": {
+        "name": "영원히 이어지는 황금향 세트",
+        "share": 0.26
+      },
+      "set_diversity": 0.9085
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:a59ba19824dc3292b6075e29b3862ad3",
@@ -1961,14 +1961,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 10.5517,
+      "reinforce_mean": 10.64,
       "amp_share": 0.9967,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "영원히 이어지는 황금향 세트",
-        "share": 0.76
+        "share": 0.62
       },
-      "set_diversity": 0.4846
+      "set_diversity": 0.5909
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:a59ba19824dc3292b6075e29b3862ad3",
@@ -1991,14 +1991,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.3617,
-      "amp_share": 0.1867,
-      "high_rarity_share": 0.57,
+      "reinforce_mean": 1.6633,
+      "amp_share": 0.13,
+      "high_rarity_share": 0.5533,
       "top_set": {
         "name": "용투장의 난 세트",
-        "share": 0.26
+        "share": 0.34
       },
-      "set_diversity": 0.9035
+      "set_diversity": 0.8506
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:a9a4ef4552d46e39cf6c874a51126410",
@@ -2006,14 +2006,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.6767,
-      "amp_share": 0.7767,
+      "reinforce_mean": 8.635,
+      "amp_share": 0.76,
       "high_rarity_share": 1.0,
       "top_set": {
-        "name": "소울 페어리 세트",
+        "name": "영원히 이어지는 황금향 세트",
         "share": 0.16
       },
-      "set_diversity": 0.9736
+      "set_diversity": 0.9707
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:df3870efe8e8754011cd12fa03cd275f",
@@ -2021,14 +2021,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.1933,
-      "amp_share": 0.285,
-      "high_rarity_share": 0.8183,
+      "reinforce_mean": 2.8667,
+      "amp_share": 0.325,
+      "high_rarity_share": 0.8783,
       "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.26
+        "name": "용투장의 난 세트",
+        "share": 0.18
       },
-      "set_diversity": 0.8936
+      "set_diversity": 0.9181
     },
     {
       "unit_key": "944b9aab492c15a8474f96947ceeb9e4:df3870efe8e8754011cd12fa03cd275f",
@@ -2036,14 +2036,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 10.6617,
-      "amp_share": 0.8883,
+      "reinforce_mean": 10.5433,
+      "amp_share": 0.8867,
       "high_rarity_share": 1.0,
       "top_set": {
-        "name": "영원히 이어지는 황금향 세트",
-        "share": 0.22
+        "name": "칠흑의 정화 세트",
+        "share": 0.2
       },
-      "set_diversity": 0.8956
+      "set_diversity": 0.8964
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:1ea78ae210f681a799feb4403a5c1e85",
@@ -2051,14 +2051,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 3.1833,
+      "reinforce_mean": 3.16,
       "amp_share": 0.3467,
-      "high_rarity_share": 0.7383,
+      "high_rarity_share": 0.7333,
       "top_set": {
         "name": "칠흑의 정화 세트",
         "share": 0.42
       },
-      "set_diversity": 0.7765
+      "set_diversity": 0.7989
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:1ea78ae210f681a799feb4403a5c1e85",
@@ -2066,14 +2066,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.9483,
-      "amp_share": 0.8717,
+      "reinforce_mean": 9.76,
+      "amp_share": 0.8817,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.5
+        "share": 0.52
       },
-      "set_diversity": 0.7524
+      "set_diversity": 0.7352
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -2081,14 +2081,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 1.6383,
-      "amp_share": 0.1183,
-      "high_rarity_share": 0.4917,
+      "reinforce_mean": 1.2917,
+      "amp_share": 0.055,
+      "high_rarity_share": 0.3983,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.22
+        "share": 0.26
       },
-      "set_diversity": 0.9012
+      "set_diversity": 0.9166
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -2096,14 +2096,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 6.7583,
-      "amp_share": 0.62,
+      "reinforce_mean": 8.1817,
+      "amp_share": 0.74,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.24
+        "share": 0.38
       },
-      "set_diversity": 0.913
+      "set_diversity": 0.8026
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:a9a4ef4552d46e39cf6c874a51126410",
@@ -2111,14 +2111,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 1.7683,
-      "amp_share": 0.1483,
-      "high_rarity_share": 0.6883,
+      "reinforce_mean": 2.0121,
+      "amp_share": 0.1983,
+      "high_rarity_share": 0.5777,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.22
+        "share": 0.3
       },
-      "set_diversity": 0.9001
+      "set_diversity": 0.8566
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:a9a4ef4552d46e39cf6c874a51126410",
@@ -2126,14 +2126,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.5167,
+      "reinforce_mean": 8.8083,
       "amp_share": 0.7817,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.32
+        "share": 0.22
       },
-      "set_diversity": 0.8406
+      "set_diversity": 0.9139
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:df3870efe8e8754011cd12fa03cd275f",
@@ -2141,14 +2141,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.0492,
-      "amp_share": 0.1412,
-      "high_rarity_share": 0.5583,
+      "reinforce_mean": 2.1017,
+      "amp_share": 0.16,
+      "high_rarity_share": 0.4815,
       "top_set": {
-        "name": "용투장의 난 세트",
+        "name": "칠흑의 정화 세트",
         "share": 0.26
       },
-      "set_diversity": 0.9057
+      "set_diversity": 0.8875
     },
     {
       "unit_key": "986c2b3d72ee0e4a0b7fcfbe786d4e02:df3870efe8e8754011cd12fa03cd275f",
@@ -2156,14 +2156,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.4533,
-      "amp_share": 0.75,
+      "reinforce_mean": 8.6183,
+      "amp_share": 0.7967,
       "high_rarity_share": 1.0,
       "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.16
+        "name": "용투장의 난 세트",
+        "share": 0.18
       },
-      "set_diversity": 0.9381
+      "set_diversity": 0.9138
     },
     {
       "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:1ea78ae210f681a799feb4403a5c1e85",
@@ -2171,149 +2171,149 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.2983,
-      "amp_share": 0.245,
-      "high_rarity_share": 0.5267,
+      "reinforce_mean": 2.4,
+      "amp_share": 0.2033,
+      "high_rarity_share": 0.5867,
+      "top_set": {
+        "name": "압도적인 자연 세트",
+        "share": 0.2
+      },
+      "set_diversity": 0.9244
+    },
+    {
+      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.3233,
+      "amp_share": 0.7533,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.18
+      },
+      "set_diversity": 0.9534
+    },
+    {
+      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.38,
+      "amp_share": 0.215,
+      "high_rarity_share": 0.6783,
+      "top_set": {
+        "name": "소울 페어리 세트",
+        "share": 0.16
+      },
+      "set_diversity": 0.9375
+    },
+    {
+      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.2817,
+      "amp_share": 0.7583,
+      "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
         "share": 0.24
       },
-      "set_diversity": 0.9067
+      "set_diversity": 0.9271
     },
     {
-      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:1ea78ae210f681a799feb4403a5c1e85",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 8.9717,
-      "amp_share": 0.8433,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.26
-      },
-      "set_diversity": 0.9063
-    },
-    {
-      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:a59ba19824dc3292b6075e29b3862ad3",
       "role": "dealer",
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.355,
-      "amp_share": 0.235,
-      "high_rarity_share": 0.6917,
+      "reinforce_mean": 1.6783,
+      "amp_share": 0.2167,
+      "high_rarity_share": 0.41,
       "top_set": {
         "name": "마력의 영역 세트",
         "share": 0.22
       },
-      "set_diversity": 0.9008
+      "set_diversity": 0.9297
     },
     {
-      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:a59ba19824dc3292b6075e29b3862ad3",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.2117,
+      "reinforce_mean": 7.965,
       "amp_share": 0.7667,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
         "share": 0.24
       },
-      "set_diversity": 0.9039
+      "set_diversity": 0.9133
     },
     {
-      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:a59ba19824dc3292b6075e29b3862ad3",
+      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:a9a4ef4552d46e39cf6c874a51126410",
       "role": "dealer",
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 1.6833,
-      "amp_share": 0.1667,
-      "high_rarity_share": 0.4217,
+      "reinforce_mean": 2.275,
+      "amp_share": 0.2035,
+      "high_rarity_share": 0.6571,
       "top_set": {
-        "name": "소울 페어리 세트",
-        "share": 0.22
+        "name": "칠흑의 정화 세트",
+        "share": 0.28
       },
-      "set_diversity": 0.884
+      "set_diversity": 0.9151
     },
     {
-      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:a59ba19824dc3292b6075e29b3862ad3",
+      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:a9a4ef4552d46e39cf6c874a51126410",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.055,
-      "amp_share": 0.8233,
+      "reinforce_mean": 8.0717,
+      "amp_share": 0.7483,
       "high_rarity_share": 1.0,
       "top_set": {
-        "name": "칠흑의 정화 세트",
+        "name": "용투장의 난 세트",
         "share": 0.2
       },
-      "set_diversity": 0.9275
+      "set_diversity": 0.9057
     },
     {
-      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:a9a4ef4552d46e39cf6c874a51126410",
+      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:df3870efe8e8754011cd12fa03cd275f",
       "role": "dealer",
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.0017,
-      "amp_share": 0.1885,
-      "high_rarity_share": 0.6359,
+      "reinforce_mean": 2.3858,
+      "amp_share": 0.2182,
+      "high_rarity_share": 0.4324,
       "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.32
+        "name": "용투장의 난 세트",
+        "share": 0.22
       },
-      "set_diversity": 0.8808
+      "set_diversity": 0.9016
     },
     {
-      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:a9a4ef4552d46e39cf6c874a51126410",
+      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:df3870efe8e8754011cd12fa03cd275f",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.8217,
+      "reinforce_mean": 9.365,
       "amp_share": 0.8283,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "용투장의 난 세트",
-        "share": 0.2
+        "share": 0.16
       },
-      "set_diversity": 0.9149
-    },
-    {
-      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 1.87,
-      "amp_share": 0.15,
-      "high_rarity_share": 0.4383,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.22
-      },
-      "set_diversity": 0.8628
-    },
-    {
-      "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 9.2233,
-      "amp_share": 0.8667,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.2
-      },
-      "set_diversity": 0.9435
+      "set_diversity": 0.9637
     },
     {
       "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:1ea78ae210f681a799feb4403a5c1e85",
@@ -2321,44 +2321,44 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 4.1183,
-      "amp_share": 0.5067,
-      "high_rarity_share": 0.89,
-      "top_set": {
-        "name": "마력의 영역 세트",
-        "share": 0.22
-      },
-      "set_diversity": 0.8996
-    },
-    {
-      "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:1ea78ae210f681a799feb4403a5c1e85",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 10.125,
-      "amp_share": 0.875,
-      "high_rarity_share": 1.0,
+      "reinforce_mean": 3.7505,
+      "amp_share": 0.4733,
+      "high_rarity_share": 0.8867,
       "top_set": {
         "name": "용투장의 난 세트",
+        "share": 0.32
+      },
+      "set_diversity": 0.8136
+    },
+    {
+      "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 9.985,
+      "amp_share": 0.9117,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.22
+      },
+      "set_diversity": 0.9496
+    },
+    {
+      "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.455,
+      "amp_share": 0.2717,
+      "high_rarity_share": 0.63,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
         "share": 0.3
       },
-      "set_diversity": 0.8469
-    },
-    {
-      "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:4a1459a4fa3c7f59b6da2e43382ed0b9",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 1.5367,
-      "amp_share": 0.1883,
-      "high_rarity_share": 0.6733,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.2
-      },
-      "set_diversity": 0.8813
+      "set_diversity": 0.8674
     },
     {
       "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -2366,14 +2366,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.0567,
-      "amp_share": 0.8867,
+      "reinforce_mean": 8.6,
+      "amp_share": 0.86,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.34
+        "share": 0.4
       },
-      "set_diversity": 0.8769
+      "set_diversity": 0.8075
     },
     {
       "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:a9a4ef4552d46e39cf6c874a51126410",
@@ -2381,359 +2381,359 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 3.2338,
-      "amp_share": 0.3323,
-      "high_rarity_share": 0.8417,
+      "reinforce_mean": 2.9017,
+      "amp_share": 0.3067,
+      "high_rarity_share": 0.765,
+      "top_set": {
+        "name": "한계를 넘어선 에너지 세트",
+        "share": 0.34
+      },
+      "set_diversity": 0.8427
+    },
+    {
+      "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:a9a4ef4552d46e39cf6c874a51126410",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 9.1933,
+      "amp_share": 0.7967,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "한계를 넘어선 에너지 세트",
+        "share": 0.62
+      },
+      "set_diversity": 0.6488
+    },
+    {
+      "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 4.4933,
+      "amp_share": 0.4167,
+      "high_rarity_share": 0.9067,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.24
+      },
+      "set_diversity": 0.922
+    },
+    {
+      "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 9.9933,
+      "amp_share": 0.8817,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.16
+      },
+      "set_diversity": 0.9451
+    },
+    {
+      "unit_key": "afdf3b989339de478e85b614d274d1ef:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.2283,
+      "amp_share": 0.185,
+      "high_rarity_share": 0.9033,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.2
+      },
+      "set_diversity": 0.9046
+    },
+    {
+      "unit_key": "afdf3b989339de478e85b614d274d1ef:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 9.5835,
+      "amp_share": 0.895,
+      "high_rarity_share": 1.0,
       "top_set": {
         "name": "한계를 넘어선 에너지 세트",
         "share": 0.4
       },
-      "set_diversity": 0.8127
+      "set_diversity": 0.8193
     },
     {
-      "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 9.5633,
-      "amp_share": 0.8883,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "한계를 넘어선 에너지 세트",
-        "share": 0.7
-      },
-      "set_diversity": 0.5242
-    },
-    {
-      "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:df3870efe8e8754011cd12fa03cd275f",
+      "unit_key": "afdf3b989339de478e85b614d274d1ef:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "role": "dealer",
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 3.3638,
-      "amp_share": 0.395,
-      "high_rarity_share": 0.9583,
+      "reinforce_mean": 1.8944,
+      "amp_share": 0.1935,
+      "high_rarity_share": 0.6991,
       "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.26
+        "name": "용투장의 난 세트",
+        "share": 0.24
       },
-      "set_diversity": 0.8801
+      "set_diversity": 0.8963
     },
     {
-      "unit_key": "a7a059ebe9e6054c0644b40ef316d6e9:df3870efe8e8754011cd12fa03cd275f",
+      "unit_key": "afdf3b989339de478e85b614d274d1ef:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 10.145,
-      "amp_share": 0.8933,
+      "reinforce_mean": 9.7917,
+      "amp_share": 0.8583,
       "high_rarity_share": 1.0,
       "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.26
+        "name": "용투장의 난 세트",
+        "share": 0.3
       },
-      "set_diversity": 0.9161
+      "set_diversity": 0.9013
     },
     {
-      "unit_key": "afdf3b989339de478e85b614d274d1ef:1ea78ae210f681a799feb4403a5c1e85",
+      "unit_key": "afdf3b989339de478e85b614d274d1ef:a59ba19824dc3292b6075e29b3862ad3",
       "role": "dealer",
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.8283,
-      "amp_share": 0.2767,
-      "high_rarity_share": 0.825,
+      "reinforce_mean": 1.9394,
+      "amp_share": 0.2002,
+      "high_rarity_share": 0.3955,
+      "top_set": {
+        "name": "마력의 영역 세트",
+        "share": 0.24
+      },
+      "set_diversity": 0.8935
+    },
+    {
+      "unit_key": "afdf3b989339de478e85b614d274d1ef:a59ba19824dc3292b6075e29b3862ad3",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 9.1333,
+      "amp_share": 0.825,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "소울 페어리 세트",
+        "share": 0.22
+      },
+      "set_diversity": 0.9316
+    },
+    {
+      "unit_key": "afdf3b989339de478e85b614d274d1ef:a9a4ef4552d46e39cf6c874a51126410",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 1.535,
+      "amp_share": 0.085,
+      "high_rarity_share": 0.4617,
+      "top_set": {
+        "name": "마력의 영역 세트",
+        "share": 0.26
+      },
+      "set_diversity": 0.8814
+    },
+    {
+      "unit_key": "afdf3b989339de478e85b614d274d1ef:a9a4ef4552d46e39cf6c874a51126410",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.5533,
+      "amp_share": 0.7883,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.4
+      },
+      "set_diversity": 0.8434
+    },
+    {
+      "unit_key": "afdf3b989339de478e85b614d274d1ef:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 3.3452,
+      "amp_share": 0.3583,
+      "high_rarity_share": 0.9633,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.26
+      },
+      "set_diversity": 0.8898
+    },
+    {
+      "unit_key": "afdf3b989339de478e85b614d274d1ef:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 11.0133,
+      "amp_share": 0.9117,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "영원히 이어지는 황금향 세트",
+        "share": 0.28
+      },
+      "set_diversity": 0.8021
+    },
+    {
+      "unit_key": "b522a95d819a5559b775deb9a490e49a:4fdee159d5aa8874a1459861ced676ec",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 0.6533,
+      "amp_share": 0.0483,
+      "high_rarity_share": 0.1217,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.26
+      },
+      "set_diversity": 0.8636
+    },
+    {
+      "unit_key": "b522a95d819a5559b775deb9a490e49a:4fdee159d5aa8874a1459861ced676ec",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.4367,
+      "amp_share": 0.79,
+      "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
         "share": 0.3
       },
-      "set_diversity": 0.8316
+      "set_diversity": 0.875
     },
     {
-      "unit_key": "afdf3b989339de478e85b614d274d1ef:1ea78ae210f681a799feb4403a5c1e85",
+      "unit_key": "b9cb48777665de22c006fabaf9a560b3:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 4.0483,
+      "amp_share": 0.39,
+      "high_rarity_share": 0.8767,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.28
+      },
+      "set_diversity": 0.8308
+    },
+    {
+      "unit_key": "b9cb48777665de22c006fabaf9a560b3:1ea78ae210f681a799feb4403a5c1e85",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.7802,
-      "amp_share": 0.8833,
+      "reinforce_mean": 10.5133,
+      "amp_share": 0.9033,
       "high_rarity_share": 1.0,
       "top_set": {
-        "name": "한계를 넘어선 에너지 세트",
+        "name": "칠흑의 정화 세트",
         "share": 0.38
       },
       "set_diversity": 0.8215
     },
     {
-      "unit_key": "afdf3b989339de478e85b614d274d1ef:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "unit_key": "b9cb48777665de22c006fabaf9a560b3:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "role": "dealer",
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.3277,
-      "amp_share": 0.2285,
-      "high_rarity_share": 0.7474,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.2
-      },
-      "set_diversity": 0.9103
-    },
-    {
-      "unit_key": "afdf3b989339de478e85b614d274d1ef:4a1459a4fa3c7f59b6da2e43382ed0b9",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 9.43,
-      "amp_share": 0.8083,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.26
-      },
-      "set_diversity": 0.8724
-    },
-    {
-      "unit_key": "afdf3b989339de478e85b614d274d1ef:a59ba19824dc3292b6075e29b3862ad3",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 1.9811,
-      "amp_share": 0.1852,
-      "high_rarity_share": 0.3753,
-      "top_set": {
-        "name": "마력의 영역 세트",
-        "share": 0.26
-      },
-      "set_diversity": 0.8417
-    },
-    {
-      "unit_key": "afdf3b989339de478e85b614d274d1ef:a59ba19824dc3292b6075e29b3862ad3",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 8.8767,
-      "amp_share": 0.8433,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "소울 페어리 세트",
-        "share": 0.2
-      },
-      "set_diversity": 0.9428
-    },
-    {
-      "unit_key": "afdf3b989339de478e85b614d274d1ef:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 1.6817,
-      "amp_share": 0.1383,
-      "high_rarity_share": 0.4783,
+      "reinforce_mean": 3.385,
+      "amp_share": 0.3683,
+      "high_rarity_share": 0.7983,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.26
+        "share": 0.22
       },
-      "set_diversity": 0.882
+      "set_diversity": 0.9343
     },
     {
-      "unit_key": "afdf3b989339de478e85b614d274d1ef:a9a4ef4552d46e39cf6c874a51126410",
+      "unit_key": "b9cb48777665de22c006fabaf9a560b3:4a1459a4fa3c7f59b6da2e43382ed0b9",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.9433,
-      "amp_share": 0.8383,
+      "reinforce_mean": 10.1517,
+      "amp_share": 0.915,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
         "share": 0.34
       },
-      "set_diversity": 0.8559
+      "set_diversity": 0.8575
     },
     {
-      "unit_key": "afdf3b989339de478e85b614d274d1ef:df3870efe8e8754011cd12fa03cd275f",
+      "unit_key": "b9cb48777665de22c006fabaf9a560b3:a59ba19824dc3292b6075e29b3862ad3",
       "role": "dealer",
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 4.1261,
-      "amp_share": 0.4662,
-      "high_rarity_share": 0.9383,
+      "reinforce_mean": 2.8358,
+      "amp_share": 0.34,
+      "high_rarity_share": 0.885,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.3
+        "share": 0.4
       },
-      "set_diversity": 0.8617
+      "set_diversity": 0.8084
     },
     {
-      "unit_key": "afdf3b989339de478e85b614d274d1ef:df3870efe8e8754011cd12fa03cd275f",
+      "unit_key": "b9cb48777665de22c006fabaf9a560b3:a59ba19824dc3292b6075e29b3862ad3",
       "role": "dealer",
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 10.6483,
-      "amp_share": 0.885,
+      "reinforce_mean": 9.9617,
+      "amp_share": 0.9233,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.5
+      },
+      "set_diversity": 0.767
+    },
+    {
+      "unit_key": "b9cb48777665de22c006fabaf9a560b3:a9a4ef4552d46e39cf6c874a51126410",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 4.2583,
+      "amp_share": 0.475,
+      "high_rarity_share": 0.8517,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.2
+      },
+      "set_diversity": 0.8947
+    },
+    {
+      "unit_key": "b9cb48777665de22c006fabaf9a560b3:a9a4ef4552d46e39cf6c874a51126410",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 9.8483,
+      "amp_share": 0.8717,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "용투장의 난 세트",
         "share": 0.26
       },
-      "set_diversity": 0.8969
-    },
-    {
-      "unit_key": "b522a95d819a5559b775deb9a490e49a:4fdee159d5aa8874a1459861ced676ec",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 0.67,
-      "amp_share": 0.0517,
-      "high_rarity_share": 0.15,
-      "top_set": {
-        "name": "마력의 영역 세트",
-        "share": 0.24
-      },
-      "set_diversity": 0.882
-    },
-    {
-      "unit_key": "b522a95d819a5559b775deb9a490e49a:4fdee159d5aa8874a1459861ced676ec",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 7.665,
-      "amp_share": 0.7517,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.54
-      },
-      "set_diversity": 0.7116
-    },
-    {
-      "unit_key": "b9cb48777665de22c006fabaf9a560b3:1ea78ae210f681a799feb4403a5c1e85",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 3.4617,
-      "amp_share": 0.355,
-      "high_rarity_share": 0.8817,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.24
-      },
-      "set_diversity": 0.8656
-    },
-    {
-      "unit_key": "b9cb48777665de22c006fabaf9a560b3:1ea78ae210f681a799feb4403a5c1e85",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 10.1483,
-      "amp_share": 0.905,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.38
-      },
-      "set_diversity": 0.8144
-    },
-    {
-      "unit_key": "b9cb48777665de22c006fabaf9a560b3:4a1459a4fa3c7f59b6da2e43382ed0b9",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 4.0283,
-      "amp_share": 0.4233,
-      "high_rarity_share": 0.7867,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.24
-      },
-      "set_diversity": 0.934
-    },
-    {
-      "unit_key": "b9cb48777665de22c006fabaf9a560b3:4a1459a4fa3c7f59b6da2e43382ed0b9",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 10.0433,
-      "amp_share": 0.8983,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.36
-      },
-      "set_diversity": 0.8398
-    },
-    {
-      "unit_key": "b9cb48777665de22c006fabaf9a560b3:a59ba19824dc3292b6075e29b3862ad3",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.695,
-      "amp_share": 0.29,
-      "high_rarity_share": 0.9215,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.3
-      },
-      "set_diversity": 0.8258
-    },
-    {
-      "unit_key": "b9cb48777665de22c006fabaf9a560b3:a59ba19824dc3292b6075e29b3862ad3",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 9.8033,
-      "amp_share": 0.8817,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.42
-      },
-      "set_diversity": 0.8076
-    },
-    {
-      "unit_key": "b9cb48777665de22c006fabaf9a560b3:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 3.4783,
-      "amp_share": 0.3883,
-      "high_rarity_share": 0.8517,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.22
-      },
-      "set_diversity": 0.9337
-    },
-    {
-      "unit_key": "b9cb48777665de22c006fabaf9a560b3:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 9.69,
-      "amp_share": 0.8683,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.2
-      },
-      "set_diversity": 0.9349
+      "set_diversity": 0.8982
     },
     {
       "unit_key": "b9cb48777665de22c006fabaf9a560b3:df3870efe8e8754011cd12fa03cd275f",
@@ -2741,14 +2741,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 4.3833,
-      "amp_share": 0.5317,
-      "high_rarity_share": 0.9217,
+      "reinforce_mean": 6.2817,
+      "amp_share": 0.7417,
+      "high_rarity_share": 0.915,
       "top_set": {
         "name": "영원히 이어지는 황금향 세트",
-        "share": 0.28
+        "share": 0.34
       },
-      "set_diversity": 0.8339
+      "set_diversity": 0.8458
     },
     {
       "unit_key": "b9cb48777665de22c006fabaf9a560b3:df3870efe8e8754011cd12fa03cd275f",
@@ -2756,14 +2756,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 10.845,
+      "reinforce_mean": 10.905,
       "amp_share": 1.0,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "영원히 이어지는 황금향 세트",
-        "share": 0.6
+        "share": 0.74
       },
-      "set_diversity": 0.5715
+      "set_diversity": 0.4785
     },
     {
       "unit_key": "b9cb48777665de22c006fabaf9a560b3:df3870efe8e8754011cd12fa03cd275f",
@@ -2801,14 +2801,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.1867,
-      "amp_share": 0.1533,
-      "high_rarity_share": 0.5333,
+      "reinforce_mean": 1.9,
+      "amp_share": 0.105,
+      "high_rarity_share": 0.5323,
       "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.18
+        "name": "소울 페어리 세트",
+        "share": 0.14
       },
-      "set_diversity": 0.9671
+      "set_diversity": 0.9303
     },
     {
       "unit_key": "ca0f0e0e9e1d55b5f9955b03d9dd213c:1ea78ae210f681a799feb4403a5c1e85",
@@ -2816,14 +2816,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 7.9917,
-      "amp_share": 0.7683,
+      "reinforce_mean": 8.9683,
+      "amp_share": 0.865,
       "high_rarity_share": 1.0,
       "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.18
+        "name": "용투장의 난 세트",
+        "share": 0.26
       },
-      "set_diversity": 0.9415
+      "set_diversity": 0.9275
     },
     {
       "unit_key": "ca0f0e0e9e1d55b5f9955b03d9dd213c:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -2831,14 +2831,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.08,
+      "reinforce_mean": 2.125,
       "amp_share": 0.1733,
-      "high_rarity_share": 0.5233,
+      "high_rarity_share": 0.5533,
       "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.28
+        "name": "용투장의 난 세트",
+        "share": 0.22
       },
-      "set_diversity": 0.8741
+      "set_diversity": 0.8813
     },
     {
       "unit_key": "ca0f0e0e9e1d55b5f9955b03d9dd213c:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -2846,14 +2846,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.0883,
-      "amp_share": 0.8083,
+      "reinforce_mean": 9.1217,
+      "amp_share": 0.785,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "용투장의 난 세트",
-        "share": 0.2
+        "share": 0.16
       },
-      "set_diversity": 0.9618
+      "set_diversity": 0.9501
     },
     {
       "unit_key": "ca0f0e0e9e1d55b5f9955b03d9dd213c:a9a4ef4552d46e39cf6c874a51126410",
@@ -2861,14 +2861,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 1.54,
-      "amp_share": 0.0617,
+      "reinforce_mean": 1.7667,
+      "amp_share": 0.1183,
       "high_rarity_share": 0.34,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.26
+        "share": 0.2
       },
-      "set_diversity": 0.8604
+      "set_diversity": 0.8964
     },
     {
       "unit_key": "ca0f0e0e9e1d55b5f9955b03d9dd213c:a9a4ef4552d46e39cf6c874a51126410",
@@ -2891,14 +2891,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.1358,
-      "amp_share": 0.1868,
-      "high_rarity_share": 0.6148,
+      "reinforce_mean": 2.1467,
+      "amp_share": 0.21,
+      "high_rarity_share": 0.5733,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.18
+        "share": 0.2
       },
-      "set_diversity": 0.9269
+      "set_diversity": 0.8957
     },
     {
       "unit_key": "ca0f0e0e9e1d55b5f9955b03d9dd213c:df3870efe8e8754011cd12fa03cd275f",
@@ -2906,14 +2906,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 9.52,
-      "amp_share": 0.8617,
+      "reinforce_mean": 8.8485,
+      "amp_share": 0.79,
       "high_rarity_share": 1.0,
       "top_set": {
-        "name": "영원히 이어지는 황금향 세트",
+        "name": "칠흑의 정화 세트",
         "share": 0.18
       },
-      "set_diversity": 0.9016
+      "set_diversity": 0.9584
     },
     {
       "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:1ea78ae210f681a799feb4403a5c1e85",
@@ -2921,14 +2921,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.4867,
-      "amp_share": 0.2333,
-      "high_rarity_share": 0.5483,
+      "reinforce_mean": 2.0233,
+      "amp_share": 0.155,
+      "high_rarity_share": 0.5633,
       "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.22
+        "name": "소울 페어리 세트",
+        "share": 0.2
       },
-      "set_diversity": 0.9294
+      "set_diversity": 0.9056
     },
     {
       "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:1ea78ae210f681a799feb4403a5c1e85",
@@ -2936,14 +2936,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.9233,
-      "amp_share": 0.8183,
+      "reinforce_mean": 8.2233,
+      "amp_share": 0.7533,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.24
+        "share": 0.18
       },
-      "set_diversity": 0.942
+      "set_diversity": 0.9477
     },
     {
       "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -2966,119 +2966,119 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.515,
+      "reinforce_mean": 8.685,
       "amp_share": 0.82,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "그림자에 숨은 죽음 세트",
-        "share": 0.24
-      },
-      "set_diversity": 0.909
-    },
-    {
-      "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 1.7417,
-      "amp_share": 0.1583,
-      "high_rarity_share": 0.4617,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.34
-      },
-      "set_diversity": 0.8275
-    },
-    {
-      "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:a9a4ef4552d46e39cf6c874a51126410",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 7.8183,
-      "amp_share": 0.7417,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.34
-      },
-      "set_diversity": 0.8485
-    },
-    {
-      "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.5633,
-      "amp_share": 0.2117,
-      "high_rarity_share": 0.7267,
-      "top_set": {
-        "name": "칠흑의 정화 세트",
-        "share": 0.18
-      },
-      "set_diversity": 0.9095
-    },
-    {
-      "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:df3870efe8e8754011cd12fa03cd275f",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 9.6333,
-      "amp_share": 0.8583,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.24
-      },
-      "set_diversity": 0.9166
-    },
-    {
-      "unit_key": "f6a4ad30555b99b499c07835f87ce522:1ea78ae210f681a799feb4403a5c1e85",
-      "role": "dealer",
-      "segment": "mid",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 2.4233,
-      "amp_share": 0.2433,
-      "high_rarity_share": 0.7183,
-      "top_set": {
-        "name": "용투장의 난 세트",
-        "share": 0.26
-      },
-      "set_diversity": 0.8847
-    },
-    {
-      "unit_key": "f6a4ad30555b99b499c07835f87ce522:1ea78ae210f681a799feb4403a5c1e85",
-      "role": "dealer",
-      "segment": "top",
-      "n": 50,
-      "insufficient": false,
-      "reinforce_mean": 9.6467,
-      "amp_share": 0.8767,
-      "high_rarity_share": 1.0,
-      "top_set": {
-        "name": "용투장의 난 세트",
         "share": 0.22
       },
-      "set_diversity": 0.9276
+      "set_diversity": 0.9386
     },
     {
-      "unit_key": "f6a4ad30555b99b499c07835f87ce522:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:a9a4ef4552d46e39cf6c874a51126410",
       "role": "dealer",
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 1.8767,
-      "amp_share": 0.1367,
-      "high_rarity_share": 0.47,
+      "reinforce_mean": 1.6917,
+      "amp_share": 0.12,
+      "high_rarity_share": 0.43,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.28
+      },
+      "set_diversity": 0.8682
+    },
+    {
+      "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:a9a4ef4552d46e39cf6c874a51126410",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 8.6367,
+      "amp_share": 0.795,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "칠흑의 정화 세트",
+        "share": 0.36
+      },
+      "set_diversity": 0.848
+    },
+    {
+      "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.5383,
+      "amp_share": 0.2317,
+      "high_rarity_share": 0.705,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.2
+      },
+      "set_diversity": 0.9088
+    },
+    {
+      "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:df3870efe8e8754011cd12fa03cd275f",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 10.09,
+      "amp_share": 0.8467,
+      "high_rarity_share": 1.0,
       "top_set": {
         "name": "용투장의 난 세트",
         "share": 0.3
       },
-      "set_diversity": 0.869
+      "set_diversity": 0.9074
+    },
+    {
+      "unit_key": "f6a4ad30555b99b499c07835f87ce522:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 2.8567,
+      "amp_share": 0.3333,
+      "high_rarity_share": 0.6767,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.24
+      },
+      "set_diversity": 0.8713
+    },
+    {
+      "unit_key": "f6a4ad30555b99b499c07835f87ce522:1ea78ae210f681a799feb4403a5c1e85",
+      "role": "dealer",
+      "segment": "top",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 9.4967,
+      "amp_share": 0.8367,
+      "high_rarity_share": 1.0,
+      "top_set": {
+        "name": "용투장의 난 세트",
+        "share": 0.2
+      },
+      "set_diversity": 0.9386
+    },
+    {
+      "unit_key": "f6a4ad30555b99b499c07835f87ce522:4a1459a4fa3c7f59b6da2e43382ed0b9",
+      "role": "dealer",
+      "segment": "mid",
+      "n": 50,
+      "insufficient": false,
+      "reinforce_mean": 1.4967,
+      "amp_share": 0.1133,
+      "high_rarity_share": 0.3617,
+      "top_set": {
+        "name": "소울 페어리 세트",
+        "share": 0.26
+      },
+      "set_diversity": 0.8937
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -3086,14 +3086,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.8733,
-      "amp_share": 0.8117,
+      "reinforce_mean": 9.085,
+      "amp_share": 0.8533,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "한계를 넘어선 에너지 세트",
-        "share": 0.24
+        "share": 0.28
       },
-      "set_diversity": 0.9177
+      "set_diversity": 0.9048
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:a9a4ef4552d46e39cf6c874a51126410",
@@ -3101,14 +3101,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.4583,
-      "amp_share": 0.2617,
-      "high_rarity_share": 0.6067,
+      "reinforce_mean": 2.63,
+      "amp_share": 0.2983,
+      "high_rarity_share": 0.6517,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.22
+        "share": 0.28
       },
-      "set_diversity": 0.8889
+      "set_diversity": 0.8771
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:a9a4ef4552d46e39cf6c874a51126410",
@@ -3116,14 +3116,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.76,
-      "amp_share": 0.815,
+      "reinforce_mean": 8.78,
+      "amp_share": 0.8417,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "칠흑의 정화 세트",
-        "share": 0.18
+        "share": 0.24
       },
-      "set_diversity": 0.912
+      "set_diversity": 0.9345
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:df3870efe8e8754011cd12fa03cd275f",
@@ -3131,14 +3131,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.99,
-      "amp_share": 0.4133,
-      "high_rarity_share": 0.9567,
+      "reinforce_mean": 2.6659,
+      "amp_share": 0.3918,
+      "high_rarity_share": 0.9033,
       "top_set": {
-        "name": "소울 페어리 세트",
-        "share": 0.18
+        "name": "칠흑의 정화 세트",
+        "share": 0.32
       },
-      "set_diversity": 0.8863
+      "set_diversity": 0.8357
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:df3870efe8e8754011cd12fa03cd275f",
@@ -3146,14 +3146,14 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 10.7483,
+      "reinforce_mean": 10.8117,
       "amp_share": 1.0,
       "high_rarity_share": 1.0,
       "top_set": {
         "name": "영원히 이어지는 황금향 세트",
-        "share": 0.78
+        "share": 0.72
       },
-      "set_diversity": 0.4599
+      "set_diversity": 0.5366
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:df3870efe8e8754011cd12fa03cd275f",
@@ -3161,14 +3161,14 @@
       "segment": "mid",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 2.42,
-      "amp_share": 0.385,
-      "high_rarity_share": 0.5767,
+      "reinforce_mean": 1.6483,
+      "amp_share": 0.39,
+      "high_rarity_share": 0.6483,
       "top_set": {
-        "name": "마력의 영역 세트",
-        "share": 0.24
+        "name": "칠흑의 정화 세트",
+        "share": 0.22
       },
-      "set_diversity": 0.8813
+      "set_diversity": 0.9156
     },
     {
       "unit_key": "f6a4ad30555b99b499c07835f87ce522:df3870efe8e8754011cd12fa03cd275f",
@@ -3176,100 +3176,91 @@
       "segment": "top",
       "n": 50,
       "insufficient": false,
-      "reinforce_mean": 8.2883,
-      "amp_share": 0.8083,
+      "reinforce_mean": 7.965,
+      "amp_share": 0.825,
       "high_rarity_share": 1.0,
       "top_set": {
-        "name": "무리 사냥의 길잡이 세트",
-        "share": 0.14
+        "name": "칠흑의 정화 세트",
+        "share": 0.22
       },
-      "set_diversity": 0.9399
+      "set_diversity": 0.917
     }
   ],
   "gaps": {
     "reinforce_mean": [
       {
-        "unit_key": "944b9aab492c15a8474f96947ceeb9e4:df3870efe8e8754011cd12fa03cd275f",
-        "job_name": "거너(여)",
-        "grow_name": "레인저",
-        "role": "dealer",
-        "top": 10.6617,
-        "mid": 2.1933,
-        "diff": 8.4684
-      },
-      {
-        "unit_key": "17e417b31686389eebff6d754c3401ea:4fdee159d5aa8874a1459861ced676ec",
-        "job_name": "다크나이트",
-        "grow_name": "자각1",
-        "role": "dealer",
-        "top": 10.0517,
-        "mid": 1.8476,
-        "diff": 8.2041
-      },
-      {
-        "unit_key": "1645c45aabb008c98406b3a16447040d:a9a4ef4552d46e39cf6c874a51126410",
-        "job_name": "귀검사(여)",
-        "grow_name": "데몬슬레이어",
-        "role": "dealer",
-        "top": 10.2983,
-        "mid": 2.5165,
-        "diff": 7.7818
-      },
-      {
         "unit_key": "f6a4ad30555b99b499c07835f87ce522:df3870efe8e8754011cd12fa03cd275f",
         "job_name": "프리스트(남)",
         "grow_name": "크루세이더",
         "role": "buffer",
-        "top": 10.7483,
-        "mid": 2.99,
-        "diff": 7.7583
+        "top": 10.8117,
+        "mid": 2.6659,
+        "diff": 8.1458
       },
       {
-        "unit_key": "0c1b401bb09241570d364420b3ba3fd7:a9a4ef4552d46e39cf6c874a51126410",
-        "job_name": "프리스트(여)",
-        "grow_name": "무녀",
+        "unit_key": "afdf3b989339de478e85b614d274d1ef:4a1459a4fa3c7f59b6da2e43382ed0b9",
+        "job_name": "거너(남)",
+        "grow_name": "스핏파이어",
         "role": "dealer",
-        "top": 9.7083,
-        "mid": 1.9967,
-        "diff": 7.7116
-      }
-    ],
-    "amp_share": [
-      {
-        "unit_key": "0c1b401bb09241570d364420b3ba3fd7:a9a4ef4552d46e39cf6c874a51126410",
-        "job_name": "프리스트(여)",
-        "grow_name": "무녀",
-        "role": "dealer",
-        "top": 0.9,
-        "mid": 0.1517,
-        "diff": 0.7483
+        "top": 9.7917,
+        "mid": 1.8944,
+        "diff": 7.8973
       },
       {
         "unit_key": "17e417b31686389eebff6d754c3401ea:4fdee159d5aa8874a1459861ced676ec",
         "job_name": "다크나이트",
         "grow_name": "자각1",
         "role": "dealer",
-        "top": 0.8933,
-        "mid": 0.1597,
-        "diff": 0.7336
+        "top": 10.025,
+        "mid": 2.1642,
+        "diff": 7.8608
       },
       {
-        "unit_key": "0ee8fa5dc525c1a1f23fc6911e921e4a:4a1459a4fa3c7f59b6da2e43382ed0b9",
-        "job_name": "나이트",
-        "grow_name": "드래곤나이트",
+        "unit_key": "b522a95d819a5559b775deb9a490e49a:4fdee159d5aa8874a1459861ced676ec",
+        "job_name": "크리에이터",
+        "grow_name": "자각1",
         "role": "dealer",
-        "top": 0.8983,
-        "mid": 0.1717,
-        "diff": 0.7266
+        "top": 8.4367,
+        "mid": 0.6533,
+        "diff": 7.7834
       },
       {
-        "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:df3870efe8e8754011cd12fa03cd275f",
-        "job_name": "마법사(남)",
-        "grow_name": "엘레멘탈 바머",
+        "unit_key": "3909d0b188e9c95311399f776e331da5:df3870efe8e8754011cd12fa03cd275f",
+        "job_name": "마법사(여)",
+        "grow_name": "엘레멘탈마스터",
         "role": "dealer",
-        "top": 0.8667,
-        "mid": 0.15,
-        "diff": 0.7167
+        "top": 10.315,
+        "mid": 2.6383,
+        "diff": 7.6767
+      }
+    ],
+    "amp_share": [
+      {
+        "unit_key": "ca0f0e0e9e1d55b5f9955b03d9dd213c:1ea78ae210f681a799feb4403a5c1e85",
+        "job_name": "격투가(남)",
+        "grow_name": "스트라이커",
+        "role": "dealer",
+        "top": 0.865,
+        "mid": 0.105,
+        "diff": 0.76
+      },
+      {
+        "unit_key": "b522a95d819a5559b775deb9a490e49a:4fdee159d5aa8874a1459861ced676ec",
+        "job_name": "크리에이터",
+        "grow_name": "자각1",
+        "role": "dealer",
+        "top": 0.79,
+        "mid": 0.0483,
+        "diff": 0.7417
+      },
+      {
+        "unit_key": "f6a4ad30555b99b499c07835f87ce522:4a1459a4fa3c7f59b6da2e43382ed0b9",
+        "job_name": "프리스트(남)",
+        "grow_name": "어벤저",
+        "role": "dealer",
+        "top": 0.8533,
+        "mid": 0.1133,
+        "diff": 0.74
       },
       {
         "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -3279,6 +3270,15 @@
         "top": 0.82,
         "mid": 0.1033,
         "diff": 0.7167
+      },
+      {
+        "unit_key": "afdf3b989339de478e85b614d274d1ef:1ea78ae210f681a799feb4403a5c1e85",
+        "job_name": "거너(남)",
+        "grow_name": "런처",
+        "role": "dealer",
+        "top": 0.895,
+        "mid": 0.185,
+        "diff": 0.71
       }
     ],
     "high_rarity_share": [
@@ -3288,8 +3288,8 @@
         "grow_name": "자각1",
         "role": "dealer",
         "top": 1.0,
-        "mid": 0.15,
-        "diff": 0.85
+        "mid": 0.1217,
+        "diff": 0.8783
       },
       {
         "unit_key": "ddc49e9ad1ff72a00b53c6cff5b1e920:4a1459a4fa3c7f59b6da2e43382ed0b9",
@@ -3310,22 +3310,22 @@
         "diff": 0.66
       },
       {
+        "unit_key": "f6a4ad30555b99b499c07835f87ce522:4a1459a4fa3c7f59b6da2e43382ed0b9",
+        "job_name": "프리스트(남)",
+        "grow_name": "어벤저",
+        "role": "dealer",
+        "top": 1.0,
+        "mid": 0.3617,
+        "diff": 0.6383
+      },
+      {
         "unit_key": "afdf3b989339de478e85b614d274d1ef:a59ba19824dc3292b6075e29b3862ad3",
         "job_name": "거너(남)",
         "grow_name": "어썰트",
         "role": "dealer",
         "top": 1.0,
-        "mid": 0.3753,
-        "diff": 0.6247
-      },
-      {
-        "unit_key": "a5ccbaf5538981c6ef99b236c0a60b73:a59ba19824dc3292b6075e29b3862ad3",
-        "job_name": "마법사(남)",
-        "grow_name": "디멘션워커",
-        "role": "dealer",
-        "top": 1.0,
-        "mid": 0.4217,
-        "diff": 0.5783
+        "mid": 0.3955,
+        "diff": 0.6045
       }
     ]
   }

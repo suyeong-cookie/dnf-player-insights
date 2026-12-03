@@ -1,0 +1,801 @@
+{
+  "date": "2026-12-03",
+  "participation": {
+    "bands": [
+      {
+        "band10": 0,
+        "n": 2182,
+        "insufficient": false,
+        "d90": {
+          "any": 0.1701,
+          "legion": 0.0019,
+          "raid": 0.0033,
+          "high_item": 0.0929
+        },
+        "d30": {
+          "any": 0.0883,
+          "legion": 0.0007,
+          "raid": 0.0007,
+          "high_item": 0.048
+        }
+      },
+      {
+        "band10": 1,
+        "n": 2220,
+        "insufficient": false,
+        "d90": {
+          "any": 0.3356,
+          "legion": 0.0045,
+          "raid": 0.0234,
+          "high_item": 0.1973
+        },
+        "d30": {
+          "any": 0.198,
+          "legion": 0.0,
+          "raid": 0.0122,
+          "high_item": 0.123
+        }
+      },
+      {
+        "band10": 2,
+        "n": 2160,
+        "insufficient": false,
+        "d90": {
+          "any": 0.6001,
+          "legion": 0.0338,
+          "raid": 0.0971,
+          "high_item": 0.4849
+        },
+        "d30": {
+          "any": 0.3737,
+          "legion": 0.0196,
+          "raid": 0.0526,
+          "high_item": 0.3021
+        }
+      },
+      {
+        "band10": 3,
+        "n": 2190,
+        "insufficient": false,
+        "d90": {
+          "any": 0.7245,
+          "legion": 0.1128,
+          "raid": 0.2132,
+          "high_item": 0.6448
+        },
+        "d30": {
+          "any": 0.4864,
+          "legion": 0.0693,
+          "raid": 0.1311,
+          "high_item": 0.4149
+        }
+      },
+      {
+        "band10": 4,
+        "n": 2220,
+        "insufficient": false,
+        "d90": {
+          "any": 0.8092,
+          "legion": 0.2354,
+          "raid": 0.359,
+          "high_item": 0.7601
+        },
+        "d30": {
+          "any": 0.5708,
+          "legion": 0.14,
+          "raid": 0.2135,
+          "high_item": 0.5206
+        }
+      },
+      {
+        "band10": 5,
+        "n": 2250,
+        "insufficient": false,
+        "d90": {
+          "any": 0.8875,
+          "legion": 0.4119,
+          "raid": 0.5404,
+          "high_item": 0.8536
+        },
+        "d30": {
+          "any": 0.6823,
+          "legion": 0.2526,
+          "raid": 0.3622,
+          "high_item": 0.6404
+        }
+      },
+      {
+        "band10": 6,
+        "n": 2250,
+        "insufficient": false,
+        "d90": {
+          "any": 0.9354,
+          "legion": 0.6683,
+          "raid": 0.7204,
+          "high_item": 0.91
+        },
+        "d30": {
+          "any": 0.7575,
+          "legion": 0.4865,
+          "raid": 0.4998,
+          "high_item": 0.7295
+        }
+      },
+      {
+        "band10": 7,
+        "n": 2280,
+        "insufficient": false,
+        "d90": {
+          "any": 0.9711,
+          "legion": 0.8832,
+          "raid": 0.8449,
+          "high_item": 0.9614
+        },
+        "d30": {
+          "any": 0.8135,
+          "legion": 0.6969,
+          "raid": 0.6285,
+          "high_item": 0.7984
+        }
+      },
+      {
+        "band10": 8,
+        "n": 2273,
+        "insufficient": false,
+        "d90": {
+          "any": 0.9861,
+          "legion": 0.9501,
+          "raid": 0.9498,
+          "high_item": 0.9834
+        },
+        "d30": {
+          "any": 0.8234,
+          "legion": 0.7328,
+          "raid": 0.717,
+          "high_item": 0.8081
+        }
+      },
+      {
+        "band10": 9,
+        "n": 2280,
+        "insufficient": false,
+        "d90": {
+          "any": 0.9976,
+          "legion": 0.9811,
+          "raid": 0.9926,
+          "high_item": 0.9952
+        },
+        "d30": {
+          "any": 0.8965,
+          "legion": 0.8039,
+          "raid": 0.8381,
+          "high_item": 0.8848
+        }
+      }
+    ],
+    "by_role": {
+      "buffer": [
+        {
+          "band10": 0,
+          "n": 150,
+          "insufficient": false,
+          "d90": {
+            "any": 0.2206,
+            "legion": 0.0,
+            "raid": 0.0,
+            "high_item": 0.1037
+          },
+          "d30": {
+            "any": 0.1325,
+            "legion": 0.0,
+            "raid": 0.0,
+            "high_item": 0.0524
+          }
+        },
+        {
+          "band10": 1,
+          "n": 150,
+          "insufficient": false,
+          "d90": {
+            "any": 0.5583,
+            "legion": 0.0052,
+            "raid": 0.0458,
+            "high_item": 0.2815
+          },
+          "d30": {
+            "any": 0.3729,
+            "legion": 0.0,
+            "raid": 0.026,
+            "high_item": 0.1841
+          }
+        },
+        {
+          "band10": 2,
+          "n": 150,
+          "insufficient": false,
+          "d90": {
+            "any": 0.7706,
+            "legion": 0.0845,
+            "raid": 0.1928,
+            "high_item": 0.682
+          },
+          "d30": {
+            "any": 0.503,
+            "legion": 0.0617,
+            "raid": 0.1152,
+            "high_item": 0.4445
+          }
+        },
+        {
+          "band10": 3,
+          "n": 150,
+          "insufficient": false,
+          "d90": {
+            "any": 0.7912,
+            "legion": 0.209,
+            "raid": 0.3473,
+            "high_item": 0.7418
+          },
+          "d30": {
+            "any": 0.6207,
+            "legion": 0.1321,
+            "raid": 0.2212,
+            "high_item": 0.525
+          }
+        },
+        {
+          "band10": 4,
+          "n": 150,
+          "insufficient": false,
+          "d90": {
+            "any": 0.8807,
+            "legion": 0.3145,
+            "raid": 0.5363,
+            "high_item": 0.8538
+          },
+          "d30": {
+            "any": 0.6682,
+            "legion": 0.2142,
+            "raid": 0.3393,
+            "high_item": 0.624
+          }
+        },
+        {
+          "band10": 5,
+          "n": 150,
+          "insufficient": false,
+          "d90": {
+            "any": 0.9422,
+            "legion": 0.5522,
+            "raid": 0.7032,
+            "high_item": 0.9359
+          },
+          "d30": {
+            "any": 0.7621,
+            "legion": 0.3279,
+            "raid": 0.4998,
+            "high_item": 0.7568
+          }
+        },
+        {
+          "band10": 6,
+          "n": 150,
+          "insufficient": false,
+          "d90": {
+            "any": 0.944,
+            "legion": 0.7675,
+            "raid": 0.8103,
+            "high_item": 0.9195
+          },
+          "d30": {
+            "any": 0.77,
+            "legion": 0.59,
+            "raid": 0.5934,
+            "high_item": 0.7368
+          }
+        },
+        {
+          "band10": 7,
+          "n": 150,
+          "insufficient": false,
+          "d90": {
+            "any": 0.9703,
+            "legion": 0.9135,
+            "raid": 0.8952,
+            "high_item": 0.9602
+          },
+          "d30": {
+            "any": 0.8481,
+            "legion": 0.7667,
+            "raid": 0.6862,
+            "high_item": 0.8308
+          }
+        },
+        {
+          "band10": 8,
+          "n": 150,
+          "insufficient": false,
+          "d90": {
+            "any": 1.0,
+            "legion": 0.9636,
+            "raid": 0.9928,
+            "high_item": 1.0
+          },
+          "d30": {
+            "any": 0.85,
+            "legion": 0.7299,
+            "raid": 0.7785,
+            "high_item": 0.8365
+          }
+        },
+        {
+          "band10": 9,
+          "n": 150,
+          "insufficient": false,
+          "d90": {
+            "any": 1.0,
+            "legion": 0.9956,
+            "raid": 0.9936,
+            "high_item": 1.0
+          },
+          "d30": {
+            "any": 0.923,
+            "legion": 0.8643,
+            "raid": 0.8906,
+            "high_item": 0.923
+          }
+        }
+      ],
+      "dealer": [
+        {
+          "band10": 0,
+          "n": 2032,
+          "insufficient": false,
+          "d90": {
+            "any": 0.1584,
+            "legion": 0.0024,
+            "raid": 0.0041,
+            "high_item": 0.0904
+          },
+          "d30": {
+            "any": 0.0781,
+            "legion": 0.0008,
+            "raid": 0.0008,
+            "high_item": 0.047
+          }
+        },
+        {
+          "band10": 1,
+          "n": 2070,
+          "insufficient": false,
+          "d90": {
+            "any": 0.2842,
+            "legion": 0.0043,
+            "raid": 0.0183,
+            "high_item": 0.1779
+          },
+          "d30": {
+            "any": 0.1576,
+            "legion": 0.0,
+            "raid": 0.009,
+            "high_item": 0.109
+          }
+        },
+        {
+          "band10": 2,
+          "n": 2010,
+          "insufficient": false,
+          "d90": {
+            "any": 0.5607,
+            "legion": 0.0221,
+            "raid": 0.075,
+            "high_item": 0.4393
+          },
+          "d30": {
+            "any": 0.3438,
+            "legion": 0.0099,
+            "raid": 0.0382,
+            "high_item": 0.2693
+          }
+        },
+        {
+          "band10": 3,
+          "n": 2040,
+          "insufficient": false,
+          "d90": {
+            "any": 0.7091,
+            "legion": 0.0906,
+            "raid": 0.1823,
+            "high_item": 0.6224
+          },
+          "d30": {
+            "any": 0.4555,
+            "legion": 0.0548,
+            "raid": 0.1103,
+            "high_item": 0.3895
+          }
+        },
+        {
+          "band10": 4,
+          "n": 2070,
+          "insufficient": false,
+          "d90": {
+            "any": 0.7927,
+            "legion": 0.2171,
+            "raid": 0.3182,
+            "high_item": 0.7385
+          },
+          "d30": {
+            "any": 0.5483,
+            "legion": 0.1229,
+            "raid": 0.1845,
+            "high_item": 0.4968
+          }
+        },
+        {
+          "band10": 5,
+          "n": 2100,
+          "insufficient": false,
+          "d90": {
+            "any": 0.8749,
+            "legion": 0.3795,
+            "raid": 0.5029,
+            "high_item": 0.8346
+          },
+          "d30": {
+            "any": 0.6639,
+            "legion": 0.2353,
+            "raid": 0.3305,
+            "high_item": 0.6135
+          }
+        },
+        {
+          "band10": 6,
+          "n": 2100,
+          "insufficient": false,
+          "d90": {
+            "any": 0.9334,
+            "legion": 0.6454,
+            "raid": 0.6997,
+            "high_item": 0.9078
+          },
+          "d30": {
+            "any": 0.7547,
+            "legion": 0.4626,
+            "raid": 0.4782,
+            "high_item": 0.7278
+          }
+        },
+        {
+          "band10": 7,
+          "n": 2130,
+          "insufficient": false,
+          "d90": {
+            "any": 0.9713,
+            "legion": 0.8763,
+            "raid": 0.8333,
+            "high_item": 0.9617
+          },
+          "d30": {
+            "any": 0.8055,
+            "legion": 0.6808,
+            "raid": 0.6152,
+            "high_item": 0.791
+          }
+        },
+        {
+          "band10": 8,
+          "n": 2123,
+          "insufficient": false,
+          "d90": {
+            "any": 0.9829,
+            "legion": 0.947,
+            "raid": 0.9399,
+            "high_item": 0.9795
+          },
+          "d30": {
+            "any": 0.8173,
+            "legion": 0.7335,
+            "raid": 0.7028,
+            "high_item": 0.8016
+          }
+        },
+        {
+          "band10": 9,
+          "n": 2130,
+          "insufficient": false,
+          "d90": {
+            "any": 0.997,
+            "legion": 0.9778,
+            "raid": 0.9924,
+            "high_item": 0.9941
+          },
+          "d30": {
+            "any": 0.8904,
+            "legion": 0.79,
+            "raid": 0.826,
+            "high_item": 0.876
+          }
+        }
+      ]
+    }
+  },
+  "rest_return": {
+    "eligible": 4314,
+    "excluded_low_activity": 166,
+    "returns": {
+      "14": 1541,
+      "30": 563,
+      "60": 213
+    },
+    "returning_share": 0.1021,
+    "after_return": [
+      {
+        "window": 7,
+        "group": "복귀",
+        "n": 536,
+        "insufficient": false,
+        "raid_legion_mean": 2.1965,
+        "high_item_mean": 12.4344,
+        "enhance_mean": 1.3913
+      },
+      {
+        "window": 7,
+        "group": "계속 활동",
+        "n": 3841,
+        "insufficient": false,
+        "raid_legion_mean": 3.3984,
+        "high_item_mean": 9.4738,
+        "enhance_mean": 0.5225
+      },
+      {
+        "window": 30,
+        "group": "복귀",
+        "n": 450,
+        "insufficient": false,
+        "raid_legion_mean": 9.7981,
+        "high_item_mean": 46.0449,
+        "enhance_mean": 4.98
+      },
+      {
+        "window": 30,
+        "group": "계속 활동",
+        "n": 3841,
+        "insufficient": false,
+        "raid_legion_mean": 14.3541,
+        "high_item_mean": 37.3183,
+        "enhance_mean": 2.2123
+      }
+    ],
+    "status": {
+      "active_30d_share": 0.8985,
+      "no_record_30d_share": 0.1015
+    },
+    "weekly_returns": [
+      {
+        "week_start": "2026-01-05",
+        "returns_per_1000": 0.35
+      },
+      {
+        "week_start": "2026-01-12",
+        "returns_per_1000": 0.51
+      },
+      {
+        "week_start": "2026-01-19",
+        "returns_per_1000": 1.14
+      },
+      {
+        "week_start": "2026-01-26",
+        "returns_per_1000": 0.99
+      },
+      {
+        "week_start": "2026-02-02",
+        "returns_per_1000": 1.01
+      },
+      {
+        "week_start": "2026-02-09",
+        "returns_per_1000": 1.24
+      },
+      {
+        "week_start": "2026-02-16",
+        "returns_per_1000": 1.05
+      },
+      {
+        "week_start": "2026-02-23",
+        "returns_per_1000": 0.7
+      },
+      {
+        "week_start": "2026-03-02",
+        "returns_per_1000": 0.84
+      },
+      {
+        "week_start": "2026-03-09",
+        "returns_per_1000": 1.71
+      },
+      {
+        "week_start": "2026-03-16",
+        "returns_per_1000": 2.44
+      },
+      {
+        "week_start": "2026-03-23",
+        "returns_per_1000": 10.31
+      },
+      {
+        "week_start": "2026-03-30",
+        "returns_per_1000": 4.71
+      },
+      {
+        "week_start": "2026-04-06",
+        "returns_per_1000": 1.57
+      },
+      {
+        "week_start": "2026-04-13",
+        "returns_per_1000": 1.26
+      },
+      {
+        "week_start": "2026-04-20",
+        "returns_per_1000": 0.98
+      },
+      {
+        "week_start": "2026-04-27",
+        "returns_per_1000": 0.8
+      },
+      {
+        "week_start": "2026-05-04",
+        "returns_per_1000": 0.84
+      },
+      {
+        "week_start": "2026-05-11",
+        "returns_per_1000": 2.11
+      },
+      {
+        "week_start": "2026-05-18",
+        "returns_per_1000": 3.53
+      },
+      {
+        "week_start": "2026-05-25",
+        "returns_per_1000": 1.59
+      },
+      {
+        "week_start": "2026-06-01",
+        "returns_per_1000": 11.6
+      },
+      {
+        "week_start": "2026-06-08",
+        "returns_per_1000": 2.8
+      },
+      {
+        "week_start": "2026-06-15",
+        "returns_per_1000": 0.45
+      },
+      {
+        "week_start": "2026-06-22",
+        "returns_per_1000": 0.68
+      },
+      {
+        "week_start": "2026-06-29",
+        "returns_per_1000": 0.49
+      },
+      {
+        "week_start": "2026-07-06",
+        "returns_per_1000": 2.01
+      },
+      {
+        "week_start": "2026-07-13",
+        "returns_per_1000": 1.13
+      },
+      {
+        "week_start": "2026-07-20",
+        "returns_per_1000": 5.55
+      },
+      {
+        "week_start": "2026-07-27",
+        "returns_per_1000": 5.84
+      },
+      {
+        "week_start": "2026-08-03",
+        "returns_per_1000": 3.8
+      },
+      {
+        "week_start": "2026-08-10",
+        "returns_per_1000": 4.49
+      },
+      {
+        "week_start": "2026-08-17",
+        "returns_per_1000": 2.73
+      },
+      {
+        "week_start": "2026-08-24",
+        "returns_per_1000": 1.6
+      },
+      {
+        "week_start": "2026-08-31",
+        "returns_per_1000": 0.56
+      },
+      {
+        "week_start": "2026-09-07",
+        "returns_per_1000": 1.38
+      },
+      {
+        "week_start": "2026-09-14",
+        "returns_per_1000": 1.15
+      },
+      {
+        "week_start": "2026-09-21",
+        "returns_per_1000": 1.49
+      },
+      {
+        "week_start": "2026-09-28",
+        "returns_per_1000": 1.22
+      },
+      {
+        "week_start": "2026-10-05",
+        "returns_per_1000": 1.7
+      },
+      {
+        "week_start": "2026-10-12",
+        "returns_per_1000": 0.51
+      },
+      {
+        "week_start": "2026-10-19",
+        "returns_per_1000": 1.35
+      },
+      {
+        "week_start": "2026-10-26",
+        "returns_per_1000": 4.76
+      },
+      {
+        "week_start": "2026-11-02",
+        "returns_per_1000": 4.52
+      },
+      {
+        "week_start": "2026-11-09",
+        "returns_per_1000": 5.34
+      },
+      {
+        "week_start": "2026-11-16",
+        "returns_per_1000": 5.41
+      },
+      {
+        "week_start": "2026-11-23",
+        "returns_per_1000": 5.03
+      },
+      {
+        "week_start": "2026-11-30",
+        "returns_per_1000": 2.62
+      }
+    ],
+    "updates": [
+      {
+        "date": "2025-12-03",
+        "name": "시즌 10 Act 5. 검은 질병의 디레지에",
+        "source": "https://df.nexon.com/community/news/update/2924525"
+      },
+      {
+        "date": "2026-03-25",
+        "name": "시즌 11. 천해천 : 새로운 도약",
+        "source": "https://df.nexon.com/community/news/update/2926641"
+      },
+      {
+        "date": "2026-04-22",
+        "name": "시즌 11 Act 1. 아포칼립스 : 안티엔바이",
+        "source": "https://df.nexon.com/community/news/update/2927122"
+      },
+      {
+        "date": "2026-06-02",
+        "name": "시즌 11 Act 2. 제국의 파도 & 폭권",
+        "source": "https://df.nexon.com/community/news/update/2927617"
+      },
+      {
+        "date": "2026-08-05",
+        "name": "시즌 11 Act 3. 무너진 성자 미카엘라",
+        "source": "https://df.nexon.com/community/news/update/2928159"
+      },
+      {
+        "date": "2026-11-04",
+        "name": "시즌 11 Act 3 외전. 각인된 악몽",
+        "source": "https://df.nexon.com/community/news/update/2928847"
+      }
+    ]
+  }
+}
