@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% from "_macros.html" import chart, hypotheses_block %}
+{% block main %}
+<h1>직업 밸런스·세그먼트</h1>
+<p class="card principle">명성은 장비로 계산되는 점수라 직업의 실제 성능을 뜻하지 않습니다. 여기서 말하는 밸런스는 캐릭터가 어느 직업에 몰리는지, 어느 직업이 상위권에 많이 올라가는지, 세팅이 얼마나 한쪽으로 쏠리는지입니다.</p>
+<section>
+  <h2>어느 직업에 몰리는가</h2>
+  <p>비중은 딜러·버퍼 각각 안에서 잽니다. 남·여 직업이 같은 전직 이름을 쓰면 직업 이름을 앞에 붙였습니다.</p>
+  {{ chart("share_dealer", charts) }}
+  {{ chart("share_buffer", charts) }}
+  {{ chart("trend", charts) }}
+</section>
+<section>
+  <h2>어느 직업이 상위권에 많이 올라가는가</h2>
+  <p>상위권 쏠림 지수는 딜러·버퍼 각각 전체 명성 상위 10% 안에서 그 직업이 차지하는 비중을, 전체에서의 비중으로 나눈 값입니다. 1보다 크면 자기 비중보다 상위권에 많이 올라 있다는 뜻입니다.</p>
+  {{ chart("concentration", charts) }}
+</section>
+<section>
+  <h2>상위권과 중위권은 무엇이 다른가</h2>
+  <p>직업 안 명성 상위 10% 를 상위권, 40~60% 를 중위권으로 정하고, 직업 × 구분마다 뽑은 캐릭터의 장착 장비를 비교합니다.</p>
+  {{ chart("gap_reinforce_mean", charts) }}
+  {{ chart("gap_amp_share", charts) }}
+  {{ chart("gap_high_rarity_share", charts) }}
+</section>
+{{ hypotheses_block(hypotheses.get("balance")) }}
+{% endblock %}

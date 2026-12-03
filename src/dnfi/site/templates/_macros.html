@@ -1,0 +1,46 @@
+{% macro chart(name, charts) %}
+{% if name in charts %}
+{% set c = charts[name] %}
+<figure class="card chart-card">
+  <figcaption>
+    <h3>{{ c.meta.title }}</h3>
+    <p class="note">{{ c.meta.note }}</p>
+  </figcaption>
+  <div class="chart" id="chart-{{ name }}" role="img" aria-label="{{ c.meta.title }}"></div>
+  <script type="application/json" data-chart="{{ name }}">{{ c.spec }}</script>
+  <details>
+    <summary>표로 보기</summary>
+    <div class="table-scroll">
+    <table>
+      <thead><tr>{% for col in c.meta.table.columns %}<th>{{ col }}</th>{% endfor %}</tr></thead>
+      <tbody>
+      {% for row in c.meta.table.rows %}
+      <tr>{% for v in row %}<td>{{ "{:,}".format(v) if v is number and v is not boolean else v }}</td>{% endfor %}</tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    </div>
+  </details>
+</figure>
+{% endif %}
+{% endmacro %}
+
+{% macro hypotheses_block(items) %}
+{% if items %}
+<section>
+  <h2>데이터로 세운 개선 가설</h2>
+  {% for h in items %}
+  <article class="card">
+    <h3>{{ h.title }}</h3>
+    <p>{{ h.text }}</p>
+  </article>
+  {% endfor %}
+</section>
+{% endif %}
+{% endmacro %}
+
+{% macro report_badge(r) %}
+{% if r.skipped %}<span class="badge muted">건너뜀</span>
+{% elif r.verified %}<span class="badge ok">숫자 검증 통과</span>
+{% else %}<span class="badge warn">검증 실패</span>{% endif %}
+{% endmacro %}

@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+{% from "_macros.html" import report_badge %}
+{% block main %}
+<h1>AI 리포트</h1>
+<p>그날의 집계와 7일 전 집계만 Claude 에 넘겨 한국어 리포트를 씁니다. 리포트에 나온 숫자가 입력 집계에 있는 값인지 코드로 확인하고, 어긋나면 한 번 다시 쓰게 합니다. 그래도 어긋나면 "검증 실패"를 붙여 그대로 올립니다.</p>
+{% if not report %}
+<p class="card">오늘은 리포트가 없습니다.</p>
+{% endif %}
+{% for r in reports %}
+<article class="card report">
+  <h2>{{ r.date }} {{ report_badge(r) }}</h2>
+  {% if r.skipped %}
+  <p class="muted">오늘은 리포트가 없습니다. ({{ r.problems | join(", ") }})</p>
+  {% else %}
+  {{ r.html }}
+  {% if r.problems %}
+  <details><summary>검증에서 나온 문제 {{ r.problems | length }}건</summary>
+    <ul>{% for p in r.problems %}<li>{{ p }}</li>{% endfor %}</ul>
+  </details>
+  {% endif %}
+  <p class="note">모델: {{ r.model }}</p>
+  {% endif %}
+</article>
+{% endfor %}
+{% endblock %}

@@ -7,7 +7,7 @@ import sys
 from datetime import date
 
 from dnfi.config import load_settings
-from dnfi.pipeline import STAGES, run
+from dnfi.pipeline import POST_STAGES, STAGES, run
 from dnfi.timeutil import now_kst
 
 
@@ -16,13 +16,13 @@ def main(argv: list[str] | None = None) -> int:
     sub = ap.add_subparsers(dest="cmd", required=True)
     r = sub.add_parser("run", help="수집·집계·리포트·페이지")
     r.add_argument("--date", type=date.fromisoformat, default=None)
-    r.add_argument("--stages", default=",".join(STAGES))
+    r.add_argument("--stages", default=",".join([*STAGES, *POST_STAGES]))
     r.add_argument("--purge-raw", action="store_true")
     a = ap.parse_args(argv)
     if a.cmd == "run":
         meta = run(a.date or now_kst().date(), [s for s in a.stages.split(",") if s], load_settings(),
                    purge_raw=a.purge_raw)
-        print(json.dumps({k: meta[k] for k in ("date", "finished_at", "calls_by_stage", "seconds_by_stage")},
+        print(json.dumps({k: meta.get(k) for k in ("date", "finished_at", "calls_by_stage", "seconds_by_stage")},
                          ensure_ascii=False))
     return 0
 

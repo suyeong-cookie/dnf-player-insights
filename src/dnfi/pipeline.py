@@ -25,6 +25,7 @@ from dnfi.report.claude import make_claude_llm
 from dnfi.report.generate import generate_report
 from dnfi.report.payload import build_payload
 from dnfi.segments import add_segments, add_weights, stratified_sample
+from dnfi.site.build import build_site
 from dnfi.timeutil import now_kst
 
 
@@ -235,6 +236,13 @@ def report(ctx: Context) -> None:
     ctx.publish("report.json", asdict(rep))
 
 
+def _site(root: Path) -> None:
+    build_site(root / "public" / "data", root / "site" / "_build", content_dir=root / "content")
+
+
+POST_STAGES: dict[str, Callable[[Path], None]] = {"site": _site}  # 공개 반영이 끝난 뒤에 돈다
+
+
 def _fmt(dt) -> str:
     return dt.strftime("%Y-%m-%d %H:%M")
 
@@ -248,14 +256,20 @@ def _rebuild_index(public_dir: Path, known: dict) -> None:
 
 def run(as_of: date, stages: Sequence[str] | None, settings: Settings, *, root: Path = Path("."),
         client=None, llm=None, purge_raw: bool = False) -> dict:
-    stages = list(STAGES) if stages is None else list(stages)
-    unknown = [s for s in stages if s not in STAGES]
+    stages = [*STAGES, *POST_STAGES] if stages is None else list(stages)
+    unknown = [s for s in stages if s not in STAGES and s not in POST_STAGES]
     if unknown:
         raise ValueError(f"모르는 단계: {unknown}")
     root = Path(root)
+    post = [s for s in stages if s in POST_STAGES]
+    stages = [s for s in stages if s in STAGES]
     day = as_of.isoformat()
     dest = root / "public" / "data" / day
     old_meta = json.loads((dest / "meta.json").read_text(encoding="utf-8")) if (dest / "meta.json").exists() else {}
+    if not stages:
+        for name in post:
+            POST_STAGES[name](root)
+        return old_meta
     ctx = Context(as_of=as_of, settings=settings, root=root, client=client, llm=llm,
                   raw_dir=root / "data" / "raw" / day, stage_dir=root / ".stage" / day, meta={})
     if ctx.stage_dir.exists():
@@ -281,6 +295,8 @@ def run(as_of: date, stages: Sequence[str] | None, settings: Settings, *, root: 
             f.replace(dest / f.name)
         _rebuild_index(dest.parent, {"known_names": ctx.known_names, "known_ids": ctx.known_ids,
                                      "allowed": ctx.allowed})
+        for name in post:
+            POST_STAGES[name](root)
         return meta
     finally:
         shutil.rmtree(ctx.stage_dir, ignore_errors=True)

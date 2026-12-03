@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+{% from "_macros.html" import chart, hypotheses_block %}
+{% block main %}
+<h1>성장 구간·복귀</h1>
+<section>
+  <h2>명성 구간별 콘텐츠 참여율</h2>
+  <p>직업 안 명성 백분위를 10구간으로 나누고, 구간마다 뽑은 캐릭터의 최근 90일 타임라인에서 레기온·레이드 클리어와 에픽 이상 획득 기록이 있는 비율을 봅니다. 어느 성장 구간에서 엔드 콘텐츠 참여가 끊기는지 보려는 지표입니다.</p>
+  {{ chart("participation", charts) }}
+</section>
+
+<section>
+  <h2>상위권 휴식과 복귀</h2>
+  {% if rest %}
+  <p>직업 안 명성 상위 10% 에서 직업마다 뽑은 캐릭터의 최근 1년 타임라인입니다. 기록이 30일 넘게 없다가 다시 생기면 복귀로 봅니다. 최근 1년 기록이 있는 날이 20일 미만인 캐릭터는 빼고 수만 적습니다.</p>
+  <div class="tiles">
+    <div class="tile"><p class="label">분석 대상</p><p class="value">{{ "{:,}".format(rest.eligible) }}명</p><p class="hint">기록 부족으로 뺀 캐릭터 {{ "{:,}".format(rest.excluded_low_activity) }}명</p></div>
+    {% if rest.returning_share is not none %}
+    <div class="tile"><p class="label">1년 안 복귀 경험</p><p class="value">{{ "%.1f"|format(rest.returning_share * 100) }}%</p></div>
+    {% endif %}
+    {% if rest.status.active_30d_share is not none %}
+    <div class="tile"><p class="label">최근 30일 기록 있음</p><p class="value">{{ "%.1f"|format(rest.status.active_30d_share * 100) }}%</p></div>
+    {% endif %}
+  </div>
+  <div class="card">
+    <h3>공백 기준별 복귀 횟수</h3>
+    <table>
+      <thead><tr><th>공백 기준</th><th>복귀 횟수(표본)</th></tr></thead>
+      <tbody>
+      {% for gap, n in rest.returns.items() | sort(attribute='0') %}
+      <tr><td>{{ gap }}일</td><td>{{ "{:,}".format(n) }}</td></tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <p class="note">기본 기준은 30일, 14일·60일은 결과가 기준에 얼마나 민감한지 보려는 값입니다.</p>
+  </div>
+  {{ chart("weekly", charts) }}
+  <div class="card">
+    <h3>복귀 직후와 계속 활동한 캐릭터의 같은 기간 행동</h3>
+    <table>
+      <thead><tr><th>기간</th><th>구분</th><th>표본</th><th>레이드·레기온 클리어</th><th>에픽 이상 획득</th><th>강화·증폭 시도</th></tr></thead>
+      <tbody>
+      {% for a in rest.after_return %}
+      <tr><td>{{ a.window }}일</td><td>{{ a.group }}</td><td>{{ a.n }}</td>
+        {% if a.insufficient %}<td colspan="3" class="muted">표본 부족</td>
+        {% else %}<td>{{ "%.2f"|format(a.raid_legion_mean) }}</td><td>{{ "%.2f"|format(a.high_item_mean) }}</td><td>{{ "%.2f"|format(a.enhance_mean) }}</td>{% endif %}
+      </tr>
+      {% endfor %}
+      </tbody>
+    </table>
+    <p class="note">한 캐릭터당 평균 횟수. "계속 활동"은 복귀가 없는 캐릭터의 무작위 기준일(시드 고정)부터 같은 길이를 센 값입니다.</p>
+  </div>
+  {% else %}
+  <p class="card">오늘은 휴식·복귀 집계가 없습니다.</p>
+  {% endif %}
+</section>
+{{ hypotheses_block(hypotheses.get("journey")) }}
+{% endblock %}

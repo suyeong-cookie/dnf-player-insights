@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% from "_macros.html" import report_badge %}
+{% block main %}
+<section>
+  <h1>오늘의 요약 <span class="sub">{{ latest }} 집계</span></h1>
+  <div class="tiles">
+    <div class="tile"><p class="label">활성 캐릭터</p><p class="value">{{ "{:,}".format(population.total) }}</p><p class="hint">최근 90일 접속, 110레벨 이상</p></div>
+    <div class="tile"><p class="label">딜러</p><p class="value">{{ "{:,}".format(population.dealer) }}</p></div>
+    <div class="tile"><p class="label">버퍼</p><p class="value">{{ "{:,}".format(population.buffer) }}</p></div>
+    <div class="tile"><p class="label">오늘 API 호출</p><p class="value">{{ "{:,}".format(calls_total) }}</p><p class="hint">공식 한도보다 훨씬 낮은 속도로</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>핵심 발견</h2>
+  {% if findings %}
+  <ul class="findings">
+    {% for f in findings %}<li>{{ f }}</li>{% endfor %}
+  </ul>
+  {% else %}
+  <p class="note">오늘은 표본이 충분한 항목이 없어 핵심 발견을 고르지 않았습니다.</p>
+  {% endif %}
+  <p class="note">정해진 규칙으로 자동으로 고른 문장입니다.{% if not has_prev %} 7일 전 집계({{ prev_day }})가 아직 없어 변화 항목은 빠졌습니다.{% endif %}</p>
+</section>
+
+<section>
+  <h2>AI 리포트 {% if report %}{{ report_badge(report) }}{% endif %}</h2>
+  {% if report_head %}
+  <div class="card report">{{ report_head }}</div>
+  <p><a href="reports.html">리포트 전체 보기</a></p>
+  {% else %}
+  <p class="card">오늘은 리포트가 없습니다.</p>
+  {% endif %}
+</section>
+{% endblock %}

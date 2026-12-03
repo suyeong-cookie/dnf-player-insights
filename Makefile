@@ -11,3 +11,7 @@ test:
 .PHONY: all
 all:
 	$(PY) -m dnfi run
+
+.PHONY: site
+site:
+	$(PY) -m dnfi run --stages site

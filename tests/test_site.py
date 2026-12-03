@@ -1,0 +1,152 @@
+import json
+from dataclasses import replace
+
+import pandas as pd
+import pytest
+
+from dnfi.pipeline import run
+from dnfi.report.verify import _banned_hits
+from dnfi.site.build import FOOTER, PAGES, build_site, md_to_html
+from dnfi.site.charts import balance_charts, journey_charts
+from dnfi.site.findings import pick_findings
+from tests.test_pipeline import D, fake_api, settings
+from tests.test_report import prev_data, today_data
+
+DAY = "2026-12-03"
+
+
+def make_public(tmp_path, *, llm=lambda s, u: "## 오늘 핵심\n\n활성 캐릭터 수를 본다.", key=True):
+    s = settings() if key else replace(settings(), anthropic_api_key=None)
+    run(D, ["collect", "analyze", "report"], s, root=tmp_path, client=fake_api(), llm=llm)
+    return tmp_path / "public" / "data"
+
+
+def built(tmp_path, **kw):
+    public = make_public(tmp_path, **kw)
+    out = tmp_path / "site" / "_build"
+    build_site(public, out, content_dir=tmp_path / "content")
+    return out
+
+
+def page(out, name):
+    return (out / name).read_text(encoding="utf-8")
+
+
+def test_all_pages_built(tmp_path):
+    out = built(tmp_path)
+    for name in PAGES:
+        assert (out / name).exists(), name
+    assert (out / "style.css").exists()
+    assert (out / "data" / "index.json").exists()
+    assert (out / "data" / DAY / "balance.json").exists()
+
+
+def test_footer_and_updated_time_on_every_page(tmp_path):
+    out = built(tmp_path)
+    meta = json.loads((out / "data" / DAY / "meta.json").read_text(encoding="utf-8"))
+    for name in PAGES:
+        html = page(out, name)
+        assert FOOTER in html
+        assert f"마지막 갱신: {meta['finished_at']} (한국 시간)" in html
+        assert "<br" not in html
+
+
+def test_unverified_report_badge(tmp_path):
+    out = built(tmp_path, llm=lambda s, u: "레이드 참여율 37.9%")
+    assert "검증 실패" in page(out, "reports.html")
+
+
+def test_skipped_report_message(tmp_path):
+    out = built(tmp_path, llm=None, key=False)
+    assert "오늘은 리포트가 없습니다" in page(out, "reports.html")
+    assert "오늘은 리포트가 없습니다" in page(out, "index.html")
+
+
+def test_report_markdown_is_escaped(tmp_path):
+    out = built(tmp_path, llm=lambda s, u: "## 오늘 핵심\n\n<script>alert(1)</script>")
+    html = page(out, "reports.html")
+    assert "<script>alert(1)</script>" not in html and "&lt;script&gt;" in html
+
+
+def test_md_to_html_headings_lists_paragraphs():
+    html = md_to_html("## 제목\n\n첫 줄\n둘째 줄\n\n- 가\n- 나")
+    assert "<h3>제목</h3>" in html and "<li>가</li>" in html and "<p>첫 줄 둘째 줄</p>" in html
+
+
+def test_site_has_no_identifiers(tmp_path):
+    out = built(tmp_path)
+    census = pd.read_parquet(tmp_path / "data" / "raw" / DAY / "census.parquet")
+    ids, names = set(census["character_id"]), set(census["character_name"])
+    for f in out.rglob("*"):
+        if f.is_file():
+            text = f.read_text(encoding="utf-8")
+            assert not any(i in text for i in ids), f
+            assert not any(n in text for n in names), f
+
+
+def test_findings_without_prev():
+    got = pick_findings(today_data(), None)
+    assert 0 < len(got) <= 5 and all(isinstance(x, str) for x in got)
+    assert not any(_banned_hits(x) for x in got)
+
+
+def test_findings_with_prev_mentions_share_change_and_returns():
+    got = pick_findings(today_data(), prev_data())
+    assert any("웨펀마스터" in x and "0.29%p" in x for x in got)
+    assert any("복귀" in x and "9" in x and "12" in x for x in got)
+
+
+def test_findings_skip_insufficient_bands():
+    t = today_data()
+    for b in t["journey"]["participation"]["bands"]:
+        b.update(insufficient=True, d90=None, d30=None)
+    got = pick_findings(t, None, k=5)
+    assert not any("레이드" in x for x in got)
+
+
+def test_findings_respect_k():
+    assert len(pick_findings(today_data(), prev_data(), k=2)) == 2
+
+
+def test_charts_are_vega_lite_with_korean_titles():
+    t = today_data()
+    specs = balance_charts(t["balance"], history=[]) | journey_charts(t["journey"])
+    assert specs
+    for name, spec in specs.items():
+        assert "vega-lite" in spec["$schema"], name
+        assert any("가" <= ch <= "힣" for ch in json.dumps(spec, ensure_ascii=False)), name
+
+
+def test_balance_charts_split_by_role_and_metric():
+    t = today_data()
+    specs = balance_charts(t["balance"], history=[])
+    assert {"share_dealer", "share_buffer", "gap_reinforce_mean"} <= set(specs)
+    rows = specs["share_buffer"]["usermeta"]["table"]["rows"]
+    assert [r[0] for r in rows] == ["크루세이더(버퍼)"]
+
+
+def test_findings_share_change_says_within_role():
+    got = pick_findings(today_data(), prev_data())
+    assert any("딜러 안 비중" in x for x in got)
+
+
+def test_site_stage_builds_after_publish(tmp_path):
+    run(D, ["collect", "analyze", "report", "site"], settings(), root=tmp_path, client=fake_api(),
+        llm=lambda s, u: "리포트")
+    assert (tmp_path / "site" / "_build" / "index.html").exists()
+    assert (tmp_path / "public" / "data" / DAY / "report.json").exists()
+
+
+def test_site_without_hypotheses_hides_section(tmp_path):
+    out = built(tmp_path)
+    assert "데이터로 세운 개선 가설" not in page(out, "balance.html")
+
+
+def test_site_with_hypotheses_shows_them(tmp_path):
+    (tmp_path / "content").mkdir()
+    (tmp_path / "content" / "hypotheses.yaml").write_text(
+        "base_date: '2026-12-03'\nitems:\n  - tab: balance\n    title: 가설 하나\n    text: 내용\n    metrics: {}\n",
+        encoding="utf-8")
+    out = built(tmp_path)
+    html = page(out, "balance.html")
+    assert "데이터로 세운 개선 가설" in html and "가설 하나" in html

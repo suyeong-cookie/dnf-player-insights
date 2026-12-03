@@ -49,3 +49,18 @@ def test_daily_runs_report_with_claude_key():
     run_steps = [s for s in steps(load()) if "python -m dnfi run" in s.get("run", "")]
     assert run_steps and "--stages collect,analyze,report" in run_steps[0]["run"]
     assert run_steps[0]["env"]["ANTHROPIC_API_KEY"] == "${{ secrets.ANTHROPIC_API_KEY }}"
+
+
+def test_workflow_pages_artifact_path():
+    wf = load()
+    up = [s for s in steps(wf) if s.get("uses", "").startswith("actions/upload-pages-artifact")]
+    assert up and up[0]["with"]["path"] == "site/_build"
+    deploy = [j for j in wf["jobs"].values()
+              if any(s.get("uses", "").startswith("actions/deploy-pages") for s in j.get("steps", []))]
+    assert deploy and deploy[0]["permissions"] == {"pages": "write", "id-token": "write"}
+    assert deploy[0]["needs"] == "collect"
+
+
+def test_site_built_in_daily_run():
+    run_steps = [s for s in steps(load()) if "python -m dnfi run" in s.get("run", "")]
+    assert "--stages collect,analyze,report,site" in run_steps[0]["run"]

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}던파 유저 분석 자동 리포트{% endblock %}</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/vega@6.4.0"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-lite@6.4.1"></script>
+<script src="https://cdn.jsdelivr.net/npm/vega-embed@7.4.0"></script>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <p class="brand">던파 유저 분석 자동 리포트</p>
+    <p class="updated">마지막 갱신: {{ updated }} (한국 시간)</p>
+    <nav>
+      {% for href, label in tabs %}
+      <a href="{{ href }}"{% if href == page %} aria-current="page"{% endif %}>{{ label }}</a>
+      {% endfor %}
+    </nav>
+  </div>
+</header>
+<main class="wrap">
+{% block main %}{% endblock %}
+</main>
+<footer class="wrap foot">
+  <p>{{ footer }}</p>
+  <p>데이터 출처: 네오플 오픈 API. 페이지의 수치는 모두 매일 자동으로 만든 집계 결과이며, 캐릭터 이름과 고유 코드는 공개하지 않습니다.</p>
+</footer>
+<script>
+(function () {
+  var DARK = {{ dark_map }};
+  var dark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  document.querySelectorAll("script[data-chart]").forEach(function (s) {
+    var text = s.textContent;
+    if (dark) { text = text.replace(/#[0-9a-fA-F]{6}/g, function (m) { return DARK[m.toLowerCase()] || m; }); }
+    var spec = JSON.parse(text);
+    var el = document.getElementById("chart-" + s.dataset.chart);
+    if (window.vegaEmbed) { vegaEmbed(el, spec, {actions: false, renderer: "svg"}).catch(function () { el.textContent = "차트를 그리지 못했습니다. 아래 표로 보기를 이용해 주세요."; }); }
+    else { el.textContent = "차트 라이브러리를 불러오지 못했습니다. 아래 표로 보기를 이용해 주세요."; }
+  });
+})();
+</script>
+</body>
+</html>
