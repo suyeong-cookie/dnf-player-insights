@@ -208,3 +208,8 @@ def test_weekly_updates_clipped_and_short_labels():
     rows = [r for d in spec["datasets"].values() for r in d if "표시" in r]
     assert [r["표시"] for r in rows] == ["시즌 11", "시즌 11 Act 1"]
     assert len({r["줄"] for r in rows}) == 2
+
+
+def test_role_finding_drops_redundant_role_suffix():
+    got = [x for x in pick_findings(today_data(), None) if x.startswith("버퍼")]
+    assert got and "(버퍼)" not in got[0]

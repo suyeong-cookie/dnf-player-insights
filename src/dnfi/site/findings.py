@@ -44,7 +44,9 @@ def _concentration(balance: dict, role: str) -> str | None:
             and (j["unit_key"], j["role"]) not in skip]
     if not jobs:
         return None
-    names = display_names(balance["jobs"])
+    suffix = f"({ROLE_KO[role]})"
+    # 문장이 이미 역할을 말하므로 이름 뒤 역할 꼬리는 뗀다.
+    names = {k: v.removesuffix(suffix) for k, v in display_names(balance["jobs"]).items()}
     hi = max(jobs, key=lambda j: j["top_share_index"])
     lo = min(jobs, key=lambda j: j["top_share_index"])
     head = (f"{ROLE_KO[role]} 전직 중 전체 상위권에 자기 비중보다 가장 많이 올라 있는 곳은 "
