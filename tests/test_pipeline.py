@@ -89,3 +89,11 @@ def test_character_named_like_a_job_does_not_block(tmp_path):
     api.population[1]["name"] = "영원히 이어지는 황금향 세트"
     run(D, ["collect", "analyze"], settings(), root=tmp_path, client=api)
     assert (tmp_path / "public" / "data" / "2026-12-03" / "balance.json").exists()
+
+
+def test_run_writes_journey_participation(tmp_path):
+    run(D, ["collect", "analyze"], settings(), root=tmp_path, client=fake_api())
+    j = json.loads((tmp_path / "public" / "data" / "2026-12-03" / "journey.json").read_text(encoding="utf-8"))
+    assert j["date"] == "2026-12-03"
+    assert [b["band10"] for b in j["participation"]["bands"]] == list(range(10))
+    assert set(j["participation"]["by_role"]) == {"dealer", "buffer"}

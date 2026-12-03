@@ -22,3 +22,12 @@ def stratified_sample(df: pd.DataFrame, by: list[str], n: int, seed: int) -> pd.
     if not parts:
         return df.iloc[0:0].copy()
     return pd.concat(parts).reset_index(drop=True)
+
+
+def add_weights(sample: pd.DataFrame, population: pd.DataFrame, by: list[str]) -> pd.DataFrame:
+    """층마다 (전체 인원 ÷ 뽑은 인원)을 weight 로 붙인다. 층별로 같은 수를 뽑았을 때 실제 인원 비율로 되돌리기 위함."""
+    pop = population.groupby(by).size().rename("_pop")
+    got = sample.groupby(by).size().rename("_got")
+    out = sample.join(pop, on=by).join(got, on=by)
+    out["weight"] = out["_pop"] / out["_got"]
+    return out.drop(columns=["_pop", "_got"])

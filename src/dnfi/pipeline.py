@@ -5,21 +5,23 @@ import json
 import shutil
 import time
 from dataclasses import asdict, dataclass, field
-from datetime import date
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Callable, Sequence
 
 import pandas as pd
 
 from dnfi.analysis.balance import NO_SET, build_balance
+from dnfi.analysis.journey import participation
 from dnfi.collect.equipment import HIGH_RARITY
-from dnfi.client import NeopleClient
+from dnfi.client import NeopleClient, NeopleError, pmap
 from dnfi.collect.equipment import fetch_equipment
 from dnfi.collect.fame import census_all
 from dnfi.collect.jobs import JobUnit, fetch_job_units
+from dnfi.collect.timeline import fetch_events
 from dnfi.config import Settings
 from dnfi.public import write_public_json
-from dnfi.segments import add_segments, stratified_sample
+from dnfi.segments import add_segments, add_weights, stratified_sample
 from dnfi.timeutil import now_kst
 
 
@@ -108,7 +110,39 @@ def collect(ctx: Context) -> None:
     stats["equipment_skipped"] = int(equip.attrs.get("skipped", 0))
     equip = equip.assign(rarity_counts=equip["rarity_counts"].map(lambda d: json.dumps(d, ensure_ascii=False)))
     equip.to_parquet(ctx.raw_dir / "equipment.parquet", index=False)
+    stats.update(_collect_participation(ctx, api, seg))
     (ctx.raw_dir / "collect_stats.json").write_text(json.dumps(stats, ensure_ascii=False), encoding="utf-8")
+
+
+def _collect_participation(ctx: Context, api, seg: pd.DataFrame) -> dict:
+    """4.1(가): 직업·역할·명성 10구간마다 뽑아 최근 90일 타임라인 한 구간."""
+    s = ctx.settings
+    by = ["unit_key", "role", "band10"]
+    sample = add_weights(stratified_sample(seg, by, s.participation_per_band, s.seed), seg, by)
+    sample = sample.reset_index(drop=True)
+    sample["pid"] = range(len(sample))
+    end = now_kst()
+    recs = sample[["pid", "server_id", "character_id"]].to_dict("records")
+
+    def one(r: dict):
+        try:
+            evs = fetch_events(api, r["server_id"], r["character_id"], end - timedelta(days=90), end,
+                               stage="timeline_participation")
+        except NeopleError as e:
+            if e.status == 404:
+                return None
+            raise
+        return [{"pid": r["pid"], **x} for x in evs]
+
+    got = pmap(one, recs, s.workers)
+    missing = {r["pid"] for r, g in zip(recs, got) if g is None}
+    events = pd.DataFrame([x for g in got if g for x in g], columns=["pid", "code", "at", "rarity"])
+    sample = sample[~sample["pid"].isin(missing)]
+    sample[["pid", "unit_key", "role", "band10", "weight"]].to_parquet(
+        ctx.raw_dir / "participation_sample.parquet", index=False)
+    events.to_parquet(ctx.raw_dir / "participation_events.parquet", index=False)
+    return {"participation_sampled": int(len(recs)), "participation_skipped": len(missing),
+            "timeline_end": end.isoformat()}
 
 
 @stage("analyze")
@@ -122,6 +156,13 @@ def analyze(ctx: Context) -> None:
     ctx.known_ids, ctx.known_names = set(census["character_id"]), set(census["character_name"])
     balance = build_balance(census, equip, _units_from_raw(ctx.raw_dir), ctx.as_of, ctx.settings.min_n)
     ctx.publish("balance.json", balance)
+    journey: dict = {"date": ctx.as_of.isoformat()}
+    if (ctx.raw_dir / "participation_events.parquet").exists():
+        ps = pd.read_parquet(ctx.raw_dir / "participation_sample.parquet")
+        pe = pd.read_parquet(ctx.raw_dir / "participation_events.parquet")
+        journey["participation"] = participation(ps, pe, datetime.fromisoformat(stats["timeline_end"]),
+                                                 ctx.settings.min_n)
+    ctx.publish("journey.json", journey)
 
 
 def _fmt(dt) -> str:

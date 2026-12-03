@@ -39,3 +39,12 @@ def test_stratified_sample_seeded():
     counts = s1.groupby(["unit_key", "segment"]).size().to_dict()
     assert counts[("A", "top")] == 3 and counts[("A", "mid")] == 3
     assert sum(v for (u, _), v in counts.items() if u == "B") == 5  # 작은 칸은 전부(B 는 5명)
+
+
+def test_add_weights_population_over_sample():
+    from dnfi.segments import add_weights
+    df = add_segments(pd.concat([frame("A", range(1, 101)), frame("B", range(1, 11))], ignore_index=True))
+    s = stratified_sample(df, ["unit_key"], n=5, seed=1)
+    w = add_weights(s, df, ["unit_key"])
+    assert set(w.loc[w.unit_key == "A", "weight"]) == {20.0}   # 100명 중 5명
+    assert set(w.loc[w.unit_key == "B", "weight"]) == {2.0}    # 10명 중 5명
