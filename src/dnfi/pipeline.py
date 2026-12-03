@@ -21,6 +21,9 @@ from dnfi.collect.jobs import JobUnit, fetch_job_units
 from dnfi.collect.timeline import fetch_events, fetch_history
 from dnfi.config import Settings
 from dnfi.public import write_public_json
+from dnfi.report.claude import make_claude_llm
+from dnfi.report.generate import generate_report
+from dnfi.report.payload import build_payload
 from dnfi.segments import add_segments, add_weights, stratified_sample
 from dnfi.timeutil import now_kst
 
@@ -202,6 +205,34 @@ def analyze(ctx: Context) -> None:
             updates=load_updates(ctx.root / "content" / "updates.yaml"), min_n=st.min_n,
             pids=rs["pid"], weights=rs[["pid", "weight"]])
     ctx.publish("journey.json", journey)
+
+
+def _read_day(ctx: Context, day: date, staged: bool) -> dict | None:
+    """그날의 balance·journey. 오늘 것은 이번 실행에서 막 만든 것(.stage)을 먼저 본다. 둘 중 하나라도 없으면 None."""
+    out = {}
+    for name in ("balance", "journey"):
+        f = ctx.public_dir / day.isoformat() / f"{name}.json"
+        if staged and (ctx.stage_dir / f"{name}.json").exists():
+            f = ctx.stage_dir / f"{name}.json"
+        if not f.exists():
+            return None
+        out[name] = json.loads(f.read_text(encoding="utf-8"))
+    return out
+
+
+@stage("report")
+def report(ctx: Context) -> None:
+    today = _read_day(ctx, ctx.as_of, staged=True)
+    if today is None:
+        raise FileNotFoundError("오늘 집계(balance·journey)가 없어 리포트를 만들 수 없습니다")
+    prev = _read_day(ctx, ctx.as_of - timedelta(days=7), staged=False)
+    s = ctx.settings
+    llm = ctx.llm
+    if llm is None and s.anthropic_api_key:
+        llm = make_claude_llm(s.anthropic_api_key, s.llm_model)
+    rep = generate_report(build_payload(today, prev), llm, model=s.llm_model, date=ctx.as_of.isoformat())
+    ctx.meta["report"] = {"skipped": rep.skipped, "verified": rep.verified, "problems": len(rep.problems)}
+    ctx.publish("report.json", asdict(rep))
 
 
 def _fmt(dt) -> str:

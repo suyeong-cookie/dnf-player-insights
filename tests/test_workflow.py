@@ -43,3 +43,9 @@ def test_secret_only_via_env():
     for line in text.splitlines():
         if "secrets." in line:
             assert line.strip().split(":")[0] in {"NEOPLE_API_KEY", "ANTHROPIC_API_KEY"}, line
+
+
+def test_daily_runs_report_with_claude_key():
+    run_steps = [s for s in steps(load()) if "python -m dnfi run" in s.get("run", "")]
+    assert run_steps and "--stages collect,analyze,report" in run_steps[0]["run"]
+    assert run_steps[0]["env"]["ANTHROPIC_API_KEY"] == "${{ secrets.ANTHROPIC_API_KEY }}"

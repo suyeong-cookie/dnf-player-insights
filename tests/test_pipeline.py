@@ -110,3 +110,46 @@ def test_run_writes_rest_return(tmp_path):
     rr = j["rest_return"]
     assert {"eligible", "excluded_low_activity", "returns", "after_return", "status", "weekly_returns"} <= set(rr)
     assert rr["updates"] == [{"date": "2026-11-04", "name": "업데이트", "source": "https://example.com/u"}]
+
+
+def _report(tmp_path):
+    return json.loads((tmp_path / "public" / "data" / "2026-12-03" / "report.json").read_text(encoding="utf-8"))
+
+
+def test_report_stage_writes_report(tmp_path):
+    meta = run(D, ["collect", "analyze", "report"], settings(), root=tmp_path, client=fake_api(),
+               llm=lambda s, u: "오늘 리포트")
+    rep = _report(tmp_path)
+    assert rep["markdown"] == "오늘 리포트" and rep["verified"] and not rep["skipped"]
+    assert rep["model"] == settings().llm_model
+    assert meta["report"] == {"skipped": False, "verified": True, "problems": 0}
+
+
+def test_report_without_key_skips_and_rest_published(tmp_path):
+    from dataclasses import replace
+    run(D, ["collect", "analyze", "report"], replace(settings(), anthropic_api_key=None), root=tmp_path,
+        client=fake_api())
+    day = tmp_path / "public" / "data" / "2026-12-03"
+    assert _report(tmp_path)["skipped"] is True
+    assert {"balance.json", "journey.json", "meta.json", "report.json"} <= {f.name for f in day.iterdir()}
+
+
+def test_report_uses_week_ago_when_present(tmp_path):
+    api = fake_api()
+    run(date(2026, 11, 26), ["collect", "analyze"], settings(), root=tmp_path, client=api)
+    seen = {}
+
+    def llm(system, user):
+        seen["user"] = user
+        return "리포트"
+
+    run(D, ["collect", "analyze", "report"], settings(), root=tmp_path, client=api, llm=llm)
+    assert '"prev_date": "2026-11-26"' in seen["user"]
+
+
+def test_report_only_rerun_reads_published(tmp_path):
+    api = fake_api()
+    run(D, ["collect", "analyze"], settings(), root=tmp_path, client=api)
+    run(D, ["report"], settings(), root=tmp_path, client=api, llm=lambda s, u: "다시")
+    assert _report(tmp_path)["markdown"] == "다시"
+    assert (tmp_path / "public" / "data" / "2026-12-03" / "balance.json").exists()

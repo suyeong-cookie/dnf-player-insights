@@ -25,10 +25,11 @@ jobs:
         run: pip install -e '.[dev]'
       - name: 시험
         run: pytest -q
-      - name: 수집과 집계
+      - name: 수집·집계·리포트
         env:
           NEOPLE_API_KEY: ${{ secrets.NEOPLE_API_KEY }}
-        run: python -m dnfi run --stages collect,analyze --purge-raw
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -m dnfi run --stages collect,analyze,report --purge-raw
       - name: 원본 지우기
         if: always()
         run: rm -rf data/raw .stage
