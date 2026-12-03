@@ -37,7 +37,7 @@
   <ul>
     <li>API 키는 GitHub 비밀값에만 두고 페이지와 저장소에 넣지 않습니다.</li>
     <li>캐릭터 단위 원본은 실행 중에만 있고 실행이 끝나면 지웁니다. 저장소와 이 페이지에는 집계 결과만 올립니다. 캐릭터 이름과 고유 코드는 어디에도 나오지 않습니다.</li>
-    <li>호출은 공식 한도보다 훨씬 낮은 속도(초당 {{ meta.settings.rate_per_sec if meta.settings else 20 }}건 설정)로 하고, 실패하면 간격을 늘려 다시 시도합니다.</li>
+    <li>호출은 공식 한도보다 훨씬 낮은 속도(초당 {{ "%g"|format(meta.settings.rate_per_sec if meta.settings else 20) }}건 설정)로 하고, 실패하면 간격을 늘려 다시 시도합니다.</li>
     <li>네오플·던전앤파이터의 로고와 공식 디자인을 쓰지 않습니다.</li>
   </ul>
 </section>

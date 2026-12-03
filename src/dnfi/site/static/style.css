@@ -29,6 +29,7 @@ h2 { font-size: 20px; margin: 32px 0 12px; }
 h3 { font-size: 16px; margin: 0 0 6px; }
 section > p { max-width: 760px; }
 .card { background: var(--surface); border: 1px solid var(--hair); border-radius: 8px; padding: 16px 18px; margin: 12px 0; }
+.card > h2:first-child, .card > h3:first-child { margin-top: 4px; }
 .principle { border-left: 3px solid var(--accent); }
 .note, .hint, .muted { color: var(--ink2); font-size: 14px; }
 .hint { margin: 2px 0 0; }

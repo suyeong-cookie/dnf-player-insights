@@ -171,3 +171,8 @@ def test_zero_calls_tile_hidden(tmp_path):
     out = tmp_path / "out"
     build_site(public, out, content_dir=tmp_path / "content")
     assert "오늘 API 호출" not in page(out, "index.html")
+
+
+def test_rate_shown_without_decimal(tmp_path):
+    html = page(built(tmp_path), "method.html")
+    assert "초당 20건" in html and "20.0건" not in html
