@@ -12,13 +12,13 @@ from typing import Callable, Sequence
 import pandas as pd
 
 from dnfi.analysis.balance import NO_SET, build_balance
-from dnfi.analysis.journey import participation
+from dnfi.analysis.journey import load_updates, participation, rest_return
 from dnfi.collect.equipment import HIGH_RARITY
 from dnfi.client import NeopleClient, NeopleError, pmap
 from dnfi.collect.equipment import fetch_equipment
 from dnfi.collect.fame import census_all
 from dnfi.collect.jobs import JobUnit, fetch_job_units
-from dnfi.collect.timeline import fetch_events
+from dnfi.collect.timeline import fetch_events, fetch_history
 from dnfi.config import Settings
 from dnfi.public import write_public_json
 from dnfi.segments import add_segments, add_weights, stratified_sample
@@ -60,7 +60,8 @@ class Context:
     def load_allowed(self) -> None:
         if self.allowed:
             return
-        words = {NO_SET, "dealer", "buffer", "top", "mid", "other", *HIGH_RARITY}
+        words = {NO_SET, "dealer", "buffer", "top", "mid", "other", "복귀", "계속 활동", *HIGH_RARITY}
+        words |= {u["name"] for u in load_updates(self.root / "content" / "updates.yaml")}
         if (self.raw_dir / "units.json").exists():
             for u in _units_from_raw(self.raw_dir):
                 words |= {u.job_name, u.grow_name}
@@ -111,6 +112,7 @@ def collect(ctx: Context) -> None:
     equip = equip.assign(rarity_counts=equip["rarity_counts"].map(lambda d: json.dumps(d, ensure_ascii=False)))
     equip.to_parquet(ctx.raw_dir / "equipment.parquet", index=False)
     stats.update(_collect_participation(ctx, api, seg))
+    stats.update(_collect_rest(ctx, api, seg))
     (ctx.raw_dir / "collect_stats.json").write_text(json.dumps(stats, ensure_ascii=False), encoding="utf-8")
 
 
@@ -145,6 +147,34 @@ def _collect_participation(ctx: Context, api, seg: pd.DataFrame) -> dict:
             "timeline_end": end.isoformat()}
 
 
+def _collect_rest(ctx: Context, api, seg: pd.DataFrame) -> dict:
+    """4.1(나): 직업·역할마다 상위권을 뽑아 최근 1년 타임라인."""
+    s = ctx.settings
+    by = ["unit_key", "role"]
+    top = seg[seg["segment"] == "top"]
+    sample = add_weights(stratified_sample(top, by, s.rest_per_unit, s.seed + 1), top, by).reset_index(drop=True)
+    sample["pid"] = range(len(sample))
+    end = now_kst()
+    recs = sample[["pid", "server_id", "character_id"]].to_dict("records")
+
+    def one(r: dict):
+        try:
+            evs = fetch_history(api, r["server_id"], r["character_id"], end, 365, stage="timeline_rest")
+        except NeopleError as e:
+            if e.status == 404:
+                return None
+            raise
+        return [{"pid": r["pid"], **x} for x in evs]
+
+    got = pmap(one, recs, s.workers)
+    missing = {r["pid"] for r, g in zip(recs, got) if g is None}
+    events = pd.DataFrame([x for g in got if g for x in g], columns=["pid", "code", "at", "rarity"])
+    sample = sample[~sample["pid"].isin(missing)]
+    sample[["pid", "unit_key", "role", "weight"]].to_parquet(ctx.raw_dir / "rest_sample.parquet", index=False)
+    events.to_parquet(ctx.raw_dir / "rest_events.parquet", index=False)
+    return {"rest_sampled": int(len(recs)), "rest_skipped": len(missing)}
+
+
 @stage("analyze")
 def analyze(ctx: Context) -> None:
     census = pd.read_parquet(ctx.raw_dir / "census.parquet")
@@ -162,6 +192,15 @@ def analyze(ctx: Context) -> None:
         pe = pd.read_parquet(ctx.raw_dir / "participation_events.parquet")
         journey["participation"] = participation(ps, pe, datetime.fromisoformat(stats["timeline_end"]),
                                                  ctx.settings.min_n)
+    if (ctx.raw_dir / "rest_events.parquet").exists():
+        rs = pd.read_parquet(ctx.raw_dir / "rest_sample.parquet")
+        re_ = pd.read_parquet(ctx.raw_dir / "rest_events.parquet")
+        st = ctx.settings
+        journey["rest_return"] = rest_return(
+            re_, datetime.fromisoformat(stats["timeline_end"]).date(), gap_days=st.gap_days,
+            sensitivity=st.gap_sensitivity, min_active_days=st.rest_min_active_days, seed=st.seed,
+            updates=load_updates(ctx.root / "content" / "updates.yaml"), min_n=st.min_n,
+            pids=rs["pid"], weights=rs[["pid", "weight"]])
     ctx.publish("journey.json", journey)
 
 
