@@ -7,7 +7,7 @@ from dnfi.privacy import FORBIDDEN_KEYS, PrivacyError, assert_public_safe, pseud
 from dnfi.public import write_public_json
 
 FIXTURES = Path(__file__).parent / "fixtures"
-CID = "fedcba9876543210fedcba9876543210"
+CID = "fedcba9876543210fedcba9876543210"  # 가짜 코드(실제 캐릭터 코드를 시험에 넣지 않는다)
 
 
 def test_forbidden_key_rejected():

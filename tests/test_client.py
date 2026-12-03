@@ -131,7 +131,7 @@ def test_other_400_not_retried():
 
 
 def test_error_text_hides_character_id():
-    cid = "0123456789abcdef0123456789abcdef"
+    cid = "0123456789abcdef0123456789abcdef"  # 가짜 코드(실제 캐릭터 코드를 시험에 넣지 않는다)
     c, _ = make_client(lambda r: httpx.Response(400, json={"error": {"code": "DNF006", "message": "TIME"}}))
     with pytest.raises(NeopleError) as ei:
         c.get(f"/df/servers/bakal/characters/{cid}/timeline")
